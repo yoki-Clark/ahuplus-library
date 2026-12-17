@@ -24,6 +24,8 @@ import collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAX_BYTES = 3 * 1024 * 1024 * 1024   # 每个小仓正文上限 3 GiB
 CONTACT_EMAIL = 'ahuplus@ahuplus.online'
+MAIN_REPO_URL = 'https://github.com/yoki-Clark/ahuplus-library'
+REPO_URL_BASE = 'https://github.com/yoki-Clark/'
 
 # 逻辑分组：每行一个分类组；组内按课程/子目录贪心拆成 <= MAX_BYTES 的小仓
 PACK_GROUPS = [
@@ -207,8 +209,9 @@ def build_readme(name, title, mats, categories_in_repo, src_ids, sources_map):
     L.append('')
     L.append('## 相关')
     L.append('')
-    L.append('- 本仓是「安大+学习资料库」9 个内容分仓之一；总索引、统计与上游清单见主仓的 '
-             '`catalog/` 与 `sources.json`。')
+    L.append(f'- 本仓是 [安大+学习资料库]({MAIN_REPO_URL}) 的 9 个内容分仓之一；'
+             f'总索引、统计与上游清单见主仓的 [catalog/]({MAIN_REPO_URL}/tree/main/catalog) 与 '
+             f'[sources.json]({MAIN_REPO_URL}/blob/main/sources.json)。')
     L.append('- 「安大+」App 的资料库页面按课程浏览与搜索这些整理结果。')
     L.append('')
     return '\n'.join(L) + '\n'
@@ -287,7 +290,7 @@ def build_repos_md(repos_meta, catalog):
     L.append('| 小仓 | 内容 | 文件数 | 大小 | 分类 |')
     L.append('|---|---|---:|---:|---|')
     for r in repos_meta:
-        L.append(f'| `{r["name"]}` | {r["title"]} | {r["file_count"]} | {human(r["content_bytes"])} | {"、".join(c.split("/")[-1] for c in r["categories"])} |')
+        L.append(f'| [`{r["name"]}`]({REPO_URL_BASE}{r["name"]}) | {r["title"]} | {r["file_count"]} | {human(r["content_bytes"])} | {"、".join(c.split("/")[-1] for c in r["categories"])} |')
     L.append('')
     L.append('## 说明')
     L.append('')

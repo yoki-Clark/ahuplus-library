@@ -27,17 +27,17 @@
 
 | 小仓 | 内容 | 文件数 | 大小 |
 |---|---|---:|---:|
-| `ahu-materials-career` | 升学与发展（保研、考研、竞赛、转专业、飞跃手册与经验攻略） | 976 | 927.3 MB |
-| `ahu-materials-foundation` | 学科基础（数据结构、离散数学、操作系统、网络、电路模电数电、计组微机、信号复变制图） | 1886 | 1.67 GB |
-| `ahu-materials-major-engineering` | 学院专业 · 工学（计算机与人工智能 / 电子信息与集成电路 / 互联网与网络空间安全） | 2136 | 2.09 GB |
-| `ahu-materials-major-sbi` | 学院专业 · 石溪学院（单独） | 1921 | 2.53 GB |
-| `ahu-materials-major-science` | 学院专业 · 理学（数学与统计 / 物理与光电） | 269 | 455.0 MB |
-| `ahu-materials-major-wendian` | 学院专业 · 文典学院（单独） | 392 | 948.4 MB |
-| `ahu-materials-public` | 公共课（高等数学、线性代数与概率论、大学物理、英语思政通识、程序设计） | 1878 | 2.80 GB |
-| `ahu-materials-textbooks-review` | 教材与电子书 | 29 | 774.7 MB |
-| `ahu-materials-tools` | 工具与模板（模板、脚本、学生手册与培养方案） | 135 | 110.7 MB |
+| [`ahu-materials-career`](https://github.com/yoki-Clark/ahu-materials-career) | 升学与发展（保研、考研、竞赛、转专业、飞跃手册与经验攻略） | 976 | 927.3 MB |
+| [`ahu-materials-foundation`](https://github.com/yoki-Clark/ahu-materials-foundation) | 学科基础（数据结构、离散数学、操作系统、网络、电路模电数电、计组微机、信号复变制图） | 1886 | 1.67 GB |
+| [`ahu-materials-major-engineering`](https://github.com/yoki-Clark/ahu-materials-major-engineering) | 学院专业 · 工学（计算机与人工智能 / 电子信息与集成电路 / 互联网与网络空间安全） | 2136 | 2.09 GB |
+| [`ahu-materials-major-sbi`](https://github.com/yoki-Clark/ahu-materials-major-sbi) | 学院专业 · 石溪学院（单独） | 1921 | 2.53 GB |
+| [`ahu-materials-major-science`](https://github.com/yoki-Clark/ahu-materials-major-science) | 学院专业 · 理学（数学与统计 / 物理与光电） | 269 | 455.0 MB |
+| [`ahu-materials-major-wendian`](https://github.com/yoki-Clark/ahu-materials-major-wendian) | 学院专业 · 文典学院（单独） | 392 | 948.4 MB |
+| [`ahu-materials-public`](https://github.com/yoki-Clark/ahu-materials-public) | 公共课（高等数学、线性代数与概率论、大学物理、英语思政通识、程序设计） | 1878 | 2.80 GB |
+| [`ahu-materials-textbooks-review`](https://github.com/yoki-Clark/ahu-materials-textbooks-review) | 教材与电子书 | 29 | 774.7 MB |
+| [`ahu-materials-tools`](https://github.com/yoki-Clark/ahu-materials-tools) | 工具与模板（模板、脚本、学生手册与培养方案） | 135 | 110.7 MB |
 
-每个分仓都有独立的 `README.md`（内容、面向读者、上游来源与免责声明）、`NOTICE.md`（各上游原仓声明与整理标记说明）与 `manifest.json`（逐文件清单，含 sha256、类型、册别/期次、原路径与上游链接）。完整清单见 `catalog/REPOS.md`。
+上表小仓名称即 GitHub 仓库链接，均为独立公开仓库。每个分仓都有独立的 `README.md`（内容、面向读者、上游来源与免责声明）、`NOTICE.md`（各上游原仓声明与整理标记说明）与 `manifest.json`（逐文件清单，含 sha256、类型、册别/期次、原路径与上游链接）。完整清单见 [`catalog/REPOS.md`](https://github.com/yoki-Clark/ahuplus-library/blob/main/catalog/REPOS.md)。
 
 ## 上游来源与致谢（16 个）
 
