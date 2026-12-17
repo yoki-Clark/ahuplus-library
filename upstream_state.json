@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-15T17:01:14+08:00",
+  "repos": {
+    "leap": {
+      "owner": "AHUer-LeapLap",
+      "repo": "Impart-Inherit",
+      "branch": "main",
+      "commit": "f2d534688125426b92f03106ee3faba8e899cff1",
+      "commit_date": "2026-11-07T11:17:23+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "cs_extra": {
+      "owner": "AnEscapedKFC",
+      "repo": "AHU-CS",
+      "branch": "main",
+      "commit": "d2fbcb6c1eba4312ab6fe7f501a85bc493e7b0c4",
+      "commit_date": "2025-01-31T22:51:30+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "ai": {
+      "owner": "DylanAo",
+      "repo": "AHU-AI-Repository",
+      "branch": "main",
+      "commit": "ed2ee827aa1918b0857d07121804024b0635b48e",
+      "commit_date": "2026-12-13T21:20:17+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "ee": {
+      "owner": "HarryWeasley3",
+      "repo": "AHU-EE-Repository",
+      "branch": "main",
+      "commit": "2718cfb4387ee48a3cb773f479a6af91f624e9cc",
+      "commit_date": "2026-07-07T17:47:44+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "security": {
+      "owner": "LaPhilosophie",
+      "repo": "AHU-CyberSecurity",
+      "branch": "master",
+      "commit": "862ce1f9eb6a8650c978bddf1873e3f1df5c97eb",
+      "commit_date": "2022-05-14T14:57:42+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "thesis": {
+      "owner": "Monoceros393",
+      "repo": "AHUThesis",
+      "branch": "master",
+      "commit": "6a06e1312123fc0176e4e5db8386051d896bbe33",
+      "commit_date": "2022-05-23T09:45:31+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "math": {
+      "owner": "QWBO111",
+      "repo": "AHU-Math",
+      "branch": "main",
+      "commit": "054bf06ab0fef40582f178114a02f5c586e33461",
+      "commit_date": "2026-11-16T22:42:18+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "cs": {
+      "owner": "TenMoons",
+      "repo": "AHU-CS-Repository",
+      "branch": "master",
+      "commit": "75c99a497d580c8e56dc088b5a514a247f183908",
+      "commit_date": "2026-12-04T21:56:31+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "ic": {
+      "owner": "Tonyseth",
+      "repo": "AHU-IC-Design-personal-Repository",
+      "branch": "main",
+      "commit": "91d9c3d93357d6f75cf01a548c0a232152b32046",
+      "commit_date": "2026-11-26T14:32:21+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "sbi": {
+      "owner": "UponNoise",
+      "repo": "AHU_SBI",
+      "branch": "main",
+      "commit": "00ad475c1cbd6eef54c943889e96616848fb61a5",
+      "commit_date": "2026-09-28T22:30:46-04:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "internet": {
+      "owner": "Zeraora-807",
+      "repo": "AHU-Internet-Exams-Archive",
+      "branch": "main",
+      "commit": "5e988c37ac06db770dac9e3e270c224f6a063e61",
+      "commit_date": "2026-11-25T18:56:33+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "kaoyan": {
+      "owner": "banana1024",
+      "repo": "ahu",
+      "branch": "master",
+      "commit": "24ee50a3071e7c09c5fc44aa1f47f5276a04c8a9",
+      "commit_date": "2019-10-21T20:46:21+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "wendian": {
+      "owner": "classmatezhu",
+      "repo": "AHU-Course",
+      "branch": "main",
+      "commit": "f32664e89ddc23f14e1f1237785dea80a7108baf",
+      "commit_date": "2024-12-26T21:04:27+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "elec_exp": {
+      "owner": "nchmz",
+      "repo": "Electronic-circuit-experiments",
+      "branch": "main",
+      "commit": "4ffc87629face9493c4dd77b4681c465f8606ac4",
+      "commit_date": "2025-05-18T17:48:43+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "report_tpl": {
+      "owner": "nchmz",
+      "repo": "Template-for-AHU-report",
+      "branch": "main",
+      "commit": "4b27c160cb71e360b493cc11fdb221843840bed3",
+      "commit_date": "2025-12-07T16:50:20+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    },
+    "physics": {
+      "owner": "zijianzhaoustc",
+      "repo": "physics-and-optoelectronic-anhui-university-",
+      "branch": "main",
+      "commit": "ac25f90d7613bd45117aa01f311aec50c530bcc5",
+      "commit_date": "2026-10-06T09:32:33+08:00",
+      "fetched_at": "2026-12-15T16:12:46+08:00"
+    }
+  }
+}

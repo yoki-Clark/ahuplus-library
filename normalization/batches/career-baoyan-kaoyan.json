@@ -1,0 +1,5327 @@
+{
+ "batch": "career-baoyan-kaoyan",
+ "notes": "保研 390 条：保研材料保持原课程名，按 type + 主题 subdir 整理（文书与模板下个人简历/简历模板/个人陈述/推荐信/联系导师/面试资料/申请表与证明，经验与攻略下经验技巧/面试资料/专业经验/研究生规划/职业发展）；热门院校模板按院校模板/<学校>保留校名，申请表与证明同组；清理 [标签]、(1)(2)、重复 .doc 扩展名、保研经验贴+ 前缀等噪声。考研 133 条：408 真题、SEU-ic考研资料、安大计算机考研（2019）、考研复试资料 保持四门独立课程（course_map 不改名）；真题试卷与答案/解析分开归试卷/答案与解析并用相同 dedupe_key 成组；安大资料用 subdir 保留初试真题/复试机试/复试笔试/数据库原理/计算机组成原理/复试面试/复试机试C程序；SEU-ic 保留 828/928 科目与年份（2023完整版 2.0/2023答案 2.0 经正文确认均为 928 A卷；2025模拟卷A=928、B卷正文=828；B卷参考答案封面误印 928 A卷，已按文件名/试卷归 828，待人工复核）。转专业 9 条：试卷/习题/说明分开，年份与学院写入文件名。近重复：同内容/近似内容用 dedupe_key 分组并保留各文件；仅文本完全一致且同格式的两对标 duplicate_of（推荐信30→29、9研究生规划/保研流程→经验技巧/保研全流程_保研指导）；其余疑似/版本差异（如个人陈述三份同文不同排版、简历15.pdf 与 16.doc 格式互补、专家推荐信王阿川 doc/docx、保研就是.../心灵鸡汤）保留并用 dedupe_key 标记。年份不编造，多年合集 year 留空、年份写进文件名；简历/推荐信中的真实姓名与证件信息未增删，沿用原资料隐私提示。",
+ "course_map": {},
+ "materials": {
+  "m_5452c2dec19c1ed6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/IT类专业",
+   "name": "上海交通大学计算机科学与工程系.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3de53bcc62cc2984": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/IT类专业",
+   "name": "中国科学院信息工程研究所.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_47c45d058e222d3c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/IT类专业",
+   "name": "北京大学信息科学技术学院计算机系.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_42e95cd80c38a4d6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/IT类专业",
+   "name": "北京大学前沿交叉学科研究院数据科学研究中心.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d9d0b0bfdfdefa05": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/IT类专业",
+   "name": "清华大学计算机科学与技术系.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fc1a4d5e4c198824": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/IT类专业",
+   "name": "清华大学软件学院.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_83a429d2cfec0e8e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/法硕文科专业",
+   "name": "上交法硕.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b5234149732e77dc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/法硕文科专业",
+   "name": "人大法硕.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7bab2b6b934ae1ed": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/法硕文科专业",
+   "name": "上外英语专业研究生英美文学方向.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9673067606ca8a84": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/法硕文科专业",
+   "name": "保研心得.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bc09b66c438f3a7a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/法硕文科专业",
+   "name": "保研成功经验.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e7aa2b18e1c3245a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/法硕文科专业",
+   "name": "北京大学法学院.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4a8d688f136fe1c0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/理工科专业",
+   "name": "湖青人物_访机械院唐军君_保研至清华大学.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8b476ffd2f7214c3": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/理工科专业",
+   "name": "一位成功保送上交的学长保研心得.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5ae39b9d3ed1449b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/理工科专业",
+   "name": "保研失败怎么办.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cbf6de9cc92f2929": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/理工科专业",
+   "name": "保研路.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2a6c303a8e8b9aa4": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "保研面试.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_68bad86b847629ba": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/理工科专业",
+   "name": "天大到南开_浅谈跨专业保研和化工保外.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d7b5f4493921aeb2": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/理工科专业",
+   "name": "对于保研_个人的一些看法和建议.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_afd47490b65c6406": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/理工科专业",
+   "name": "我的跨专业保研经历.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_75303069c918a99f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/理工科专业",
+   "name": "我的路刚刚开始_给保研学弟学妹的一点建议.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c3360020abaeac70": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/理工科专业",
+   "name": "食品科学专业_保研经历.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8a231a7232041746": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "2012年_清华五道口金融专硕_复旦经院金融专硕_面经_经管夏令营版.pdf",
+   "dedupe_key": "保研|面试|清华五道口复旦经院面经2012",
+   "duplicate_of": ""
+  },
+  "m_6ab9fd12a33a38c0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "五道口金融学院面经.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc817126e3cad512": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "说明",
+   "name": "保研人_二维码.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2363e870f0f691e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/经管专业",
+   "name": "2014年光华金融硕士保研经验合集.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d5dcda6182649328": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/经管专业",
+   "name": "厦门大学保研分享.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3ffcb875b3a2f39d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/经管专业",
+   "name": "各高校金融硕士保研申请要求汇总_2012年.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f963597ae33d3983": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "复试面试技巧.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b7f0ea8c5d9dde33": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/经管专业",
+   "name": "我是如何拿到北大金融学保研第一名的.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eb59472b51402fa3": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/经管专业",
+   "name": "清华大学五道口金融学院2015年金融专业硕士推荐免试招生说明.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_13e18d12a64776ea": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/经管专业",
+   "name": "经济金融类保研夏令营有感.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3be6576495aa9882": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/经管专业",
+   "name": "金融专业就业方向.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6723d8da3d473c0d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/经管专业",
+   "name": "金融专业难度分析.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cbeb544e154b0c14": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/经管专业",
+   "name": "金融保研经验.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f0cc07d355cac08a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业经验/经管专业",
+   "name": "金融硕保研经历分享.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d8a9d35eab72f9dd": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "清华金融专硕_上财会计_题源、预测和面经_经管夏令营版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7333009d288545f5": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "2015北大经院面经笔经.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1220dda14aa7263e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Consulting",
+   "name": "Vault_Career_Guide_to_Consulting_(2002).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5fcd1ad040dedaff": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Consulting",
+   "name": "Vault_Guide_to_the_Case_Interview_(2005).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d1e8d684bdddeff6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Consulting",
+   "name": "Vault_Guide_to_the_Top_25_Technology_Consulting_Firms_(2004).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9068fe26e24f7a12": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Consulting",
+   "name": "Vault_Guide_to_the_Top_50_Management_and_Strategy_Consulting.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_927a3f09f17fd6b7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Consumer Products & Retail",
+   "name": "Vault_Career_Guide_to_Advertising_(2004).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c7170bf49cfa244d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Consumer Products & Retail",
+   "name": "Vault_Career_Guide_to_Marketing_&_Brand_Management_(2001).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_feac5bffefa088a7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Consumer Products & Retail",
+   "name": "Vault_Career_Guide_to_the_Fashion_Industry_(2002).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bddcb1dce5877143": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Consumer Products & Retail",
+   "name": "Vault_Guide_to_Resumes,_Cover_Letters_&_Interviews_(2003).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e684a1889c5c05e6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Consumer Products & Retail",
+   "name": "Vault_Guide_to_the_International_Careers_(2004).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_269b7215022b617a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Education Center",
+   "name": "The_Vault_MBA_Career_Bible_(2004).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d9e04d89fcb00b2c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Finance",
+   "name": "Vault_Career_Guide_to_Accounting_(2005).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_82db95e259f81c69": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Finance",
+   "name": "Vault_Career_Guide_to_Investment_Banking_(2005).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ef044fd284acbd92": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Finance",
+   "name": "Vault_Career_Guide_to_Sales_&_Trading_(2004).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_be3b3a2441a9fa6b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Finance",
+   "name": "Vault_Career_Guide_to_Venture_Capital_(2001).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a1bd9c9c850a190d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Finance",
+   "name": "Vault_Guide_to_Finance_Interviews_(2005).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f67fee47cf4920ae": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Finance",
+   "name": "Vault_Guide_to_the_Top_50_Banking_Employers_(2004).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7719f3424a6e0fce": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Finance",
+   "name": "Vault_Guide_to_the_Top_Insurance_Employers_(2005).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_beb10e0ae1038cd7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Health",
+   "name": "Vault_Guide_to_Biotechnology_(2003).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_02b7b24d36e5bae1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Health",
+   "name": "Vault_Guide_to_the_Top_Pharmaceuticals_and_Biotech_Employers.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6b0637f3cf08556a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Leisure",
+   "name": "Vault_Guide_to_Schmoozing_(2002).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_71038b8ceb45d84f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Manufacturing",
+   "name": "Vault_Guide_to_the_Top_Manufacturing_Employers_(2005).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a498eab525b0a855": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "职业发展/Real Estate",
+   "name": "Vault_Guide_to_the_Real_Estate_Industry_(2003).pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_04113eb453fae673": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "2020保研大战_推免申请准备好6大资料.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_84946ae69a6a4c50": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "2020保研提高成功率要懂这7个规律.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3508c42202b303c3": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "9月面试经验分享.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0d36de4787123482": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "说明",
+   "name": "必看.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a2fd73d1885e77fd": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "导师攻略_查找导师邮箱及打听导师其他信息的攻略.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a42f022c21890f7c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "申请文书技巧_四招让你成功得到学术大牛的推荐信.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_562a85de4c576107": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "保研申请的5点注意事项及面试技巧.pdf",
+   "dedupe_key": "保研|面试|保研申请5点注意事项",
+   "duplicate_of": ""
+  },
+  "m_eb925b24e7df2d42": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "从立志保研说起.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3ec98139d14a3b96": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研夏令营所需材料大集合_实践证明保管有用.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5aff1022aaf690eb": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研交流版面常见问题汇总.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_47bfb163a5ac21f6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研全流程_保研指导.doc",
+   "dedupe_key": "保研|经验|重复文本_保研全流程",
+   "duplicate_of": ""
+  },
+  "m_236841e7a89f0b50": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研关键时间点汇总.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e356883d13214eb2": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研和夏令营经历.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fde82307de63fe8e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研心态.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf913e8eb46e636b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研政策变化解读及如何成功约导师面谈.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ae08244d817526d5": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研最基本的要求是具备保研的资格.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c2a510c07cc36c84": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研最重要的两个关隘.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ceb712f2716f5b21": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研材料文件夹目录.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9d38ae98974bca94": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研现在该做什么.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fcef4324ece1d2d9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "保研申请的5点注意事项及面试技巧.docx",
+   "dedupe_key": "保研|面试|保研申请5点注意事项",
+   "duplicate_of": ""
+  },
+  "m_22b87c729de152cc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研申请过程中的五点注意事项.docx",
+   "dedupe_key": "保研|面试|保研申请5点注意事项",
+   "duplicate_of": ""
+  },
+  "m_429819b4e4f35d3d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研经验分享1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fce6f419ce028d36": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研经验分享2.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cfa77d181b1ac0db": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研经验精华帖汇总.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd9cd1c65d8cb4d5": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "北邮师兄一点忠告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_90a071d5867a8b1d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "和导师见面时的一点经验.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a9185e6d79a86a8f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "夏令营及推免保研全攻略.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0a82fe8cc447de43": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "如何突出个性.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c5b4d57eb3f1f614": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "导师所重视的素质.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_116942a5faf16a22": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "很好很全面的保研经历总结.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f7fb9f310916f54c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "我的保研经验分享（感悟，自我定位，联系导师，面试等的经验）.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9c926dd2f2d838b5": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "普通211环境工程专业获得中科院过程所北师大夏令营offer经验.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_785ebe7e73a072d5": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "清华五道口金融专硕_复旦经院金融专硕_面经.doc",
+   "dedupe_key": "保研|面试|清华五道口复旦经院面经2012",
+   "duplicate_of": ""
+  },
+  "m_f448c538b7f7cb5b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "研究生复试英语口语集锦.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ba1c06573509e77": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "研究生找导师.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8229eedec17d8193": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "计算机网络面试题.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_848bea8abf46e450": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "中科院保研考研问题解答.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8427fe03789455f7": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "软工复试大全_2007-2010.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8756c1c2178ec8a2": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "逆袭南大之路.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0489438e1c47f23f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "简历写法.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6f855115f94d368b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研简历模板1_可直接修改.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9e8c9a5cf084a019": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "简历封面1.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8c06f0b20b0ef696": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "简历封面2.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd557d56dc4a2f72": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "说明",
+   "name": "个人简历_整理说明.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fa8a821d8e9596e3": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_01.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4abd58c2951e2c12": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_10.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_de6d72435bc36686": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_02.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5bd40daa8ab91365": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_03.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b8fa9e45bfabb90d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_04.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_77a2657466ec4282": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_05.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_040eac668ae41830": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_08.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d4c6895d1bb97ac": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_09.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d26ecf3e9a7e41d7": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_10.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a6e87ce1881e389e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_13.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eebedf46ea001a94": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_14.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_78439f4445df816a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_14.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_14329dd143e7f4cb": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_15.pdf",
+   "dedupe_key": "保研|个人简历|格式互补15与16",
+   "duplicate_of": ""
+  },
+  "m_33ab6f23947d7547": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_16.doc",
+   "dedupe_key": "保研|个人简历|格式互补15与16",
+   "duplicate_of": ""
+  },
+  "m_891a6964e4d545fb": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_18.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bac15c623f9cb490": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_19.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1c93b8fb84dd8850": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_20.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_778de8f1129987c3": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_21.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c03b2778121b52b1": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_24.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c06e295021b9b65a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_25.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_612b0ae4c4543366": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_26.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b25bd869104a0eb9": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_27.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_22b4e18135eee497": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_06.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_69a38bc6924e6f08": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_07.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d5780d5720d3bede": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_08.doc",
+   "dedupe_key": "保研|个人简历|重复范文8与9",
+   "duplicate_of": ""
+  },
+  "m_389e1ee484739e9b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_09.doc",
+   "dedupe_key": "保研|个人简历|重复范文8与9",
+   "duplicate_of": ""
+  },
+  "m_4e121f2af9a8deea": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_英文1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b87dab2f0e274059": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_英文3.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f8074081e7990cb8": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人简历",
+   "name": "保研个人简历_英文4.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a791ed1ae88471f7": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_偏出国留学.doc",
+   "dedupe_key": "保研|个人陈述|重复文本_偏出国留学",
+   "duplicate_of": ""
+  },
+  "m_6fafebfd54c381da": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_0000.doc",
+   "dedupe_key": "保研|个人陈述|近似文本_0000与1",
+   "duplicate_of": ""
+  },
+  "m_ed08b8b8d4674c71": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "英文个人陈述.doc",
+   "dedupe_key": "保研|个人陈述|重复文本_英文1",
+   "duplicate_of": ""
+  },
+  "m_82e332992722d805": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "说明",
+   "name": "个人陈述_整理说明_可能有重复.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ca368bc592b00c2a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人自述范文.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_59e7bfac9588c4f3": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_模板2.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_238797c7398f7608": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_97edcf92203d7870": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_01_新增.doc",
+   "dedupe_key": "保研|个人陈述|近似文本_0000与1",
+   "duplicate_of": ""
+  },
+  "m_696d19812d894be9": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_01_新增_2.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7a6029a90be2ecfd": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_03_新增.doc",
+   "dedupe_key": "保研|个人陈述|重复文本_偏出国留学",
+   "duplicate_of": ""
+  },
+  "m_d2737c06f5ab7f4c": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_88.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_22c6a91259f98344": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "保研材料_个人陈述.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3fb3530f27c1013e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "华中师范_个人陈述1.doc",
+   "dedupe_key": "保研|个人陈述|重复文本_华中师范与9",
+   "duplicate_of": ""
+  },
+  "m_5d8597972c8bedc6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述范文_9篇.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_40719167c8b2d3d8": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "张_个人陈述.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4cb62099f3b46cba": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_极好1.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9acc3f8d2d1698ea": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "王威_个人自述.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_788e79231ae0dedc": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "自我陈述_中文版_不完整对照.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_be8dbd2d5d778646": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "英语陈述模板_其他参考.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1e982e69fc203cc7": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_修改范例.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_11f68cbf2b288a97": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_01.doc",
+   "dedupe_key": "保研|个人陈述|重复文本_偏出国留学",
+   "duplicate_of": ""
+  },
+  "m_63e9b9e95c8a5adc": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_10.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_18bdf251212ba63d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_11.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_948bcfae8db13f7a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_12.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_54ee40d854f3ac01": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_02.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2bcd11d4f5b79f72": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_03.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_874dbb9b9eee35d8": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_04.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_33e4e654cb5c64c7": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_05.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_25e37b3c2c9f9941": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_06.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_18dd82563492b51a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_07.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bbccfa7193b2ccd7": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_08.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b7f96dd814ecc921": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_09.doc",
+   "dedupe_key": "保研|个人陈述|重复文本_华中师范与9",
+   "duplicate_of": ""
+  },
+  "m_67736f986f26d6c8": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_英文1.doc",
+   "dedupe_key": "保研|个人陈述|重复文本_英文1",
+   "duplicate_of": ""
+  },
+  "m_1834476bbb183e70": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_英文2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_72849a5fa9c4645b": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_英文3.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3ecd883c71dd997d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述",
+   "name": "个人陈述_英文4.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c251c1b0b25e025d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "个人陈述_十要十不要.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_04428a4dd0992711": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "中科大物理学院网络面试推荐信_扫描件.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0d404fde96aa6ee7": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "专家推荐信_王阿川老师.docx",
+   "dedupe_key": "保研|推荐信|近似文本_王阿川老师",
+   "duplicate_of": ""
+  },
+  "m_49d9ba3c07b7e3de": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "专家推荐信_高心丹老师.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_799ae34315950d6d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "保研推荐信.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0e22254b7db801b7": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "我的专家推荐书_02.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d1b8319098af7d1": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "我的专家推荐书_03.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e628bbf4ff1b405": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "我的专家推荐书_04.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0ab0ed857d4450f7": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "我的专家推荐书_05.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e9266fc09dd89b43": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "我的专家推荐书_06.doc",
+   "dedupe_key": "保研|推荐信|近似文本_推荐书6与推荐信15",
+   "duplicate_of": ""
+  },
+  "m_1d9e900fa519e6a0": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信.wps",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0ffcf183eabd3a26": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "推免自荐信.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9f419d5fa83de5f2": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_扫描件.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d3ab603f86dd2102": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_456d51b0faf42667": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_03.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5ca783097f45f1e5": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信模板.docx",
+   "dedupe_key": "保研|推荐信|近似模板_上海交通大学",
+   "duplicate_of": ""
+  },
+  "m_23fbb0f5aec9fe6d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "研究生给导师的自荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d1d0cb62a32f63d2": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "科大专家推荐信_王阿川老师.doc",
+   "dedupe_key": "保研|推荐信|近似文本_王阿川老师",
+   "duplicate_of": ""
+  },
+  "m_456b0eaa07ed2e98": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "说明",
+   "name": "推荐信_整理说明_可能有重复.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f83600ad649fd97a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研推荐信写法1.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bfedc2036f966162": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "经验技巧",
+   "name": "保研推荐信写法2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53148572e3a1f8e2": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信.doc",
+   "dedupe_key": "保研|推荐信|重复文本_通用21",
+   "duplicate_of": ""
+  },
+  "m_1ec19062730c34a4": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_01.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9d081cf454be1bad": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_01.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_42639ca68fd63711": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_10.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eb4ccd88fd302f42": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_11.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0e4241b146b86f82": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_12.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c7a8671f8e472f73": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_13.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7c734aa0b77ab030": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_14.doc",
+   "dedupe_key": "保研|推荐信|重复文本_14与自荐信范文",
+   "duplicate_of": ""
+  },
+  "m_3130caa631853abc": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_15.doc",
+   "dedupe_key": "保研|推荐信|近似文本_推荐书6与推荐信15",
+   "duplicate_of": ""
+  },
+  "m_69bd13061e5f8520": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_16.doc",
+   "dedupe_key": "保研|推荐信|重复文本_9与16",
+   "duplicate_of": ""
+  },
+  "m_c95a175b8de6e0c7": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_17.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_356e8d3265c2e48f": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_18.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b75eb7cda37ffd1d": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_19.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_99e1f4705592606a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_02.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5ce3ba70e7761f2f": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_21.doc",
+   "dedupe_key": "保研|推荐信|重复文本_通用21",
+   "duplicate_of": ""
+  },
+  "m_7ae8d50d78c6e244": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_23.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_807344b7a3317499": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_24.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_846e865306e84c79": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_28.doc",
+   "dedupe_key": "保研|推荐信|近似文本_28至30",
+   "duplicate_of": ""
+  },
+  "m_ee696ce2d8337891": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_29.doc",
+   "dedupe_key": "保研|推荐信|近似文本_28至30",
+   "duplicate_of": ""
+  },
+  "m_31be8f74c1086c06": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_03.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f3ae5fd8c05f897c": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_30.doc",
+   "dedupe_key": "保研|推荐信|近似文本_28至30",
+   "duplicate_of": "m_ee696ce2d8337891"
+  },
+  "m_ad2b38b7fa7113c6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_31.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_18e3fdf64df93434": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_32.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4c677b5c55c3bdcd": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_33.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d643a089f553448d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_34.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_237c73914ca21a8e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_35.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ccdc42d2db8c0a77": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_36.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3b1218dcdb7af97b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_05.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_78a1dcef4e58249a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_06.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e1877304b9370d80": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_07.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_acaa1cf55c80967b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_08.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6fc4e87ca4b8e944": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信",
+   "name": "推荐信_09.doc",
+   "dedupe_key": "保研|推荐信|重复文本_9与16",
+   "duplicate_of": ""
+  },
+  "m_6918c456d185582b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述/院校模板/上海交通大学",
+   "name": "个人综述模板.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_41602727c65c134f": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/上海交通大学",
+   "name": "推荐信模板.docx",
+   "dedupe_key": "保研|推荐信|近似模板_上海交通大学",
+   "duplicate_of": ""
+  },
+  "m_8dcbffdfc8347786": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/上海财经大学",
+   "name": "专家推荐信.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fd05160ab1e53ebc": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述/院校模板/上海财经大学",
+   "name": "个人陈述.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_77f4072cad490a6b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/上海财经大学",
+   "name": "健康检查表.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_473aa9213a255602": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/上海财经大学",
+   "name": "博士研究生专家推荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bddb169dc88284aa": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/上海财经大学",
+   "name": "教务部门证明.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_998a26f657ad903e": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "院校参考资料/上海财经大学",
+   "name": "文件下载.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4bbd56025496bad9": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "院校参考资料/东北大学",
+   "name": "2019年接收推免生工作学院联系方式汇总.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5fda6f8626bdc4a8": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/东北大学",
+   "name": "东北大学接收推荐免试研究生申请表_个人自述_填表说明.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0b5d4100ab66943e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/东北大学",
+   "name": "东北大学接收推荐免试研究生申请表_个人自述_填表说明.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_08cd498da896be37": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/中国人民大学",
+   "name": "专家推荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_55ad9d83cf6d30c7": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国人民大学",
+   "name": "成绩排名.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ec22378ab13be772": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国人民大学",
+   "name": "材料封面.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bde083da040805ca": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述/院校模板/中国传媒大学",
+   "name": "个人陈述.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8c59d2d7c9203b6d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国传媒大学",
+   "name": "中国传媒大学2018年优秀大学生夏令营申请表.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5fb50125438b2dd9": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国农业大学",
+   "name": "中国农业大学接收推荐免试硕士生、直博生申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12a6e818b20a3cfc": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/中国农业大学",
+   "name": "教授推荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f3aa8fad3adbe736": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国农业大学",
+   "name": "附件3_推免申请人基本信息表.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4396595428577550": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国地质大学",
+   "name": "2018年大学生地学夏令营安全责任协议书.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1ef44c1214cdf7d1": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国地质大学",
+   "name": "地球科学与资源学院2018年大学生地学夏令营申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a74d641a67e8876f": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国海洋大学",
+   "name": "中国海洋大学创新人才培养专项计划复议申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_98689ad4f4a3039a": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "院校参考资料/中国海洋大学",
+   "name": "学科名单.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4aa2bf0d2d39414a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国海洋大学",
+   "name": "考核表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5da0c3d4de815d08": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/中国科学技术大学",
+   "name": "推荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f1c87b9635f7e848": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "2018中科院上海天文台夏令营申请书.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_648df8c9851a8739": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "2018年梦启甬城_心动科苑_大学生暑期夏令营申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a769ae48d7563f36": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "2018年中国科学院金属研究所优秀大学生夏令营成绩证明.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a3bc36c32510ebae": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "2018年中国科学院金属研究所优秀大学生夏令营申请书.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6080f44de90f3b43": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "2018年夏令营基本信息表.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b70eabd79edea564": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "2018年蓝色海洋大学生夏令营活动汇总表.xls",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_099aa664aaa6442c": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/中国科学院大学",
+   "name": "中国科学院上海巴斯德研究所2018年夏令营及推免生推荐信.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8bb2566e15dde0e6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "中国科学院上海巴斯德研究所2018年夏令营及推免生申请表.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4fdbac520d2e0810": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "中国科学院测量与地球物理研究所2018年大学生夏令营申请表.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12cf8c7a287cbc2b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "中国科学院近代物理研究所2018年度大学生夏令营安全责任协议书.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9ce33dcddcc61da9": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "中科院近代物理所2018年大学生夏令营申请推荐表.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e87097d4b9e47aa6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "半导体所2018年黄昆半导体科学技术大学生夏令营申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ef2f44608ae91dc8": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "声学信息学科安全责任协议书.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e1874b6fa2303d59": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "高能所安全协议书.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86b534ad0e7b5aff": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中国科学院大学",
+   "name": "高能所招收2018年全国大学生夏令营申请表.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9bbbeddfe649a78e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中央民族大学",
+   "name": "中央民族大学2018年接收免试生思想政治表现审查表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3c98b221d30a70a2": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中央民族大学",
+   "name": "中央民族大学2018年接收免试生近期学习情况审查表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c05020165e346683": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "院校参考资料/中央民族大学",
+   "name": "提前面试文件链接.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bda4504a2e92828d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中央民族大学",
+   "name": "申请表_自述_推荐信.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cf02621283312639": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/中央财经大学",
+   "name": "专家推荐表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_22c001eeef942ad3": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中央财经大学",
+   "name": "全国XXXX夏令营报名表.xls",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0b4bf8862c013e30": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中央财经大学",
+   "name": "参营成果封面.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5dbf179753af2aa8": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中央财经大学",
+   "name": "复试资格审查表格.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ffdbf4d39ee0d5a6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中央财经大学",
+   "name": "安全责任协议书.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_068d8d08d27a8d88": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中央财经大学",
+   "name": "成绩排名认证.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9815c87c7f543bf": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中山大学",
+   "name": "安全知情同意书.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_75be5ceb6741f5cc": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中山大学",
+   "name": "成绩排名证明模板.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ad931d26266b02c": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/中山大学",
+   "name": "报名表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_de401535df87e8ea": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/中山大学",
+   "name": "推荐信模板.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9153dbf165b0508d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/北京大学",
+   "name": "推荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3cadeabb800d5f0d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/北京大学",
+   "name": "申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_41825f1a7bf3db8b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/北京师范大学",
+   "name": "专家推荐信_本科直博.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_94c02a9dcff31cbf": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述/院校模板/北京师范大学",
+   "name": "个人自述.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53deb443fae9632d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/北京师范大学",
+   "name": "申请表_推荐信.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a1accd7efddac56b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/北京理工大学",
+   "name": "北理专家推荐书.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6abf9830b3185cbf": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/北京航空航天大学",
+   "name": "2019年政审表_硕士.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a5188b0265421c46": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/北京航空航天大学",
+   "name": "附件二_2019年专家推荐书_博士.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a7a4bd7bb96a6ce": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/南京大学",
+   "name": "成绩证明.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bab44cb690689fa0": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/南京大学",
+   "name": "推荐信.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_81f9f7737cb901d9": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/南开大学",
+   "name": "南开大学XX学院接收2019年硕士推免生申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8531918551dcc888": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/南开大学",
+   "name": "各学院接收2019年硕士推免生（不含直博、支教保研）汇总表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8b49d1de2bf3353a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/厦门大学",
+   "name": "厦门大学博士研究生专家推荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8a4c6a706300c1e6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/厦门大学",
+   "name": "厦门大学博士研究生政治表现情况审查表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d0c31bd848975407": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述/院校模板/厦门大学",
+   "name": "厦门大学硕士自述表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8c3451d3f527c11b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/吉林大学",
+   "name": "附件1_夏令营申请表.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc30fa30eadec2e1": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/吉林大学",
+   "name": "附件2_夏令营推荐信_模板.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1f1413dcb8bbd598": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/吉林大学",
+   "name": "附件3_夏令营报名信息汇总表.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b6f26dd66ce7af0a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/同济大学",
+   "name": "专家推荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_986af2c4dab90142": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "院校参考资料/同济大学",
+   "name": "各学院接收推免生申请材料清单.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b09735c08f03718b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/同济大学",
+   "name": "同济大学接收推荐免试研究生申请表.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5b9bc391a5606229": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/同济大学",
+   "name": "同济大学研究生政治审查表.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3b5ecec371a95637": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/四川大学",
+   "name": "2018夏令营报名信息简表.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_746ac35bae14e61e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/四川大学",
+   "name": "2018申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3500e459ba020012": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/四川大学",
+   "name": "申请材料统一封面_所有材料左侧装订.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5804dc8283cb8fb8": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/大连理工大学",
+   "name": "附件一_大连理工大学硕士研究生思想政治考核表.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af53fa9d48eab5fa": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/对外经贸大学",
+   "name": "2018年优秀大学生暑期夏令营申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8d5de62c2de6e060": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述/院校模板/对外经贸大学",
+   "name": "2018年优秀大学生暑期夏令营个人陈述.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d77385919a78d19d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/对外经贸大学",
+   "name": "2018年优秀大学生夏令营专家推荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_de07179c8ef030ad": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/对外经贸大学",
+   "name": "附件1_夏令营申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_58d1656c6ee9594e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "个人陈述/院校模板/武汉大学",
+   "name": "个人陈述.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bc35290f2e5cad29": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/武汉大学",
+   "name": "申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_864e3b482a53e23b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/浙江大学",
+   "name": "浙大专家推荐书.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5a34ef2e196ffddf": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/清华大学",
+   "name": "专家推荐书.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc340fb727787c83": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/清华大学",
+   "name": "信息采集表.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c1d7a6a4348a9ca9": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/清华大学",
+   "name": "报名表_成绩证明_个人陈述_推荐信_困难补助申请.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1dae846261fe1abd": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/西北农林",
+   "name": "西北农林科技大学优秀大学生夏令营申请表_附件.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5075f5bb50b28a2a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/西北农林",
+   "name": "成绩排名证明样表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_00f42643199489e7": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/西北农林",
+   "name": "西北农林科技大学优秀大学生暑期夏令营申请表.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5ab2b7af2ccb6735": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/西北农林",
+   "name": "西北农林科技大学夏令营申请表与安全责任协议书.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d031fe68a732cb5b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/西安交通大学",
+   "name": "信息表.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_41c27952186c94a8": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/西安交通大学",
+   "name": "承诺书.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_95cf2185f055bca2": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/西安交通大学",
+   "name": "申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4d2cd55e10385096": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "推荐信/院校模板/长安大学",
+   "name": "长安大学专家推荐书.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f5563bb8263f7690": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "申请表与证明/院校模板/长安大学",
+   "name": "长安大学申请表.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aee1c463b1a00ee4": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "保研夏令营自荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c8cd4480de82ebc3": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "保研推荐信与自荐信范文.doc",
+   "dedupe_key": "保研|推荐信|重复文本_14与自荐信范文",
+   "duplicate_of": ""
+  },
+  "m_0fbc1bbf658e56d0": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "保研推荐信与自荐信范文1.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_866d33db32b83d83": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "保研自荐信_别人的.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_34a75d43f91b5da2": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "保研自荐信范文.doc",
+   "dedupe_key": "保研|联系导师|重复文本_自荐信范文与9",
+   "duplicate_of": ""
+  },
+  "m_96683b59b859332c": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "情况邮件.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_be6a22cad27ab41c": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "浙大保研自荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a1f131cedef13e07": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "第一封邮件.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_98f5e4c3e75c32bf": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "给导师的自荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_31b3a9d59ff718bb": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师自荐信.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9a7e7698c75a1dba": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "自荐信.doc",
+   "dedupe_key": "保研|联系导师|近似文本_11_14_自荐信",
+   "duplicate_of": ""
+  },
+  "m_2a252c18f70f4f25": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "自荐信_尹义龙教授.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e3169772296f9fec": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "自荐信_给老师的邮件.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fd3e0cc835134395": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_01.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c7481dcf96b3a485": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_11.doc",
+   "dedupe_key": "保研|联系导师|近似文本_11_14_自荐信",
+   "duplicate_of": ""
+  },
+  "m_6f441ef514619554": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_12.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7a141a98bdcd1edb": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_13.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1a982ff30d2be282": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_14.docx",
+   "dedupe_key": "保研|联系导师|近似文本_11_14_自荐信",
+   "duplicate_of": ""
+  },
+  "m_7c61093c6f1298b8": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_16.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ab06c8e37c7f8069": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_17.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a62659be488141a7": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_18.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2699f2601be82d3a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_19.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc98f23c0eec7095": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_02.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_45d870385cdfb9c1": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_20.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1f33589b5de616a6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_21.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2d733d40e0076d1f": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_22.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9684a51d0fc1b6a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_03.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_889201974dbdaac0": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_04.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7ed255d17378509a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_05.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5c7f80736ea3c47c": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_07.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fc29b461f68a4e94": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "联系导师",
+   "name": "联系导师_09.doc",
+   "dedupe_key": "保研|联系导师|重复文本_自荐信范文与9",
+   "duplicate_of": ""
+  },
+  "m_5555271a3e473714": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "面试英语自我介绍_经典.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_448284b6eb165fbc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "保研时英文简历和自我介绍中怎么赞美自己.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4645f5bba47e81c5": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "自我介绍_中文1.doc",
+   "dedupe_key": "保研|面试|重复文本_自我介绍中1与3",
+   "duplicate_of": ""
+  },
+  "m_f031868a5d99f467": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "自我介绍_中文2.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_626a32823d1a4cde": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "自我介绍_中文3.doc",
+   "dedupe_key": "保研|面试|重复文本_自我介绍中1与3",
+   "duplicate_of": ""
+  },
+  "m_4d4b7b974f503147": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "自我介绍_英文1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b6d0a27e22b191c6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "自我介绍_英文10.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_034fb39186a55082": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "自我介绍_英文2.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9128956c9ef5c170": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "自我介绍_英文3.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc9393cc9d0499be": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "自我介绍_英文4.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5a4ab0e4967cebdf": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "自我介绍_英文7.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4fd886a04a9e18ef": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "自我介绍_英文8.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c1cdf8734cba62c8": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "面试的内容及准备.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_50c07adbfeadefd5": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "面试英文自我介绍.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e923529087ca5bcc": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历模板",
+   "name": "简历模板_01.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_19f73f5c5e2dcca4": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历模板",
+   "name": "简历模板_10.docx",
+   "dedupe_key": "保研|简历模板|近似模板_3_10_11_12",
+   "duplicate_of": ""
+  },
+  "m_c7e66693fa2042d8": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历模板",
+   "name": "简历模板_11.docx",
+   "dedupe_key": "保研|简历模板|近似模板_3_10_11_12",
+   "duplicate_of": ""
+  },
+  "m_01e4d4604333ab3f": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历模板",
+   "name": "简历模板_12.docx",
+   "dedupe_key": "保研|简历模板|近似模板_3_10_11_12",
+   "duplicate_of": ""
+  },
+  "m_5596fd0863042fde": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历模板",
+   "name": "简历模板_02.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_873a02aa10d1d1ce": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历模板",
+   "name": "简历模板_03.docx",
+   "dedupe_key": "保研|简历模板|近似模板_3_10_11_12",
+   "duplicate_of": ""
+  },
+  "m_2319cf8e69bca1df": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历模板",
+   "name": "简历模板_04.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1de03faf2a89707e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历模板",
+   "name": "简历模板_05.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3eaae58695f68cee": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历模板",
+   "name": "简历模板_06.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_38774f7c8a06e57b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历模板",
+   "name": "简历模板_07.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d6d5678279b5f4dc": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历模板",
+   "name": "简历模板_08.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ce4ad9c040c567ac": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历模板",
+   "name": "简历模板_09.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4a8681426746aa38": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "说明",
+   "name": "简历模板_更多模板链接.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_250dbb346df5ff62": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "研究生规划",
+   "name": "专业硕士与学术硕士的区别.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6197506747733d3d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "研究生规划",
+   "name": "保研夏令营经验.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c81ca212deaa8540": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "研究生规划",
+   "name": "保研就是这样.doc",
+   "dedupe_key": "保研|经验|近似文本_保研就是这样与心灵鸡汤",
+   "duplicate_of": ""
+  },
+  "m_2f9d76e521db51f9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "研究生规划",
+   "name": "保研流程.doc",
+   "dedupe_key": "保研|经验|重复文本_保研全流程",
+   "duplicate_of": "m_47bfb163a5ac21f6"
+  },
+  "m_f62899b53194c739": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "研究生规划",
+   "name": "保研流程及注意事项.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f24349fffe1b9ec1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "研究生规划",
+   "name": "关于保研.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_35f427d3e10f90f1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "研究生规划",
+   "name": "大四保研学姐的话_明白自己真的是太差了.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2c341180b91e1fc0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "研究生规划",
+   "name": "如何安排保研后的生活.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b602d04e69139723": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "研究生规划",
+   "name": "心灵鸡汤.doc",
+   "dedupe_key": "保研|经验|近似文本_保研就是这样与心灵鸡汤",
+   "duplicate_of": ""
+  },
+  "m_1f948ca8dbc8ac2f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "研究生规划",
+   "name": "研究生问题大全.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8fc113a16caf96a1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "研究生规划",
+   "name": "请问问自己为什么要读研.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7867c0cd63214455": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2009",
+   "subdir": "",
+   "name": "2009年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2009|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_a51847417dcad0f9": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2010",
+   "subdir": "",
+   "name": "2010年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2010|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_7441da7c20747fb5": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2011",
+   "subdir": "",
+   "name": "2011年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2011|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_d34d7378b0389340": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2012",
+   "subdir": "",
+   "name": "2012年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2012|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_1a3b76ceeccbf349": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2013",
+   "subdir": "",
+   "name": "2013年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2013|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_400d22d3c21feae1": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2014",
+   "subdir": "",
+   "name": "2014年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2014|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_54ff1b454f742136": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2015",
+   "subdir": "",
+   "name": "2015年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2015|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_93c5cb3465c1141c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2016",
+   "subdir": "",
+   "name": "2016年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2016|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_6799d0c083d9a32f": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2017",
+   "subdir": "",
+   "name": "2017年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2017|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_411bf95ad1c23407": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2018|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_a50bd04914b55d04": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2019|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_97ee67dd49d648e2": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2020",
+   "subdir": "",
+   "name": "2020年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2020|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_041f3f9509475584": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2021",
+   "subdir": "",
+   "name": "2021年_计算机408统考真题_解析.pdf",
+   "dedupe_key": "408|2021|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_7acd6c531c2f1ae3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2009",
+   "subdir": "",
+   "name": "2009年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2009|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_37079ff4cc05c5bf": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2010",
+   "subdir": "",
+   "name": "2010年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2010|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_7a439c769b869dde": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2011",
+   "subdir": "",
+   "name": "2011年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2011|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_5864242595ba8162": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2012",
+   "subdir": "",
+   "name": "2012年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2012|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_e54e3f190a2fa38d": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2013",
+   "subdir": "",
+   "name": "2013年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2013|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_20d63df84e723fc7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2014",
+   "subdir": "",
+   "name": "2014年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2014|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_81ba117934e35c1b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2015",
+   "subdir": "",
+   "name": "2015年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2015|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_a9bc8ac39da1e8eb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2016",
+   "subdir": "",
+   "name": "2016年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2016|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_f2b1574a0644fbc0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2017",
+   "subdir": "",
+   "name": "2017年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2017|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_bf87c69f80fc64c5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2018|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_b815d72b5aec0480": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2019|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_d2cdc41a5f58ad42": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2020",
+   "subdir": "",
+   "name": "2020年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2020|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_e392dc867ca46b76": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2021",
+   "subdir": "",
+   "name": "2021年_计算机408统考真题_试卷.pdf",
+   "dedupe_key": "408|2021|初试|统考真题",
+   "duplicate_of": ""
+  },
+  "m_af2e33d7d630421d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "2025",
+   "subdir": "",
+   "name": "2025年_928_模拟卷A_答案.pdf",
+   "dedupe_key": "SEU-ic|928|2025|模拟|A卷",
+   "duplicate_of": ""
+  },
+  "m_b1c8fea9574dd1c4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2025",
+   "subdir": "",
+   "name": "2025年_928_模拟卷A_试卷.pdf",
+   "dedupe_key": "SEU-ic|928|2025|模拟|A卷",
+   "duplicate_of": ""
+  },
+  "m_a659dc6b9724d394": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "2025",
+   "subdir": "",
+   "name": "2025年_828_模拟卷B_答案.pdf",
+   "dedupe_key": "SEU-ic|828|2025|模拟|B卷",
+   "duplicate_of": ""
+  },
+  "m_9ffc9f4e86bb938f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2025",
+   "subdir": "",
+   "name": "2025年_828_模拟卷B_试卷.pdf",
+   "dedupe_key": "SEU-ic|828|2025|模拟|B卷",
+   "duplicate_of": ""
+  },
+  "m_dfd125aa6bcc2d49": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2026",
+   "subdir": "",
+   "name": "2026年_828_模拟卷_试卷.pdf",
+   "dedupe_key": "SEU-ic|828|2026|模拟|模拟卷",
+   "duplicate_of": ""
+  },
+  "m_226d188e506a8567": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2023",
+   "subdir": "",
+   "name": "2023年_928_硕士研究生入学考试_A卷_试卷.pdf",
+   "dedupe_key": "SEU-ic|928|2023|初试|A卷",
+   "duplicate_of": ""
+  },
+  "m_10e26e741a056b1c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2023",
+   "subdir": "",
+   "name": "2023年_928_硕士研究生入学考试_A卷_答案.pdf",
+   "dedupe_key": "SEU-ic|928|2023|初试|A卷",
+   "duplicate_of": ""
+  },
+  "m_aa7c1a81dfa90b8b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "928模拟部分考频统计.xls",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_764d25c4adeb2ed7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "东大928历年真题_2008-2023_试卷.pdf",
+   "dedupe_key": "SEU-ic|928|2008-2023|历年真题",
+   "duplicate_of": ""
+  },
+  "m_62efdc20f163112e": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "东大928历年真题_2008-2023_答案.pdf",
+   "dedupe_key": "SEU-ic|928|2008-2023|历年真题",
+   "duplicate_of": ""
+  },
+  "m_e75f9bc680728e49": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "堵国梁_课后答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_115e525ceeb8bb1b": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "堵国梁课本错误校对.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_728ed89b9ab16d68": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "学长笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf571c25bb121e7c": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数电笔记总结.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_38fdcc7f5f031e45": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模拟电子电路基础_堵国樑_2019版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c692a620f14cee83": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电笔记总结.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5b0bb1fecf5c2e9b": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电子技术基础_模拟_第6版_学习指导_康华光.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d9de6104a4327394": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电子技术基础_数字部分_第六版_学习辅导与习题解答_康光华.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4dffaa83f7611b0b": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电子电路基础学习指导_配刘京南版_03-07真题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd0e30e75017109a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "笔记.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_053c8d48f0e44750": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f228e7da607751c1": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1组合逻辑电路习题_必做.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_03087c81078136f6": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "3典型时序小结_必做.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_08383a874296bafc": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数电第1次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_88a5721d69e67099": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数电第2次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_24185a664c855f92": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数电第3次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c07060dd87ec41cb": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数电第4次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_db146d9c20212f44": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数电第5次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1d8969e2039c4894": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数电第6次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5678b23f6fc2240f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电习题补充1_功率放大习题_必做.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f286a53b42aea352": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电第10次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3937082223dbe502": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电第12次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9528cdcb166c2cf": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电第13次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5850a0a00e31314f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电第1次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4dfa99bf4dc246e4": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电第2次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_651f3bc7173be96a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电第3次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f559f2852e93ce91": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电第4次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a0c4a37c11b53226": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电第5次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d3e5ac49dc2fb0eb": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电第6次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bef2bfbbf9e2ed02": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电第8次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc5b1f63feb3e726": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电第9次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1921b985b142a551": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2025",
+   "subdir": "",
+   "name": "2025年_东南大学828_硕士研究生入学考试_试卷及答案.pdf",
+   "dedupe_key": "SEU-ic|828|2025|初试|真题",
+   "duplicate_of": ""
+  },
+  "m_151f478c38e5bd48": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "东南大学828历年真题_2003-2024_试卷及答案.pdf",
+   "dedupe_key": "SEU-ic|828|2003-2024|历年真题",
+   "duplicate_of": ""
+  },
+  "m_1b3b4dd156d1541e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2019",
+   "subdir": "初试真题",
+   "name": "2019年_833计算机专业基础综合_初试真题_试卷.docx",
+   "dedupe_key": "安大计算机|833|2019|初试|真题",
+   "duplicate_of": ""
+  },
+  "m_3892de046ff5c310": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2013",
+   "subdir": "复试机试",
+   "name": "2013年_机试真题_试卷.pdf",
+   "dedupe_key": "安大计算机|2013|复试|机试",
+   "duplicate_of": ""
+  },
+  "m_fb5cef1c3f8895d5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2014",
+   "subdir": "复试机试",
+   "name": "2014年_机试真题_试卷.pdf",
+   "dedupe_key": "安大计算机|2014|复试|机试",
+   "duplicate_of": ""
+  },
+  "m_467559e5fab34121": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2015",
+   "subdir": "复试机试",
+   "name": "2015年_机试真题_试卷.pdf",
+   "dedupe_key": "安大计算机|2015|复试|机试",
+   "duplicate_of": ""
+  },
+  "m_2898eeafc913d29c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2016",
+   "subdir": "复试机试",
+   "name": "2016年_机试真题_试卷.pdf",
+   "dedupe_key": "安大计算机|2016|复试|机试",
+   "duplicate_of": ""
+  },
+  "m_7ae0e524dadb21fe": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2017",
+   "subdir": "复试机试",
+   "name": "2017年_机试真题_试卷.pdf",
+   "dedupe_key": "安大计算机|2017|复试|机试",
+   "duplicate_of": ""
+  },
+  "m_1850cd3639aa6ed9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2018",
+   "subdir": "复试机试",
+   "name": "2018年_机试真题_试卷.pdf",
+   "dedupe_key": "安大计算机|2018|复试|机试",
+   "duplicate_of": ""
+  },
+  "m_2e98fec9937cecd1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "复试笔试",
+   "name": "2013-2016年_复试笔试真题_试卷.pdf",
+   "dedupe_key": "安大计算机|2013-2016|复试|笔试",
+   "duplicate_of": ""
+  },
+  "m_be24bfd9b4f601e5": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2018",
+   "subdir": "复试笔试",
+   "name": "2018年_复试笔试真题_答案.pdf",
+   "dedupe_key": "安大计算机|2018|复试|笔试",
+   "duplicate_of": ""
+  },
+  "m_0d97ee1e194e2438": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2017",
+   "subdir": "复试笔试",
+   "name": "2017年_复试笔试真题_试卷.pdf",
+   "dedupe_key": "安大计算机|2017|复试|笔试",
+   "duplicate_of": ""
+  },
+  "m_24013229d7ff732e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2018",
+   "subdir": "复试笔试",
+   "name": "2018年_复试笔试真题_试卷.pdf",
+   "dedupe_key": "安大计算机|2018|复试|笔试",
+   "duplicate_of": ""
+  },
+  "m_4adb735409d8e039": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "复试面试",
+   "name": "面试真题问题1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_815c5d765d7e900d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "复试面试",
+   "name": "面试真题问题2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_74e0f52c353a9f51": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "复试面试",
+   "name": "面试真题问题3.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5c41ada8081c65f8": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据库原理",
+   "name": "ER图习题_附答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_749f57d08a60747c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2005-2006",
+   "subdir": "数据库原理",
+   "name": "2005-2006学年_第二学期_期末_数据库原理_A卷_试卷.pdf",
+   "dedupe_key": "数据库原理|2005-2006|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_726196b4840cb19e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2005-2006",
+   "subdir": "数据库原理",
+   "name": "2005-2006学年_第二学期_期末_数据库原理_B卷_试卷.pdf",
+   "dedupe_key": "数据库原理|2005-2006|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_48b0222f6218ee87": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "数据库原理",
+   "name": "2008-2009学年_第二学期_期末_数据库原理_A卷_试卷.pdf",
+   "dedupe_key": "数据库原理|2008-2009|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c9dd3a5bb1e84e3b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "数据库原理",
+   "name": "2009-2010学年_期末_数据库原理及应用_试卷及答案.pdf",
+   "dedupe_key": "数据库原理及应用|2009-2010||期末|试卷及答案",
+   "duplicate_of": ""
+  },
+  "m_e40d219dbc66ca9a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "数据库原理",
+   "name": "2014-2015学年_第二学期_期末_数据库设计与应用_A卷_试卷.pdf",
+   "dedupe_key": "数据库设计与应用|2014-2015|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0ab5d25483f6e3fd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "数据库原理",
+   "name": "2015-2016学年_第一学期_期末_数据库原理_A卷_试卷.pdf",
+   "dedupe_key": "数据库原理|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_79594033407edcda": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据库原理",
+   "name": "数据库原理及其应用教程_苗雪兰_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0c630e74b0304bf8": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "数据库原理",
+   "name": "数据库原理_期末模拟试题_试卷.pdf",
+   "dedupe_key": "数据库原理|||模拟|期末模拟试题",
+   "duplicate_of": ""
+  },
+  "m_267d81ead732c2f9": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据库原理",
+   "name": "数据库_各章节习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5acb91a136ca9681": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2014",
+   "subdir": "复试机试C程序",
+   "name": "2014_1.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd6675d78a17b319": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2014",
+   "subdir": "复试机试C程序",
+   "name": "2014_2.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ea5d9b2dd284530c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2014",
+   "subdir": "复试机试C程序",
+   "name": "2014_3.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7d37868e333ed01d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2015",
+   "subdir": "复试机试C程序",
+   "name": "2015_1.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_13b60bf725b3cc2f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2015",
+   "subdir": "复试机试C程序",
+   "name": "2015_2.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e6242e3a35e9c600": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2016",
+   "subdir": "复试机试C程序",
+   "name": "2016_1.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4c44114879b91013": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2016",
+   "subdir": "复试机试C程序",
+   "name": "2016_2.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eeea38c5f50ef489": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2016",
+   "subdir": "复试机试C程序",
+   "name": "2016_3.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd5d92102af91929": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2017",
+   "subdir": "复试机试C程序",
+   "name": "2017_1.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_38f418798adf7235": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2017",
+   "subdir": "复试机试C程序",
+   "name": "2017_2.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3ebfd0b40f62dcc4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2017",
+   "subdir": "复试机试C程序",
+   "name": "2017_3.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9cfd10f3bbacd19a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2018",
+   "subdir": "复试机试C程序",
+   "name": "2018_1.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_93a3f8f7b491ef5d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2018",
+   "subdir": "复试机试C程序",
+   "name": "2018_2.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_85c6047479da7588": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2018",
+   "subdir": "复试机试C程序",
+   "name": "2018_3.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_22c6203f5d2ec970": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2005-2006",
+   "subdir": "计算机组成原理",
+   "name": "2005-2006学年_第二学期_期末_计算机组成与结构_B卷_答案.pdf",
+   "dedupe_key": "计算机组成与结构|2005-2006|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_c9991cec7cc18084": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2007-2008",
+   "subdir": "计算机组成原理",
+   "name": "2007-2008学年_第一学期_期末_计算机组成与结构_A卷_答案.pdf",
+   "dedupe_key": "计算机组成与结构|2007-2008|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fa5172db70f001ac": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2007-2008",
+   "subdir": "计算机组成原理",
+   "name": "2007-2008学年_第一学期_期末_计算机组成与结构_B卷_答案.pdf",
+   "dedupe_key": "计算机组成与结构|2007-2008|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_16aa59d1dfb29518": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "计算机组成原理",
+   "name": "2010-2011学年_第二学期_期末_计算机组成与结构_A卷_答案.pdf",
+   "dedupe_key": "计算机组成与结构|2010-2011|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_47688190b2e78827": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "计算机组成原理",
+   "name": "2012-2013学年_第二学期_期末_计算机组成与结构_B卷_试卷及答案.pdf",
+   "dedupe_key": "计算机组成与结构|2012-2013|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_88985977defb9336": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机组成原理",
+   "name": "计算机组成原理_填空与解答题题库.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eb720fde92b2a7d0": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机组成原理",
+   "name": "计算机组成原理_选择题题库.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b67732af5e984d99": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "408知识点",
+   "name": "408综合笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_02472e9661b86c34": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "408知识点",
+   "name": "考研复试中可能会被问到的40个问题_提前准备.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9064bf1d593817b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "408知识点",
+   "name": "计算机基础主干知识_详细拓展版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ae0351bdf1665f8a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "面试资料",
+   "name": "考研英语口语复试模板_可直接打印.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf36eed5e9931ca4": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业英语",
+   "name": "计算机专业英语_相关论文摘要.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8334caebac236588": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "专业英语",
+   "name": "计算机考研复试面试_计算机专业英语篇.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c9c3045e0b39da66": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统",
+   "name": "操作系统常见问题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d6cfc950901b8518": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统",
+   "name": "计算机考研复试面试常问问题_操作系统篇.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_10bbabf9df70f6c3": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据库",
+   "name": "数据库常见问题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_20193ece61dc67da": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据库",
+   "name": "计算机考研复试面试常问问题_数据库篇.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b96cf292090ecb19": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构",
+   "name": "计算机考研复试面试常问问题_数据结构篇.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2226565dfddbd449": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "简历",
+   "name": "如何修改简历.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c2cde4e6eb27d80d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机组成原理",
+   "name": "计算机考研复试面试常问问题_计算机组成原理篇.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_73c20ea967b59583": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "编程语言",
+   "name": "计算机考研复试面试常问问题_编程语言篇.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6810fc869dedb8a2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机网络",
+   "name": "计算机网络_王道知识点整理.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_89c354cf5c3d1d43": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机网络",
+   "name": "计算机考研复试面试常问问题_计算机网络篇.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_94625169f9ae82b2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机网络",
+   "name": "计算机考研复试面试常问问题_计算机网络篇2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_27a4ce253cbe0b86": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "软件工程与设计模式",
+   "name": "计算机考研复试面试常问问题_软件工程篇.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b1e7ef454fc04683": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "软件工程与设计模式",
+   "name": "设计模式.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3985195309f096f5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_安徽大学理工科转专业_高数_试卷.pdf",
+   "dedupe_key": "转专业|2019||其他|理工科高数",
+   "duplicate_of": ""
+  },
+  "m_501354be0aeeccfc": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2021",
+   "subdir": "",
+   "name": "2021级_转数学院_试卷.pdf",
+   "dedupe_key": "转专业|2021||其他|数学学院",
+   "duplicate_of": ""
+  },
+  "m_0f78a65fe183efe3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2022",
+   "subdir": "",
+   "name": "2022级_转数院_试卷.pdf",
+   "dedupe_key": "转专业|2022||其他|数学学院",
+   "duplicate_of": ""
+  },
+  "m_f3e2147e722c558a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2023",
+   "subdir": "",
+   "name": "2023级_大统转专业_试卷.pdf",
+   "dedupe_key": "转专业|2023||其他|大统",
+   "duplicate_of": ""
+  },
+  "m_643b81806e47ada4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2023",
+   "subdir": "",
+   "name": "2023级_电气工程与自动化学院_电气转专业_试卷.pdf",
+   "dedupe_key": "转专业|2023||其他|电气工程与自动化学院",
+   "duplicate_of": ""
+  },
+  "m_40cf03a0a94a2db3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2021",
+   "subdir": "",
+   "name": "2021级_转计院软工计科_C语言_笔面试真题.docx",
+   "dedupe_key": "转专业|2021||其他|计算机学院_C语言",
+   "duplicate_of": ""
+  },
+  "m_d6cfb497f709ffd7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2023",
+   "subdir": "",
+   "name": "2023级_转计科_C语言笔试_试卷.pdf",
+   "dedupe_key": "转专业|2023||其他|计算机学院_C语言",
+   "duplicate_of": ""
+  },
+  "m_f731d7d47c557c88": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "转专业资料说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a0abd47917aca939": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "转专业高数必做120题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  }
+ }
+}

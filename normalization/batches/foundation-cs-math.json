@@ -1,0 +1,6057 @@
+{
+ "batch": "foundation-cs-math",
+ "notes": "跨学院共享课程按 subdir/types 细分；代码/实验目录保留原相对目录（subdir），不拆散 include 与工程结构。试卷年份/学期优先按正文与文件名核对，能明确为期末者归期末；未标注期次的普通试卷归「其他」或按期末推断。复变函数与复变函数与数理方程视为两门不同课程，未做 course_map 合并。数据结构：Fin_* 系列多为中文命名同一考试的另一格式（doc→pdf）副本，保留并同 dedupe_key；Fin_20-21_A_Paper 与 2020-2021数据结构期末A卷 同内容（正文逐句比对），后者保留，前者标 duplicate_of；2022-2023 B 卷/答案、2020-2021(2)期中卷分别标 duplicate_of 主条目；AMS归档 下的作业/recitation/unit 与主目录同名文件经正文比对均有差异（作业学期 AUTUM→SPRI、部分 recitation 答案/表格行不同、unit 多/少若干页），按「不同版本保留两条」全部保留，仅用 dedupe_key 归组，不标 duplicate_of；SBI Practice/Practice Exams 与作业保留原目录 subdir；其他学院参考试卷中 2018-2019 A(1).pdf 与 Fin_18-19_A_Paper 正文完全不同（同标 A 卷），均保留且 dedupe_key 区分；Fin_13-14_B_Paper&Key 与 其他学院参考试卷/2013-2014（2）数据结构试卷（A）.doc 正文逐句一致（90 句全同），但一处标 B 卷第一学期、一处标 A 卷第二学期，按不确定均保留，待人工复核。离散数学：根目录 2022-2023 期末 A 卷 docx、2019-2020 A 卷 pdf、2010-2011 A 卷 doc 分别与目录内副本/定稿重复，保留目录内版本并标 duplicate_of；2009-2011 年 doc 与 pdf 为同考试不同格式，均保留；通用资料/第01-18周 PDF 文本高度重复（Final/非最终/不同周），按原周次与版本保留，不做 duplicate_of；方世昌习题解答两份扫描版未验证内容是否同一扫描，均保留并同 dedupe_key；离散a卷1/2.pdf 为无文本扫描件，年份未知待复核。操作系统：1.doc/3.doc、2.doc/4.doc 按题干与答案核对配成试卷1/2；通用资料/资料/1(期末神秘文件).docx 与 Practice/excercise/1.docx 内容大体同源但后者加中文翻译，均保留；yexiaol.pptx 实为 pthread 代码示例课件。计算机网络：2026-2027 期中官方版（图片）与考生回忆版（文字）均保留；复习资料/final.doc/pdf 与 计网_202501131633_24424.pdf 为图片扫描件、无文本层，暂分别按期末试卷/复习资料归类，待人工复核；2025-2026 期中试卷保留 -v2 版本标记。复变函数：期末/2018期中、2020期中答案、2021期中 正文为大学物理（电场/高斯定理）内容，疑为来源仓库存放错位，文件名按实际内容标大学物理，仍留在复变函数课程下待复核；2019期中答案与 2019-2020 复变期中A卷可能配对但未逐题验证；23夏复变期末光电两份文本完全相同，保留含 5 张图的较大文件，较小无图版标 duplicate_of；许振朋讲义 CF3 两份文本/图片数略有差异，均保留并以版本2区分；2018-2019数理方法期末试卷（7页，含手写解答）与 18-19期末A（6页，纯试卷）为同考试不同内容，均保留；期末/一张试卷 6 张图片经逐张查看为两份试卷（4 页期末卷 ba7d/fa02/de9f/794a 与 2021-2022 二学期期中 2 页 QQ48/QQ43），已分别命名并归档到期中/期末。复变函数与数理方程：2024-2025-1 复变期中A卷.docx（正文题头为复变函数与积分变换）与 2024 集电回忆版 md 均为同校同期期中但内容/题头不同，均保留待复核。工程制图：自动化类 A 卷答案原文件名含教师姓名，命名时已去除。需人工复核：数据结构 Fin_13-14_B vs 其他学院 (2)A 卷型/学期冲突；计算机网络 final/计网_20250113 扫描内容；复变函数 2018/2020/2021 期中错放物理、2019期中答案配对；离散数学 离散a卷1/2 年份；数据结构 通用资料/AMS归档/复习材料/简历.docx 含个人姓名手机号邮箱等 PII。",
+ "course_map": {},
+ "materials": {
+  "m_a4eec44f94e8fbd5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2025",
+   "subdir": "",
+   "name": "2025学年_期中_信号与系统_部分题目_试卷.pdf",
+   "dedupe_key": "信号与系统|2025||期中|部分题目",
+   "duplicate_of": ""
+  },
+  "m_816f824babbaa022": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_727f0f59fc15b537": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期中_信号与系统_试卷.pdf",
+   "dedupe_key": "信号与系统|2023-2024||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_56be5d03e81dda64": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_期中_信号与系统_试卷.pdf",
+   "dedupe_key": "信号与系统|2024-2025||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_68e43e3932998951": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_信号与系统_A卷_试卷.pdf",
+   "dedupe_key": "信号与系统|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4cc39db9d8359a8b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_信号与系统_B卷_试卷.pdf",
+   "dedupe_key": "信号与系统|2019-2020|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_c22de7c8c5c8c46c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_信号与系统_A卷_试卷.pdf",
+   "dedupe_key": "信号与系统|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_df7ac6a4db35820f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_信号与系统_A卷_试卷_扫描版.pdf",
+   "dedupe_key": "信号与系统|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8f3c42e44a5019cd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_信号与系统_B卷_试卷_扫描版.pdf",
+   "dedupe_key": "信号与系统|2019-2020|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_9b78a7a62bbd7f8c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_信号与系统_A卷_试卷.pdf",
+   "dedupe_key": "信号与系统|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c878ceb1b0501b9a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_信号与系统_A卷_试卷.pdf",
+   "dedupe_key": "信号与系统|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ce626cfe614370db": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_信号与系统_A卷_答案.pdf",
+   "dedupe_key": "信号与系统|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c6cee19e9ebb65e3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2025-2026",
+   "subdir": "本学院试卷",
+   "name": "2025-2026学年_第二学期_期中_信号与系统_考生回忆版_试卷.pdf",
+   "dedupe_key": "信号与系统|2025-2026|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_a0f628ce956f8350": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2025-2026",
+   "subdir": "本学院试卷",
+   "name": "2025-2026学年_第二学期_期末_信号与系统_A卷_重难题摘选_试卷.pdf",
+   "dedupe_key": "信号与系统|2025-2026|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b861ce536e939065": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期中_信号与系统_试卷.pdf",
+   "dedupe_key": "信号与系统|2017-2018|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_66b945d48d04692e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_信号与系统_A卷_试卷及答案.doc",
+   "dedupe_key": "信号与系统|2011-2012|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5ed8d8cb16222f11": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_信号与系统_B卷_答案.doc",
+   "dedupe_key": "信号与系统|2011-2012|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_20b5bea432b3d937": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_信号与系统_B卷_试卷.doc",
+   "dedupe_key": "信号与系统|2011-2012|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_d9d75a69f7205899": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第二学期_期末_信号与系统_A卷_试卷及答案.pdf",
+   "dedupe_key": "信号与系统|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_bfd2b385ef4df33e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_信号与系统_A卷_试卷及答案.doc",
+   "dedupe_key": "信号与系统|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_52217cbd01ac9c89": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第二学期_期末_信号与系统_A卷_试卷.doc",
+   "dedupe_key": "信号与系统|2014-2015|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ce18ce16548dd6f7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第二学期_期末_信号与系统_A卷_试卷.doc",
+   "dedupe_key": "信号与系统|2015-2016|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_17bd6f22364eea8b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第二学期_期末_信号与系统_A卷_试卷.docx",
+   "dedupe_key": "信号与系统|2015-2016|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_48d4983f534c7c4b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_信号与系统_A卷_试卷.doc",
+   "dedupe_key": "信号与系统|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c5e2a9f8264f387b": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c10ba206f70ed248": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "其他学院参考试卷",
+   "name": "复变函数_期末_试卷.pdf",
+   "dedupe_key": "复变函数|||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_6d4fd54f2c5581ab": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "其他学院参考试卷",
+   "name": "2011-2012学年_第二学期_期末_复变函数_A卷_试卷.pdf",
+   "dedupe_key": "复变函数|2011-2012|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0dd52c48490acb09": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "其他学院参考试卷",
+   "name": "2011-2012学年_第一学期_期末_数理方法_A卷_答案.doc",
+   "dedupe_key": "数理方法|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b264d39049c6d500": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "其他学院参考试卷",
+   "name": "2011-2012学年_第一学期_期末_数理方法_A卷_试卷.doc",
+   "dedupe_key": "数理方法|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d2ae8dddecf8faf9": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "其他学院参考试卷",
+   "name": "2012-2013学年_第一学期_期末_数理方法_A卷_答案.doc",
+   "dedupe_key": "数理方法|2012-2013|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b8d4307699d7fbee": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "其他学院参考试卷",
+   "name": "2012-2013学年_第一学期_期末_数理方法_A卷_试卷.pdf",
+   "dedupe_key": "数理方法|2012-2013|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_dea74fad86d9651a": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "其他学院参考试卷",
+   "name": "2013-2014学年_第一学期_期末_数理方法_A卷_答案.doc",
+   "dedupe_key": "数理方法|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1268e9391dd0f12d": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "其他学院参考试卷",
+   "name": "2013-2014学年_第一学期_期末_数理方法_A卷_试卷.doc",
+   "dedupe_key": "数理方法|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b56d669ab5fb8aef": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "其他学院参考试卷",
+   "name": "2014-2015学年_第一学期_期末_数理方法_A卷_答案.doc",
+   "dedupe_key": "数理方法|2014-2015|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_29bad30c6b292098": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "其他学院参考试卷",
+   "name": "2014-2015学年_第一学期_期末_数理方法_A卷_试卷.doc",
+   "dedupe_key": "数理方法|2014-2015|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4687c5c3f3d2b2fb": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "其他学院参考试卷",
+   "name": "2015-2016学年_第一学期_期末_数理方法_A卷_答案.pdf",
+   "dedupe_key": "数理方法|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b80d597b832171bc": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "其他学院参考试卷",
+   "name": "2015-2016学年_第一学期_期末_数理方法_A卷_试卷.pdf",
+   "dedupe_key": "数理方法|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b41d98d93d10d989": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "复变函数_复习大纲.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a4e89356f6e13d5f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "复变函数_课后习题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_07bad489bf4569f9": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_复变函数与数理方程_答案.pdf",
+   "dedupe_key": "复变函数与数理方程|2023-2024|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_e10c55bfcef6403c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期中_复变函数与数理方程_答案.pdf",
+   "dedupe_key": "复变函数与数理方程|2024-2025|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_038ffd921b7f3d98": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_复变函数_A卷_试卷.pdf",
+   "dedupe_key": "复变函数|2019-2020|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_eee572a8c3f28ca7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期中_复变函数_试卷.pdf",
+   "dedupe_key": "复变函数|2021-2022||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_0ea55401d638e871": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_期中_复变函数_试卷.pdf",
+   "dedupe_key": "复变函数|2022-2023||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_7f98be2e081e80b9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_期中_复变函数_试卷及答案.pdf",
+   "dedupe_key": "复变函数|2025-2026||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_f90c026186af8f22": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_复变函数与数理方程_试卷.pdf",
+   "dedupe_key": "复变函数与数理方程|2023-2024|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_01e0cb3a29a2cb33": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期中_复变函数与数理方程_试卷.pdf",
+   "dedupe_key": "复变函数与数理方程|2024-2025|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_04181e7d64fb8a69": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "复变函数_期中_未知年份_试卷.pdf",
+   "dedupe_key": "复变函数|||期中|未知年份",
+   "duplicate_of": ""
+  },
+  "m_27dc6bbd5fa7c636": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_数学物理方法_A卷_试卷.pdf",
+   "dedupe_key": "数学物理方法|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5b3a86f32f3e4845": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_复变函数_A卷_答案.docx",
+   "dedupe_key": "复变函数|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_bc83f323d5c1dceb": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_复变函数_B卷_答案.docx",
+   "dedupe_key": "复变函数|2019-2020|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_56a421fc08c7f1d2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_复变函数_A卷_试卷.docx",
+   "dedupe_key": "复变函数|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2de7df161d96872b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_复变函数_B卷_试卷.docx",
+   "dedupe_key": "复变函数|2019-2020|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_9a8312c187b0799f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_数学物理方法_试卷.pdf",
+   "dedupe_key": "数学物理方法|2019-2020|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_259631c609c09514": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_数理方法_A卷_试卷.pdf",
+   "dedupe_key": "数理方法|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1f6251ab7d531b80": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_数理方法_A卷_答案.pdf",
+   "dedupe_key": "数理方法|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b7c6f8f4ad8a1ba2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_数理方法_A卷_试卷.pdf",
+   "dedupe_key": "数理方法|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ee47505dfecee877": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_数理方法_A卷_答案.pdf",
+   "dedupe_key": "数理方法|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1e98c8f2ecc85759": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第一学期_期末_数理方法_A卷_试卷.doc",
+   "dedupe_key": "数理方法|2014-2015|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_01c123069f60f582": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第一学期_期末_数理方法_A卷_答案.pdf",
+   "dedupe_key": "数理方法|2014-2015|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_328733e40325d2da": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_数学物理方法_A卷_试卷及答案.pdf",
+   "dedupe_key": "数学物理方法|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_00bb758d9e0928bc": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018学年_期中_大学物理_试卷.pdf",
+   "dedupe_key": "大学物理|2018||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_1cbbd2009d96ed54": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期中_复变函数_A卷_试卷.doc",
+   "dedupe_key": "复变函数|2019-2020||期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_751fb767f0af49e9": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期中_复变函数_A卷_答案.doc",
+   "dedupe_key": "复变函数|2019-2020||期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_ce6c571e7d1f465a": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2020",
+   "subdir": "",
+   "name": "2020学年_期中_大学物理_答案.pdf",
+   "dedupe_key": "大学物理|2020||期中|答案",
+   "duplicate_of": ""
+  },
+  "m_c1728f1195f8e67b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021",
+   "subdir": "",
+   "name": "2021学年_期中_大学物理_试卷.pdf",
+   "dedupe_key": "大学物理|2021||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_7c0de21c2405295f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "一张试卷",
+   "name": "复变函数_期末_试卷_照片04.png",
+   "dedupe_key": "复变函数|||期末|一张试卷",
+   "duplicate_of": ""
+  },
+  "m_95e631b553c896a4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "一张试卷",
+   "name": "2021-2022学年_第二学期_期中_复变函数与数理方程_试卷_照片2.jpg",
+   "dedupe_key": "复变函数与数理方程|2021-2022|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_c5f55ece594e817a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "一张试卷",
+   "name": "2021-2022学年_第二学期_期中_复变函数与数理方程_试卷_照片1.jpg",
+   "dedupe_key": "复变函数与数理方程|2021-2022|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_7120e1117074d323": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "一张试卷",
+   "name": "复变函数_期末_试卷_照片01.png",
+   "dedupe_key": "复变函数|||期末|一张试卷",
+   "duplicate_of": ""
+  },
+  "m_57a558eb5abe7553": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "一张试卷",
+   "name": "复变函数_期末_试卷_照片03.png",
+   "dedupe_key": "复变函数|||期末|一张试卷",
+   "duplicate_of": ""
+  },
+  "m_7ad13c56b6cc2e48": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "一张试卷",
+   "name": "复变函数_期末_试卷_照片02.png",
+   "dedupe_key": "复变函数|||期末|一张试卷",
+   "duplicate_of": ""
+  },
+  "m_e785fb16510a3fd2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_复变函数与数理方程_A卷_试卷.pdf",
+   "dedupe_key": "复变函数与数理方程|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c44f1a2a85768795": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "复变函数_往年试卷.doc",
+   "dedupe_key": "复变函数|||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_23998250ff972b6c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "复变函数_期末试卷.pdf",
+   "dedupe_key": "复变函数|||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_424a0bd5566e2bc1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "本学院历年试卷/期中考试",
+   "name": "2021-2022学年_期中_复变函数_试卷_照片1.jpg",
+   "dedupe_key": "复变函数|2021-2022||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_64bebab99a95dc73": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "本学院历年试卷/期中考试",
+   "name": "2021-2022学年_期中_复变函数_试卷_照片2.jpg",
+   "dedupe_key": "复变函数|2021-2022||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_bcaa47cb6e6b786b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "本学院历年试卷/期中考试",
+   "name": "2021-2022学年_期中_复变函数_试卷_照片3.jpg",
+   "dedupe_key": "复变函数|2021-2022||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_dfe3fc4106ca11c7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "本学院历年试卷/期中考试",
+   "name": "2023-2024学年_期中_复变函数_试卷.jpg",
+   "dedupe_key": "复变函数|2023-2024||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_2f803cedbc7af678": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期中_复变函数_试卷.pdf",
+   "dedupe_key": "复变函数|2022-2023|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_d0abc2b4fd1ec2c5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022",
+   "subdir": "",
+   "name": "2022学年_夏季_期末_复变函数_A卷_试卷.pdf",
+   "dedupe_key": "复变函数|2022|夏季|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ce86615aa50353eb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_复变函数_A卷_试卷.pdf",
+   "dedupe_key": "复变函数|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_011fbfc33ba91213": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_复变函数_A卷_试卷.pdf",
+   "dedupe_key": "复变函数|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": "m_ce86615aa50353eb"
+  },
+  "m_f29ac75a78a0cabf": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_复变函数_A卷_试卷.pdf",
+   "dedupe_key": "复变函数|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b17850247ea30ad0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "CF1_光电_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c28d230ea35287f0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "CF2_光电_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7b604b63aef38697": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "CF3_光电_课件_版本2.pdf",
+   "dedupe_key": "复变函数|2024-2025|第二学期|课件|CF3_光电",
+   "duplicate_of": ""
+  },
+  "m_12d5696e1b2067ae": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "CF3_光电_课件.pdf",
+   "dedupe_key": "复变函数|2024-2025|第二学期|课件|CF3_光电",
+   "duplicate_of": ""
+  },
+  "m_3de39018805d0ada": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "CF4_光电_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_19efe6d81844e9f6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "CF5_光电_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a642cc03798b93f9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_复变函数与数理方程_A卷_试卷.md",
+   "dedupe_key": "复变函数与数理方程|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_50787c71290ad811": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_复变函数与数理方程_A卷_试卷.pdf",
+   "dedupe_key": "复变函数与数理方程|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_66cfb8780b6a9237": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_复变函数与数理方程_A卷_集电_回忆版_试卷.md",
+   "dedupe_key": "复变函数与数理方程|2024-2025|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_89ead0f190c5145b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_复变函数与数理方程_A卷_试卷.docx",
+   "dedupe_key": "复变函数与数理方程|2024-2025|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_affcd136ac2ba631": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5bfa5765da856767": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_复变函数与数理方程_回忆版_试卷.pdf",
+   "dedupe_key": "复变函数与数理方程|2025-2026||其他|回忆版",
+   "duplicate_of": ""
+  },
+  "m_4314fe1b077c13c4": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bdf06cc4d7b8778c": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "工程图学_习题解答_合肥工业大学.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cea7382b1d0ebb4a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "工程图学_习题答案汇总_合肥工业大学.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4b322f8a03a952c2": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "工程制图_练习册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ddb31fd949bcdb3f": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2016",
+   "subdir": "",
+   "name": "2016学年_工程制图_答案.doc",
+   "dedupe_key": "工程制图|2016||其他|答案",
+   "duplicate_of": ""
+  },
+  "m_61f1000604ecdeb7": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019学年_期中_工程制图_答案.pdf",
+   "dedupe_key": "工程制图|2019||期中|答案",
+   "duplicate_of": ""
+  },
+  "m_10b3856e48333332": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019学年_期中_工程制图_电子类_上学期_试卷.doc",
+   "dedupe_key": "工程制图|2019||期中|电子类",
+   "duplicate_of": ""
+  },
+  "m_6af3f58d3732fee0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "工程制图_期中_B卷_试卷.doc",
+   "dedupe_key": "工程制图|||期中|B卷",
+   "duplicate_of": ""
+  },
+  "m_68e2bd2f0e114b08": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "工程制图_期中_B卷_参考答案及评分标准.doc",
+   "dedupe_key": "工程制图|||期中|B卷",
+   "duplicate_of": ""
+  },
+  "m_52918fbb9e6516b9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "工程制图_电子信息类_期末_A卷_试卷.doc",
+   "dedupe_key": "工程制图|||期末|电子信息类A卷",
+   "duplicate_of": ""
+  },
+  "m_8d61842cf1ab6a17": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "工程制图_电子信息类_期末_A卷_参考答案及评分标准.doc",
+   "dedupe_key": "工程制图|||期末|电子信息类A卷",
+   "duplicate_of": ""
+  },
+  "m_ef578088452d54dd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "工程制图_考试卷二_试卷.doc",
+   "dedupe_key": "工程制图|||其他|考试卷二",
+   "duplicate_of": ""
+  },
+  "m_ed12869dbc03a10d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "工程制图_试卷一_答案.doc",
+   "dedupe_key": "工程制图|||其他|试卷一",
+   "duplicate_of": ""
+  },
+  "m_0dc2f25d43a185d8": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "工程制图_试卷二_答案.doc",
+   "dedupe_key": "工程制图|||其他|试卷二",
+   "duplicate_of": ""
+  },
+  "m_e02205e4d2b5d83e": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "工程制图_自动化类_A卷_参考答案及评分标准.pdf",
+   "dedupe_key": "工程制图|||其他|自动化类A卷",
+   "duplicate_of": ""
+  },
+  "m_feae39ce49ce89e7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "操作系统_试卷1.doc",
+   "dedupe_key": "操作系统|||其他|试卷1",
+   "duplicate_of": ""
+  },
+  "m_9c45b247bf1f7a4b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "操作系统_试卷2.doc",
+   "dedupe_key": "操作系统|||其他|试卷2",
+   "duplicate_of": ""
+  },
+  "m_2728bec6a978500b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2026-2027",
+   "subdir": "",
+   "name": "2026-2027学年_第一学期_期中_操作系统_考生回忆版_试卷.pdf",
+   "dedupe_key": "操作系统|2026-2027|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_90fb4dcec21cdd1f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2026年新版",
+   "name": "Lesson01_Course_Overview_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6e9ec2486612da7b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2026年新版",
+   "name": "Lesson01_Introduction1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bd39a88d86bf49a6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2026年新版",
+   "name": "Lesson02_Introduction2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_01bc03abea55b47f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2026年新版",
+   "name": "Lesson03_OS_CLI1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1a88d24d71309444": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2026年新版",
+   "name": "Lesson03_Operating-System_Structures1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8c20cb2e0794af1e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2026年新版",
+   "name": "Lesson04_Operating-System_Structures2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7f336a99a763b65a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2026年新版",
+   "name": "Lesson05_OS_CLI2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12aa1a85bb418785": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2026年新版",
+   "name": "Lesson05_Operating-System_Structures3_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0fe1eb6934b4fd17": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2026年新版",
+   "name": "Lesson06_Processes1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5f5d1034168a8b97": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2026年新版",
+   "name": "Lesson07_OS_CLI3_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_acd3fe20cdd5b936": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2026年新版",
+   "name": "Lesson07_Quiz1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_17993154c4eec458": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "操作系统_试卷1_答案.doc",
+   "dedupe_key": "操作系统|||其他|试卷1",
+   "duplicate_of": ""
+  },
+  "m_cf22d1df8a280987": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "操作系统_试卷2_答案.doc",
+   "dedupe_key": "操作系统|||其他|试卷2",
+   "duplicate_of": ""
+  },
+  "m_ecf9b617ce1c1f75": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "操作系统_练习1.docx",
+   "dedupe_key": "操作系统|练习1|选择题",
+   "duplicate_of": ""
+  },
+  "m_6ee0cd3af47fe8f3": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_习题1.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2a4e89a492b2296c": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_习题2.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e6d343ea88369745": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_习题.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2e424eb14c16a4bc": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_习题.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_feef7d5c36b9da52": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9c2cff9d2c69835a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "操作系统_习题课.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_afe8973026fa0783": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验报告_模板.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_428096337683fe53": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "处理机调度与死锁_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_722eab318d714ca2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "存储器管理_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b8346cc736de6725": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "操作系统_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c213ded6ddf051e6": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "虚拟存储器_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b01b27ebdbe677de": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "输入输出系统_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4da4d94a8cbe6741": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "进程的描述与控制_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_168ddbfe9672250c": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "操作系统实验_实验内容.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_30cae3fac183bfdf": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "操作系统实验_说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5fecbb0d2f3f2971": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统实验/作业调度",
+   "name": "head.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dffab591629d17e8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统实验/作业调度",
+   "name": "source.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4e058463bdbf6a1f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统实验/作业调度",
+   "name": "作业调度.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b78638cf8917acad": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统实验/磁盘调度",
+   "name": "readme.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d8164a45099a214a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统实验/磁盘调度",
+   "name": "source.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7c1e3fd8629568c7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统实验/虚拟存储",
+   "name": "readme.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad9a0f54306442ec": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统实验/虚拟存储",
+   "name": "source.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_169f969e27334f84": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统实验/进程调度",
+   "name": "head.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad2b9057e16cfb9f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统实验/进程调度",
+   "name": "source.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_891dc46095073a27": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统实验/进程调度",
+   "name": "进程调度.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7d58e017426c759d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统实验/避免死锁",
+   "name": "readme.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c0def0881314d758": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "操作系统实验/避免死锁",
+   "name": "source.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_20b8d9e499ae0baf": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_操作系统引论_1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0a8f821234c133c8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_操作系统引论_2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_314166f62a187837": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_文件管理_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a32d80e77748f7cc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_处理机的调度与死锁_1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fe137117651d7be5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_进程描述与控制_1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2cbb8c6c5d34f398": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_进程描述与控制_2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5ab09d9066e20bf0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_进程描述与控制_3_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_631f6b7c350b1613": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_进程描述与控制_4_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_02923498c75fd978": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_进程描述与控制_5_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4e279550d35303e6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_虚拟存储器_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac648932a1399399": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_存储器管理_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fa0a84f6c84e4f1e": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Modern_Operating_Systems_Andrew_S._Tanenbaum.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_77b2c9bb054f5454": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Operating_System_Concepts.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ebb0f63106a5b028": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ch01_NEW_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fd9abd9fdb75b611": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ch02_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_01b892712a659aa5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ch03_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9dc68d5ecc0a7378": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ch04_NEW_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8497d9e051846dc5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ch05_Stu_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b6928337a9dcb710": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ch06_stu_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_832c70119bc29697": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ch07_NEW_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0f84c4f10a5f33a6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ch08_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fc107f540832dc0d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "pthread线程示例_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_63aa0ec3121c9d50": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "操作系统_期末选择题库.docx",
+   "dedupe_key": "操作系统|练习1|选择题",
+   "duplicate_of": ""
+  },
+  "m_ee3d60e5e956f9fb": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "操作系统_期中题库.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e80424a041f204c1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第二学期_期末_数据结构_A卷_试卷.doc",
+   "dedupe_key": "数据结构|2008-2009|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8c4848a2464ceeaf": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_期末_数据结构_试卷.doc",
+   "dedupe_key": "数据结构|2010-2011||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_f02d75c941b01235": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_数据结构_B卷_试卷及答案.doc",
+   "dedupe_key": "数据结构|2010-2011|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_acc934335ad50bd6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_数据结构_A卷_试卷.doc",
+   "dedupe_key": "数据结构|2011-2012|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_cacd1fac32e3ab92": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_期末_数据结构_试卷.doc",
+   "dedupe_key": "数据结构|2012-2013||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_69dade66fceb1965": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第二学期_期末_数据结构_A卷_试卷及答案.doc",
+   "dedupe_key": "数据结构|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_20dab7102ffcc1c7": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数据结构_B卷_答案.pdf",
+   "dedupe_key": "数据结构|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": "m_5a54cbdd88b4f8d6"
+  },
+  "m_d6c2aacef505b4eb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_数据结构_A卷_试卷.doc",
+   "dedupe_key": "数据结构|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fb4c4d10b6764596": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_数据结构_A卷_答案.doc",
+   "dedupe_key": "数据结构|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_656d2702e15b7498": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_数据结构_B卷_答案.doc",
+   "dedupe_key": "数据结构|2013-2014|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_88c2c0e895d9e3b3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第一学期_期末_数据结构_A卷_试卷.doc",
+   "dedupe_key": "数据结构|2014-2015|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6e6c0229499c759d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第一学期_期末_数据结构_A卷_答案.doc",
+   "dedupe_key": "数据结构|2014-2015|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_94bd822aeee3830a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2016-2017|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f969c838db606068": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期末_数据结构_B卷_试卷.pdf",
+   "dedupe_key": "数据结构|2016-2017|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f1664bd627488a52": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期中_数据结构_试卷.doc",
+   "dedupe_key": "数据结构|2016-2017|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_e08162beea646783": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期末_数据结构_A卷_试卷.doc",
+   "dedupe_key": "数据结构|2017-2018|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ee0d8d80d7ce6d79": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期末_数据结构_A卷_答案.doc",
+   "dedupe_key": "数据结构|2017-2018|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8557338c8bc7aa01": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期中_数据结构_答案.pdf",
+   "dedupe_key": "数据结构|2017-2018|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_35d3a8c1adb71fe9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期中_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2017-2018|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_a618680ca0665414": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期中_数据结构_试卷.pdf",
+   "dedupe_key": "数据结构|2018-2019|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_9bfd8b20ad201988": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期中_数据结构_试卷及答案.pdf",
+   "dedupe_key": "数据结构|2018-2019|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_df9c73a445da17ed": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_数据结构_B卷_试卷.pdf",
+   "dedupe_key": "数据结构|2019-2020|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_1e91333d37237b1e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期中_数据结构_试卷.pdf",
+   "dedupe_key": "数据结构|2020-2021|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_cdda13ad3b47ccad": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期中_数据结构_答案.pdf",
+   "dedupe_key": "数据结构|2020-2021|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_21536ec134070622": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_数据结构_B卷_试卷.doc",
+   "dedupe_key": "数据结构|2020-2021|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_7ac2b38c17701937": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_240ad78a8b8a8e12": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_数据结构_A卷_答案.pdf",
+   "dedupe_key": "数据结构|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fa67099d40cf7372": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020",
+   "subdir": "",
+   "name": "2020学年_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2020||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b6c93c45f807688b": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_数据结构_B卷_答案.pdf",
+   "dedupe_key": "数据结构|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_97b9e05340e2a348": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_数据结构_B卷_试卷.pdf",
+   "dedupe_key": "数据结构|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_5ee8b2c6f06a07b0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_数据结构_试卷.doc",
+   "dedupe_key": "数据结构|2021-2022|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_38d6cb582810356d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_数据结构_答案.docx",
+   "dedupe_key": "数据结构|2021-2022|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_d517f0347249f86a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b540af466a7731d8": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_数据结构_A卷_答案.pdf",
+   "dedupe_key": "数据结构|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5a54cbdd88b4f8d6": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数据结构_B卷_答案.pdf",
+   "dedupe_key": "数据结构|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_5e385124c9aa8bb5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数据结构_B卷_试卷.pdf",
+   "dedupe_key": "数据结构|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_e32dce6ba1e99535": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期中_数据结构_试卷.doc",
+   "dedupe_key": "数据结构|2022-2023|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_5ce995856acef4c2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数据结构_B卷_试卷.pdf",
+   "dedupe_key": "数据结构|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": "m_5e385124c9aa8bb5"
+  },
+  "m_abe6a94de26b3936": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_数据结构_A卷_试卷及答案.pdf",
+   "dedupe_key": "数据结构|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b5b14c7276666c2e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期中_数据结构_试卷.pdf",
+   "dedupe_key": "数据结构|2023-2024|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_1ecc92b6b1eba877": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2005-2006",
+   "subdir": "",
+   "name": "2005-2006学年_第一学期_期末_数据结构_A卷_试卷及答案.pdf",
+   "dedupe_key": "数据结构|2005-2006|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f276d860f2710846": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2007-2008",
+   "subdir": "",
+   "name": "2007-2008学年_第二学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2007-2008|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_07b758c47967a30e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_数据结构_B卷_试卷及答案.pdf",
+   "dedupe_key": "数据结构|2010-2011|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b3113b680854060a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_期末_数据结构_试卷.pdf",
+   "dedupe_key": "数据结构|2010-2011||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_2ea1b4fc85e26f8f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2011-2012|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4c4fbc6f155742e7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第二学期_期末_数据结构_A卷_试卷及答案.pdf",
+   "dedupe_key": "数据结构|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_455aabae4e9b3c4e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_期末_数据结构_试卷.pdf",
+   "dedupe_key": "数据结构|2012-2013||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_b486de2c3f02cfa1": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_数据结构_A卷_答案.pdf",
+   "dedupe_key": "数据结构|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_56fccc3994ce2fa7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ea5345325fe2fd82": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_数据结构_B卷_试卷及答案.pdf",
+   "dedupe_key": "数据结构|2013-2014|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_58def1786fd08038": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第一学期_期末_数据结构_A卷_答案.pdf",
+   "dedupe_key": "数据结构|2014-2015|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_18518f1eeb0ce32d": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第一学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2014-2015|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a20aedf1770f28bd": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期末_数据结构_A卷_答案.pdf",
+   "dedupe_key": "数据结构|2017-2018|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0dd8a7df043b77da": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2017-2018|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_cb9b312c79cc4d57": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e216ee3d4de626e6": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_数据结构_A卷_答案.pdf",
+   "dedupe_key": "数据结构|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c2e15055ae456b7b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_56c6d5d9fce5d8af": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": "m_7ac2b38c17701937"
+  },
+  "m_15020ec4bc57f29d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_数据结构_B卷_答案.pdf",
+   "dedupe_key": "数据结构|2020-2021|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0ec1e7d438e54aed": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_数据结构_B卷_试卷.pdf",
+   "dedupe_key": "数据结构|2020-2021|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_824c50e782f075a5": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "图_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_82aeae0e24023522": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数据结构_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f4f5ed0dcf5dbd29": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数据结构期末_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a2d971d3ebce83b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "树_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d6d2f012ea7873ea": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第一章_绪论_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2ef4e1cbd8bdc945": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第三章_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_62638208e0a5096c": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第二章_线性表_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f46ead397be7c4bc": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第四章_思维导图.emmx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_536d18525233ea45": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice/Practice Exams",
+   "name": "Study_Sheet.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9c8c76bec224e324": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "Practice/Practice Exams",
+   "name": "Final_试卷.doc",
+   "dedupe_key": "数据结构|模拟|Final",
+   "duplicate_of": ""
+  },
+  "m_9839b7c0f5cad1aa": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "Practice/Practice Exams",
+   "name": "Final_答案.doc",
+   "dedupe_key": "数据结构|模拟|Final",
+   "duplicate_of": ""
+  },
+  "m_3a7515018f02a509": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "Practice/Practice Exams",
+   "name": "Midterm1_试卷.doc",
+   "dedupe_key": "数据结构|模拟|Midterm1",
+   "duplicate_of": ""
+  },
+  "m_56badd178041df68": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "Practice/Practice Exams",
+   "name": "Midterm1_答案.doc",
+   "dedupe_key": "数据结构|模拟|Midterm1",
+   "duplicate_of": ""
+  },
+  "m_2da8abbadb9d9811": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "Practice/Practice Exams",
+   "name": "Midterm1_Practice_试卷.htm",
+   "dedupe_key": "数据结构|模拟|Midterm1Practice",
+   "duplicate_of": ""
+  },
+  "m_dc10976619964796": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "Practice/Practice Exams",
+   "name": "Midterm1_Practice_答案.htm",
+   "dedupe_key": "数据结构|模拟|Midterm1Practice",
+   "duplicate_of": ""
+  },
+  "m_725660b5dbeaedbc": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "Practice/Practice Exams",
+   "name": "Midterm2_试卷.doc",
+   "dedupe_key": "数据结构|模拟|Midterm2",
+   "duplicate_of": ""
+  },
+  "m_78df3a679cb8f7b2": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "Practice/Practice Exams",
+   "name": "Midterm2_答案.doc",
+   "dedupe_key": "数据结构|模拟|Midterm2",
+   "duplicate_of": ""
+  },
+  "m_4437f529d7c8314b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "Practice/Practice Exams",
+   "name": "Midterm2_Practice_试卷.htm",
+   "dedupe_key": "数据结构|模拟|Midterm2Practice",
+   "duplicate_of": ""
+  },
+  "m_79661ffd56525de3": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "Practice/Practice Exams",
+   "name": "Midterm2_Practice_答案.htm",
+   "dedupe_key": "数据结构|模拟|Midterm2Practice",
+   "duplicate_of": ""
+  },
+  "m_823d6a88b88f818f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice/recitations",
+   "name": "recitation0Student.docx",
+   "dedupe_key": "数据结构|recitation0|Student",
+   "duplicate_of": ""
+  },
+  "m_8c0cc6868a0be05d": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice/recitations",
+   "name": "recitation11Student.docx",
+   "dedupe_key": "数据结构|recitation11|Student",
+   "duplicate_of": ""
+  },
+  "m_d9b8a936572ec002": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice/recitations",
+   "name": "recitation12Student.docx",
+   "dedupe_key": "数据结构|recitation12|Student",
+   "duplicate_of": ""
+  },
+  "m_36ea7d8e8d664aad": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice/recitations",
+   "name": "recitation1Student.docx",
+   "dedupe_key": "数据结构|recitation1|Student",
+   "duplicate_of": ""
+  },
+  "m_75ac7ec3333ec32d": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice/recitations",
+   "name": "recitation2Student.docx",
+   "dedupe_key": "数据结构|recitation2|Student",
+   "duplicate_of": ""
+  },
+  "m_4464e7655839d417": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice/recitations",
+   "name": "recitation3Student.docx",
+   "dedupe_key": "数据结构|recitation3|Student",
+   "duplicate_of": ""
+  },
+  "m_74bde142969f71f4": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice/recitations",
+   "name": "recitation4.docx",
+   "dedupe_key": "数据结构|recitation4|TA",
+   "duplicate_of": ""
+  },
+  "m_caec86390fecd44d": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice/recitations",
+   "name": "recitation4Student.docx",
+   "dedupe_key": "数据结构|recitation4|Student",
+   "duplicate_of": ""
+  },
+  "m_2a2d9cb7d6f4975b": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice/recitations",
+   "name": "recitation6Student.docx",
+   "dedupe_key": "数据结构|recitation6|Student",
+   "duplicate_of": ""
+  },
+  "m_0e32165cc6a44cad": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice/recitations",
+   "name": "recitation7Student.docx",
+   "dedupe_key": "数据结构|recitation7|Student",
+   "duplicate_of": ""
+  },
+  "m_bc3de10d45814ee8": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice/recitations",
+   "name": "recitation8Student.docx",
+   "dedupe_key": "数据结构|recitation8|Student",
+   "duplicate_of": ""
+  },
+  "m_906af9899df71adf": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程说明_人工智能学院.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_91397022f5965d79": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程说明_石溪学院.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aa744619194650ca": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程说明_计算机学院.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29f5129ab5555f77": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_53d41df9ceca8a66": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Homework",
+   "name": "Homework1_习题.htm",
+   "dedupe_key": "数据结构|Homework1|习题",
+   "duplicate_of": ""
+  },
+  "m_edda16582d778767": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Homework",
+   "name": "Homework1_答案.htm",
+   "dedupe_key": "数据结构|Homework1|答案",
+   "duplicate_of": ""
+  },
+  "m_083659866a4a4c88": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Homework",
+   "name": "Homework2_习题.htm",
+   "dedupe_key": "数据结构|Homework2|习题",
+   "duplicate_of": ""
+  },
+  "m_d75ca8efa49fef54": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Homework",
+   "name": "Homework2_答案.html",
+   "dedupe_key": "数据结构|Homework2|答案",
+   "duplicate_of": ""
+  },
+  "m_4483020a532f2979": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Homework",
+   "name": "Homework3_习题.htm",
+   "dedupe_key": "数据结构|Homework3|习题",
+   "duplicate_of": ""
+  },
+  "m_bfc78da07206ca0c": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Homework",
+   "name": "Homework3_答案.htm",
+   "dedupe_key": "数据结构|Homework3|答案",
+   "duplicate_of": ""
+  },
+  "m_144b5c4e6bfe6f92": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Homework",
+   "name": "Homework4_习题.htm",
+   "dedupe_key": "数据结构|Homework4|习题",
+   "duplicate_of": ""
+  },
+  "m_81a6047c44b78701": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Homework",
+   "name": "Homework4_答案.htm",
+   "dedupe_key": "数据结构|Homework4|答案",
+   "duplicate_of": ""
+  },
+  "m_4fa70f86b38b7c48": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Homework",
+   "name": "Homework5_习题.htm",
+   "dedupe_key": "数据结构|Homework5|习题",
+   "duplicate_of": ""
+  },
+  "m_801f3e38d82f91cb": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Homework",
+   "name": "Homework5_答案.htm",
+   "dedupe_key": "数据结构|Homework5|答案",
+   "duplicate_of": ""
+  },
+  "m_a476c7c39dd0eb70": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "其他学院参考试卷",
+   "name": "2013-2014学年_第二学期_期末_数据结构_A卷_试卷及答案.doc",
+   "dedupe_key": "数据结构|2013-2014|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ac2dd3f5ef9abb39": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "其他学院参考试卷",
+   "name": "2018-2019学年_第二学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2018-2019|第二学期|期末|A卷其他学院",
+   "duplicate_of": ""
+  },
+  "m_18e22912d3d1e617": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "其他学院参考试卷",
+   "name": "2019-2020学年_第二学期_期末_数据结构_A卷_试卷.doc",
+   "dedupe_key": "数据结构|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a5be9bee0f5b7747": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "其他学院参考试卷",
+   "name": "2020-2021学年_第二学期_期中_数据结构_试卷.pdf",
+   "dedupe_key": "数据结构|2020-2021|第二学期|期中|试卷",
+   "duplicate_of": "m_1e91333d37237b1e"
+  },
+  "m_c0f3db71ddebbbeb": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数据结构_历年算法题汇总.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_291cb16e7e8b85ab": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_数据结构_A卷_答案.pdf",
+   "dedupe_key": "数据结构|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f3f760a82d8b80fb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2005-2006",
+   "subdir": "",
+   "name": "2005-2006学年_第一学期_期末_数据结构_A卷_试卷.doc",
+   "dedupe_key": "数据结构|2005-2006|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_01ce23f0bad7328e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2007-2008",
+   "subdir": "",
+   "name": "2007-2008学年_第二学期_期末_数据结构_A卷_试卷.doc",
+   "dedupe_key": "数据结构|2007-2008|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4b7b204fc143d79f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9657648bd4dc3d8f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验1-顺序表",
+   "name": "L.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b37bc15159c5bd22": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验1-顺序表",
+   "name": "list.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9bf3cd6077a25ff1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验1-顺序表",
+   "name": "list.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2d59ac3db25ac150": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验10-哈希查找",
+   "name": "hash.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_721906f7d8ba8331": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验10-哈希查找",
+   "name": "hash.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0b3b8bff64e8e32b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验10-哈希查找",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f02ccbb878736b09": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码",
+   "name": "实验10_哈希查找_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6e8121b81c4265c8": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码",
+   "name": "实验11_快速排序_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_03af6fc468503f42": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码",
+   "name": "实验1_顺序表_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f7c27234f179691f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验2-单链表",
+   "name": "linklist.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cde6265569388f9f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验2-单链表",
+   "name": "linklist.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_04163e2132dad4c7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验2-单链表",
+   "name": "linklist_lab.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f099d3fc8b412571": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码",
+   "name": "实验2_单链表_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7154462a32b11ad4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验3-栈",
+   "name": "Stack_lab.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ca220049838a87b5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验3-栈",
+   "name": "stack.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d3dbb649fd9e6131": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验3-栈",
+   "name": "stack.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6c36942c496f2d49": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码",
+   "name": "实验3_栈应用括号匹配_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b3ee556180de0cdd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验4-二叉树",
+   "name": "tree.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dbbc698f831ef380": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验4-二叉树",
+   "name": "tree.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4fa5aab342d8c9a2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验4-二叉树",
+   "name": "tree_lab.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b8098c03bf02dbc3": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码",
+   "name": "实验4_二叉树的遍历及相关应用_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_671a92bd647416d6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验5-Huffman",
+   "name": "Haffman.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a205285d77303249": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验5-Huffman",
+   "name": "HaffmanTree.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1b4e01f19971ca67": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验5-Huffman",
+   "name": "Haffman_code.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b34991bb32c8399c": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码",
+   "name": "实验5_Huffman编码的设计与应用_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9d888f394c1a444c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验6-图深度优先遍历",
+   "name": "Graph.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f48fd790c983d95a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验6-图深度优先遍历",
+   "name": "UND.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e4e8729770025354": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验6-图深度优先遍历",
+   "name": "UND.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f2410381c77ce833": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码",
+   "name": "实验6_图的深度优先搜索_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1324ad8cb98e8e9f": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码",
+   "name": "实验7_图的最小生成树_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3f24f2881e4ffbc2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验7-最小生成树",
+   "name": "MCST_Kruskal.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_721e52f50b02ac87": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验7-最小生成树",
+   "name": "UND.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b609f84385cd568": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验7-最小生成树",
+   "name": "UND.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a78a202b2e8416cc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验8-最短路径",
+   "name": "Dijkstra.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b6d05de339f956ec": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验8-最短路径",
+   "name": "Dijkstra.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d5ffbb3ae450c083": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验8-最短路径",
+   "name": "Min_rote.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_22628f1205eb16ef": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码",
+   "name": "实验8_最短路径_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_209937d2466a3f63": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验9-线性表查找",
+   "name": "Search.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bd34132aa17430c1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验9-线性表查找",
+   "name": "find.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf9f00ebf5fcbcbb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码/实验9-线性表查找",
+   "name": "find.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b63473a30e972b79": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "数据结构实验代码",
+   "name": "实验9_线性表查找_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8eeb8a7c74e71ae5": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数据结构_考试内容总结_2020版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1a084d6514fbc785": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "数据结构_试题含答案详解.doc",
+   "dedupe_key": "数据结构|||其他|试题详解",
+   "duplicate_of": ""
+  },
+  "m_8e8c05baac7f0433": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "本学院试卷",
+   "name": "2021-2022学年_第二学期_期中_数据结构_A卷_试卷.doc",
+   "dedupe_key": "数据结构|2021-2022|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_2f83ca4a2bbe7296": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "本学院试卷",
+   "name": "2022-2023学年_第二学期_期中_数据结构与算法_试卷.doc",
+   "dedupe_key": "数据结构与算法|2022-2023|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_09355994b48ecedf": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "本学院试卷",
+   "name": "2023-2024学年_第二学期_期末_数据结构_A卷_试卷及答案.doc",
+   "dedupe_key": "数据结构|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4be2e2ef3477a2a6": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "本学院试卷",
+   "name": "2023-2024学年_第二学期_期中_数据结构与算法_答案.doc",
+   "dedupe_key": "数据结构与算法|2023-2024|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_9e8e2f9e3468a7e9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "本学院试卷",
+   "name": "2023-2024学年_第二学期_期中_数据结构与算法_试卷.doc",
+   "dedupe_key": "数据结构与算法|2023-2024|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_44ac4f4464f47410": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "本学院试卷",
+   "name": "2021-2022学年_第二学期_期末_数据结构_A卷_试卷.pdf",
+   "dedupe_key": "数据结构|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_db2c26d0d5717028": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数据结构_课程笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8ad6be9ce178ae87": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数据结构_课程笔记说明.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6dd1036119450a17": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "数据结构_答案2.pdf",
+   "dedupe_key": "数据结构|||其他|答案2",
+   "duplicate_of": ""
+  },
+  "m_26eb5ff8a25c1a4d": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/作业",
+   "name": "Homework1_习题.htm",
+   "dedupe_key": "数据结构|Homework1|习题",
+   "duplicate_of": ""
+  },
+  "m_ae65d56cbe303641": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/作业",
+   "name": "Homework1_答案.htm",
+   "dedupe_key": "数据结构|Homework1|答案",
+   "duplicate_of": ""
+  },
+  "m_c2bf3e1c533a50a6": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/作业",
+   "name": "Homework2_习题.htm",
+   "dedupe_key": "数据结构|Homework2|习题",
+   "duplicate_of": ""
+  },
+  "m_38441ff1b9e39b6f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/作业",
+   "name": "Homework2_答案.html",
+   "dedupe_key": "数据结构|Homework2|答案",
+   "duplicate_of": ""
+  },
+  "m_3d6aeadcfbc07217": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/作业",
+   "name": "Homework3_习题.htm",
+   "dedupe_key": "数据结构|Homework3|习题",
+   "duplicate_of": ""
+  },
+  "m_1a1fa86e97d49df9": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/作业",
+   "name": "Homework3_答案.htm",
+   "dedupe_key": "数据结构|Homework3|答案",
+   "duplicate_of": ""
+  },
+  "m_52b7f888f921230d": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/作业",
+   "name": "Homework4_习题.htm",
+   "dedupe_key": "数据结构|Homework4|习题",
+   "duplicate_of": ""
+  },
+  "m_69b7975080344e91": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/作业",
+   "name": "Homework4_答案.htm",
+   "dedupe_key": "数据结构|Homework4|答案",
+   "duplicate_of": ""
+  },
+  "m_fe1636c87c3ba9d9": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/作业",
+   "name": "Homework5_习题.htm",
+   "dedupe_key": "数据结构|Homework5|习题",
+   "duplicate_of": ""
+  },
+  "m_2e4001ba1c8d3ecf": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/作业",
+   "name": "Homework5_答案.htm",
+   "dedupe_key": "数据结构|Homework5|答案",
+   "duplicate_of": ""
+  },
+  "m_811a58e546ce4289": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料/Practice Exams",
+   "name": "MID-Questions.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9ea9f20e502498d7": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料/Practice Exams",
+   "name": "Questions.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6defce9d13e8a31b": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料/Practice Exams",
+   "name": "网页版mid2.docx",
+   "dedupe_key": "数据结构|网页版mid2",
+   "duplicate_of": ""
+  },
+  "m_1dc6345e9be4dfc3": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料/Practice Exams",
+   "name": "网页版mid2.md",
+   "dedupe_key": "数据结构|网页版mid2",
+   "duplicate_of": ""
+  },
+  "m_ae5d74e350443fa7": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "R4_queue.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1341db12a8ae1859": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "Recitation3_Stacks_TA版.docx",
+   "dedupe_key": "数据结构|Recitation3_Stacks|TA",
+   "duplicate_of": ""
+  },
+  "m_1e5a78da3c1defa9": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "Recitation3_Stacks_TA版.md",
+   "dedupe_key": "数据结构|Recitation3_Stacks|TA",
+   "duplicate_of": ""
+  },
+  "m_3c9f9f1f42edf2ec": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation0.docx",
+   "dedupe_key": "数据结构|recitation0|TA",
+   "duplicate_of": ""
+  },
+  "m_6025c9289ae49b65": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation0Student.docx",
+   "dedupe_key": "数据结构|recitation0|Student",
+   "duplicate_of": ""
+  },
+  "m_fec30f93728517fb": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation1.docx",
+   "dedupe_key": "数据结构|recitation1|TA",
+   "duplicate_of": ""
+  },
+  "m_166b59f94a1c5289": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation10.docx",
+   "dedupe_key": "数据结构|recitation10|TA",
+   "duplicate_of": ""
+  },
+  "m_80e14bb26a3e7af0": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation10Student.docx",
+   "dedupe_key": "数据结构|recitation10|Student",
+   "duplicate_of": ""
+  },
+  "m_75dff10aec9ab491": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation11.docx",
+   "dedupe_key": "数据结构|recitation11|TA",
+   "duplicate_of": ""
+  },
+  "m_73f982f73b5f6885": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation11Student.docx",
+   "dedupe_key": "数据结构|recitation11|Student",
+   "duplicate_of": ""
+  },
+  "m_a0861e70cd28359c": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation12.docx",
+   "dedupe_key": "数据结构|recitation12|TA",
+   "duplicate_of": ""
+  },
+  "m_5531ea872b9dba10": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation12Student.docx",
+   "dedupe_key": "数据结构|recitation12|Student",
+   "duplicate_of": ""
+  },
+  "m_b86fe292a67d1c8f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation1Student.docx",
+   "dedupe_key": "数据结构|recitation1|Student",
+   "duplicate_of": ""
+  },
+  "m_23bd6c81a2ed082b": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation2.docx",
+   "dedupe_key": "数据结构|recitation2|TA",
+   "duplicate_of": ""
+  },
+  "m_e241905d7529e877": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation2Student.docx",
+   "dedupe_key": "数据结构|recitation2|Student",
+   "duplicate_of": ""
+  },
+  "m_18876fccc04a5ce3": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation3.docx",
+   "dedupe_key": "数据结构|recitation3|TA",
+   "duplicate_of": ""
+  },
+  "m_0c43a653fccb5475": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation3Student.docx",
+   "dedupe_key": "数据结构|recitation3|Student",
+   "duplicate_of": ""
+  },
+  "m_edec21d04db9a24b": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation4.docx",
+   "dedupe_key": "数据结构|recitation4|TA",
+   "duplicate_of": ""
+  },
+  "m_7310efa37a0de2c8": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation4Student.docx",
+   "dedupe_key": "数据结构|recitation4|Student",
+   "duplicate_of": ""
+  },
+  "m_aae54f3c12467086": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation5.docx",
+   "dedupe_key": "数据结构|recitation5|TA",
+   "duplicate_of": ""
+  },
+  "m_900a203fbfbf8502": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation5Student.docx",
+   "dedupe_key": "数据结构|recitation5|Student",
+   "duplicate_of": ""
+  },
+  "m_d1bc06a0e40f7da3": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation6.docx",
+   "dedupe_key": "数据结构|recitation6|TA",
+   "duplicate_of": ""
+  },
+  "m_d5613ab8dff08e51": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation6Student.docx",
+   "dedupe_key": "数据结构|recitation6|Student",
+   "duplicate_of": ""
+  },
+  "m_02ae5aaab2c71691": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation6Student.pdf",
+   "dedupe_key": "数据结构|recitation6|Student",
+   "duplicate_of": ""
+  },
+  "m_f044f7dfcf33b0ad": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation7.docx",
+   "dedupe_key": "数据结构|recitation7|TA",
+   "duplicate_of": ""
+  },
+  "m_9b4e8f52d81f4ef6": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation7Student.docx",
+   "dedupe_key": "数据结构|recitation7|Student",
+   "duplicate_of": ""
+  },
+  "m_73e4a70469e68290": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation7Student.pdf",
+   "dedupe_key": "数据结构|recitation7|Student",
+   "duplicate_of": ""
+  },
+  "m_4e24b579d4498ce6": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation8.docx",
+   "dedupe_key": "数据结构|recitation8|TA",
+   "duplicate_of": ""
+  },
+  "m_faae7a916fef1bb5": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation8Student.docx",
+   "dedupe_key": "数据结构|recitation8|Student",
+   "duplicate_of": ""
+  },
+  "m_e2cda85ad24209d5": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation8Student.pdf",
+   "dedupe_key": "数据结构|recitation8|Student",
+   "duplicate_of": ""
+  },
+  "m_356c673c978fb5bf": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation9.docx",
+   "dedupe_key": "数据结构|recitation9|TA",
+   "duplicate_of": ""
+  },
+  "m_7395a36bd068568b": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation9Student.docx",
+   "dedupe_key": "数据结构|recitation9|Student",
+   "duplicate_of": ""
+  },
+  "m_324294fc02d1e346": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/复习材料",
+   "name": "recitation9Student.pdf",
+   "dedupe_key": "数据结构|recitation9|Student",
+   "duplicate_of": ""
+  },
+  "m_f825dfb58af4eae3": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "个人简历.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5074c42217bdb7d6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/课件",
+   "name": "unit2.pdf",
+   "dedupe_key": "数据结构|课件|unit2",
+   "duplicate_of": ""
+  },
+  "m_a8d926dba56ae4dd": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/课件",
+   "name": "unit3.pdf",
+   "dedupe_key": "数据结构|课件|unit3",
+   "duplicate_of": ""
+  },
+  "m_df390df54a79ff21": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/课件",
+   "name": "unit5.pdf",
+   "dedupe_key": "数据结构|课件|unit5",
+   "duplicate_of": ""
+  },
+  "m_e492e37ef1c567df": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/课件",
+   "name": "unit6.pdf",
+   "dedupe_key": "数据结构|课件|unit6",
+   "duplicate_of": ""
+  },
+  "m_9e6e69cd42d1be67": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/课件",
+   "name": "unit7.pdf",
+   "dedupe_key": "数据结构|课件|unit7",
+   "duplicate_of": ""
+  },
+  "m_7625542b58dd4868": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "AMS归档/课件",
+   "name": "unit8.pdf",
+   "dedupe_key": "数据结构|课件|unit8",
+   "duplicate_of": ""
+  },
+  "m_9888af2d45d94f7a": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Android_App_附加作业说明.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2fa1e03ccf4ba3a1": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "CSE214_CourseInfo.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1068f6527539ee78": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "unit1.pdf",
+   "dedupe_key": "数据结构|课件|unit1",
+   "duplicate_of": ""
+  },
+  "m_d3383060c5c40c96": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "unit10.pdf",
+   "dedupe_key": "数据结构|课件|unit10",
+   "duplicate_of": ""
+  },
+  "m_c2fec36811a66aa3": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "unit11.pdf",
+   "dedupe_key": "数据结构|课件|unit11",
+   "duplicate_of": ""
+  },
+  "m_d6a104320f9f076a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "unit2.pdf",
+   "dedupe_key": "数据结构|课件|unit2",
+   "duplicate_of": ""
+  },
+  "m_d4dc4b1e407630c8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "unit3.pdf",
+   "dedupe_key": "数据结构|课件|unit3",
+   "duplicate_of": ""
+  },
+  "m_1bf2e8baf156061d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "unit4.pdf",
+   "dedupe_key": "数据结构|课件|unit4",
+   "duplicate_of": ""
+  },
+  "m_bf985f74be523ecc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "unit5.pdf",
+   "dedupe_key": "数据结构|课件|unit5",
+   "duplicate_of": ""
+  },
+  "m_0647bb30c0a15451": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "unit6.pdf",
+   "dedupe_key": "数据结构|课件|unit6",
+   "duplicate_of": ""
+  },
+  "m_352428f766aee655": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "unit7.pdf",
+   "dedupe_key": "数据结构|课件|unit7",
+   "duplicate_of": ""
+  },
+  "m_4a48077a2c156bbc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "unit8.pdf",
+   "dedupe_key": "数据结构|课件|unit8",
+   "duplicate_of": ""
+  },
+  "m_40ee5d97e4f4e350": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "unit9.pdf",
+   "dedupe_key": "数据结构|课件|unit9",
+   "duplicate_of": ""
+  },
+  "m_fbe227101dccb9fe": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_离散数学_A卷_试卷.pdf",
+   "dedupe_key": "离散数学|2018-2019||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6726efefd252053c": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_B卷_试卷.pdf",
+   "dedupe_key": "离散数学|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_209e853c07f9b84b": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_离散数学_A卷_试卷.doc",
+   "dedupe_key": "离散数学|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f6c52145866a8b90": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_离散数学_上册_A卷_试卷.doc",
+   "dedupe_key": "离散数学|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a068eee89f0fc635": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_离散数学_上册_A卷_答案.doc",
+   "dedupe_key": "离散数学|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_68b48dadf24f8e9c": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_离散数学_上册_A卷_试卷.doc",
+   "dedupe_key": "离散数学|2010-2011|第一学期|期末|A卷",
+   "duplicate_of": "m_69913793b8ed72e0"
+  },
+  "m_fdc5633c081df3ef": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_离散数学_上册_A卷_答案.doc",
+   "dedupe_key": "离散数学|2010-2011|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3cc7f295d66c712c": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_离散数学_上册_A卷_试卷.doc",
+   "dedupe_key": "离散数学|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_eae3280580923a22": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_离散数学_上册_A卷_答案.doc",
+   "dedupe_key": "离散数学|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_100eae50d2d7f0b4": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_离散数学_上册_B卷_试卷及答案_1.jpg",
+   "dedupe_key": "离散数学|2016-2017||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_6917f17fb8771f2b": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_离散数学_上册_B卷_试卷及答案_2.jpg",
+   "dedupe_key": "离散数学|2016-2017||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_22d2137f00b120ef": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_离散数学_上册_B卷_试卷及答案_3.jpg",
+   "dedupe_key": "离散数学|2016-2017||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f5d18e781b6a28f3": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_离散数学_上册_B卷_试卷及答案_4.jpg",
+   "dedupe_key": "离散数学|2016-2017||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_d3549bdb060f8ff1": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_离散数学_上册_B卷_试卷及答案_5.jpg",
+   "dedupe_key": "离散数学|2016-2017||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_d4e020a7cde1093a": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_离散数学_上册_A卷_试卷_1.jpg",
+   "dedupe_key": "离散数学|2017-2018||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_72b28e5218ba1b98": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_离散数学_上册_A卷_试卷_2.jpg",
+   "dedupe_key": "离散数学|2017-2018||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fa28402b18776186": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_离散数学_上册_A卷_试卷_3.jpg",
+   "dedupe_key": "离散数学|2017-2018||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_609f81e42c3bada4": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_离散数学_上册_A卷_试卷_4.jpg",
+   "dedupe_key": "离散数学|2017-2018||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a0a4821f3a6ca4be": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_离散数学_上册_A卷_试卷_5.jpg",
+   "dedupe_key": "离散数学|2017-2018||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8273d04b0f771a82": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_离散数学_上册_A卷_答案_1.jpg",
+   "dedupe_key": "离散数学|2017-2018||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_178b2e6989d2eb97": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_离散数学_上册_A卷_答案_2.jpg",
+   "dedupe_key": "离散数学|2017-2018||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_522520657d344d64": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_离散数学_上册_A卷_答案_3.jpg",
+   "dedupe_key": "离散数学|2017-2018||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_07d4812799a53d61": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_离散数学_上册_B卷_试卷及答案_1.jpg",
+   "dedupe_key": "离散数学|2018-2019||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_ff4c20f2c3a5b8ad": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_离散数学_上册_B卷_试卷及答案_2.jpg",
+   "dedupe_key": "离散数学|2018-2019||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_4b72099e5d1596e3": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_离散数学_上册_B卷_试卷及答案_3.jpg",
+   "dedupe_key": "离散数学|2018-2019||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_a1e1949fa947d2b0": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_离散数学_上册_B卷_试卷及答案_4.jpg",
+   "dedupe_key": "离散数学|2018-2019||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_625c98fadc7d6591": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_离散数学_上册_B卷_试卷及答案_5.jpg",
+   "dedupe_key": "离散数学|2018-2019||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_c3dfe815d28371c4": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_离散数学_上册_B卷_试卷及答案_6.jpg",
+   "dedupe_key": "离散数学|2018-2019||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_bdcfa1038146e82c": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_上册_B卷_试卷_1.jpg",
+   "dedupe_key": "离散数学|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_9492fb8294fee61f": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_上册_B卷_试卷_2.jpg",
+   "dedupe_key": "离散数学|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f674b5f1fa926bb2": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_上册_B卷_试卷_3.jpg",
+   "dedupe_key": "离散数学|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0b0a87a9d1e64fd0": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_上册_B卷_试卷_4.jpg",
+   "dedupe_key": "离散数学|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b51e277b0fd38617": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_上册_B卷_试卷_5.jpg",
+   "dedupe_key": "离散数学|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_865ad71d37c186d1": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_上册_B卷_答案_1.jpg",
+   "dedupe_key": "离散数学|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_adf6eec7971c12df": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_上册_B卷_答案_2.jpg",
+   "dedupe_key": "离散数学|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b01f0f546a9f9bef": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_上册_B卷_答案_3.jpg",
+   "dedupe_key": "离散数学|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0b96df23634b5906": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期中_离散数学_上册_试卷.pdf",
+   "dedupe_key": "离散数学|2020-2021|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_354ea58358453a3d": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期中_离散数学_上册_答案.pdf",
+   "dedupe_key": "离散数学|2020-2021|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_fd1c3b6646bf6fa4": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_离散数学_A卷_试卷.pdf",
+   "dedupe_key": "离散数学|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_76fedab124d36479": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "模拟",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_模拟_离散数学_B卷_试卷.pdf",
+   "dedupe_key": "离散数学|2020-2021|第二学期|模拟|B卷",
+   "duplicate_of": ""
+  },
+  "m_289fabb4098a1b27": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_离散数学_随堂作业一.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ec2678a8c3b07f59": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_离散数学_A卷_试卷.pdf",
+   "dedupe_key": "离散数学|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_aa056a6999def432": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_离散数学_下册_B卷_试卷.pdf",
+   "dedupe_key": "离散数学|2022-2023|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_8f441a8e81d3dfee": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_离散数学_上册_A卷_试卷.docx",
+   "dedupe_key": "离散数学|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": "m_2a186b4a5414b33f"
+  },
+  "m_be8701f7cd79378c": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期中",
+   "year": "2025",
+   "subdir": "",
+   "name": "2025学年_期中_离散数学_个人回忆版_试卷.pdf",
+   "dedupe_key": "离散数学|2025||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_c355b0625d38b017": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_期末_离散数学_试卷.pdf",
+   "dedupe_key": "离散数学|2022-2023||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_9ae9f61885edeab2": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学_奇数题答案_英文.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ed4328c5856a1cc6": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap01_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac36d3ac79b44590": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap02_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8d2628b1d5146a2c": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap03_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0d511e3304e99844": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap04_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a14c78edbe2d1b3c": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap05_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ba0dd52366b5e2e2": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap06_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_97f2e5291e5259d2": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap07_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_54ce6ed95a83b95e": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap08_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2f6670c1362274c8": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap09_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d30c4329145c2b7e": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap10_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d6936190aa57fc2c": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap11_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4c39d3d13603e237": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap12_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7cac34a6307c3409": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "RosenIRG_Chap13_偶数题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_65790ffabdf4a36a": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程说明_人工智能学院.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c6ab85d24cd95324": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程说明_石溪学院.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ba4da0610a60ce26": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学_方世昌_习题解答.pdf",
+   "dedupe_key": "离散数学|方世昌|习题解答",
+   "duplicate_of": ""
+  },
+  "m_8684d9b8a8987f13": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_离散数学_上册_A卷_试卷.pdf",
+   "dedupe_key": "离散数学|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": "m_52e9d3055cf00e65"
+  },
+  "m_d6269b8859fb5e06": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_离散数学_上册_A卷_试卷.pdf",
+   "dedupe_key": "离散数学|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f653fa9f0d707bc9": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_离散数学_上册_A卷_答案.pdf",
+   "dedupe_key": "离散数学|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d7e5b8ba78daf848": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_离散数学_上册_A卷_试卷.pdf",
+   "dedupe_key": "离散数学|2010-2011|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f4f50f457681973f": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_离散数学_上册_A卷_答案.pdf",
+   "dedupe_key": "离散数学|2010-2011|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f73862787cc5f816": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_离散数学_上册_A卷_试卷.pdf",
+   "dedupe_key": "离散数学|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_60375026cb9c7ab3": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_离散数学_上册_A卷_答案.pdf",
+   "dedupe_key": "离散数学|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_52e9d3055cf00e65": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_离散数学_上册_A卷_试卷.pdf",
+   "dedupe_key": "离散数学|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6cb088927180c5cc": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_模拟_离散数学_上册_A卷_试卷.pdf",
+   "dedupe_key": "离散数学|2020-2021|第二学期|模拟|A卷",
+   "duplicate_of": ""
+  },
+  "m_17ec77e0a47c1242": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_离散数学_上册_A卷_答案.doc",
+   "dedupe_key": "离散数学|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2a186b4a5414b33f": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_离散数学_上册_A卷_试卷.docx",
+   "dedupe_key": "离散数学|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b72f30b8c9a72390": {
+   "type": "其他",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学上_其他学院试卷整理日志.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_739465523950051d": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学_A卷_扫描版1.pdf",
+   "dedupe_key": "离散数学|||期末|A卷扫描1",
+   "duplicate_of": ""
+  },
+  "m_db8dcdf2e887b7e7": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学_A卷_扫描版2.pdf",
+   "dedupe_key": "离散数学|||期末|A卷扫描2",
+   "duplicate_of": ""
+  },
+  "m_aa90863f0af35de3": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_上册_B卷_试卷.docx",
+   "dedupe_key": "离散数学|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_69913793b8ed72e0": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_离散数学_上册_A卷_试卷.doc",
+   "dedupe_key": "离散数学|2010-2011|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_27e5091ae4c16fdb": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "2021级_离散数学_上册_期中_机器人四班_试卷.png",
+   "dedupe_key": "离散数学|||期中|机器人四班",
+   "duplicate_of": ""
+  },
+  "m_70d22029485a1fe1": {
+   "type": "习题与答案",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学_上册_考前复习参考题目1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fd9a5b156a7810b1": {
+   "type": "习题与答案",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学_上册_考前复习参考题目2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_59f6d8d07d42f927": {
+   "type": "其他",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学上_本学院试卷说明.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e996de56c0244633": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学_上册_二到五章_笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e8a1a4c05b310c4f": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学_上册_第一章_笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d4d640a0af5aeac": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学_上册_第一章_图_清晰版.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7de0a7dce8c7b89e": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第二学期_期末_离散数学_下册_A卷_试卷.doc",
+   "dedupe_key": "离散数学|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_49667750267bd48a": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_离散数学_下册_A卷_试卷.pdf",
+   "dedupe_key": "离散数学|2018-2019||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5784676c2a65225c": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_下册_A卷_试卷.pdf",
+   "dedupe_key": "离散数学|2019-2020||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_def8926fb8364e9d": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_下册_备用卷_试卷.pdf",
+   "dedupe_key": "离散数学|2019-2020||期末|备用卷",
+   "duplicate_of": ""
+  },
+  "m_fd3a700334bf1844": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_离散数学_下册_B卷_试卷.pdf",
+   "dedupe_key": "离散数学|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_55fe4d34e3721eb6": {
+   "type": "其他",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学下_其他学院试卷说明.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9e2fe0b60880f25": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_第二学期_期中_离散数学_下册_考生回忆版_试卷.pdf",
+   "dedupe_key": "离散数学|2025-2026|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_ce6c8d497d897f76": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_第二学期_期末_离散数学_下册_考生回忆版_试卷.pdf",
+   "dedupe_key": "离散数学|2025-2026|第二学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_2a966c6e8ad8d93f": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学_方世昌版_习题解答.pdf",
+   "dedupe_key": "离散数学|方世昌|习题解答",
+   "duplicate_of": ""
+  },
+  "m_09b379e99b885136": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "7.1-7.3节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a9497b29af87ab59": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "7.1格_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_08ab5f6841db2945": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "7.4布尔代数_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8a810f6e495bbba7": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "8.1节与8.2.1-8.2.3节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d96219ca483f5cce": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "8.2.4-8.2.5节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bbc05faca6b9320d": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "8.3图的矩阵表示_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_258356b736b86400": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "8.7树_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2f63f18dc846adc4": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "代数结构及子代数_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5546b69cfec714f8": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "偏序关系_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7efb61375767820e": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "关系上的闭包运算_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_172e1e8d3849fc2e": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "关系的合成_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7bff9266dfb6a322": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "划分的积与和_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_73d351cfc47afa67": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "半群和独异点_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b087d705e899ad28": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "子群、陪集、拉格朗日定理和正规子群_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2e3821f290bb9fd8": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "拟序、线序和良序_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5f7c53eb95a16d4a": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "环和域_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_09b7e822dcf5b952": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第4章函数_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b1f8ec0115bf9c0a": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "等价关系及划分_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_578a3ba2b762b01f": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "群及循环群_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6da5b2640e33f30c": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "离散数学_第三版_课后习题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_358135a39756260b": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter1-2_习题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d452d51c4f8426e7": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01周_Chapter0_Final_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a5a47ca3d427044c": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01周_Chapter1p1_非最终_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ba865fec3afb5afb": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02周_Chapter1p1_非最终_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f25465fe46ba4d83": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03周_Chapter1p1_Final_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_10f0866973fb0549": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03周_Chapter1p2_非最终_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b4812032fcad63b9": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06周_Chapter1p3_非最终_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_09be3d048088456a": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07周_20241016_Chapter1p3_Final_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1da7f3fe06604888": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08周_20241023_Chapter2_非最终_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_737943df9ba0b234": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第09周_20241030_Chapter2_非最终_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ebeda62c5d497bdf": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第10周_20241106_Chapter2_Final_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_642f49f5b41591c5": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第10周_20241106_Chapter9_Relations_非最终_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3fe9c10c676acce3": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第11周_2024113_Chapter9_Relations_非最终_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eab5ecc3bb5be7ad": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第12周_20241120_Chapter9_Relations_非最终_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6cd4bea06b705207": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第13周_20241127_Chapter9_Relations_非最终_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b27edd8041e97a12": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第17周_20241225_Chapter6_Counting_Final_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e1a4baa50b7fc407": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第18周_20250102_Chapter12_Boolean_Algebra_Final_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_17ad7ea03f07e316": {
+   "type": "课件",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第18周_20250102_Key_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b42e15ecf4c195be": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_计算机网络_B卷_答案.doc",
+   "dedupe_key": "计算机网络|2018-2019||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_223120a5671b1f08": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_计算机网络_B卷_试卷.doc",
+   "dedupe_key": "计算机网络|2018-2019||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_2b69377fc1c87fdf": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_计算机网络_A卷_答案.doc",
+   "dedupe_key": "计算机网络|2020-2021||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_efade828aff17b9b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_计算机网络_A卷_试卷.doc",
+   "dedupe_key": "计算机网络|2020-2021||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e0e4af51b889d49e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "计算机网络_2024内容重点.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3f46c95bb8797461": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2026-2027",
+   "subdir": "",
+   "name": "2026-2027学年_第一学期_期中_计算机网络_考生回忆版_试卷.pdf",
+   "dedupe_key": "计算机网络|2026-2027|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_6715179868477a3e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2024级_计算机网络_期中复习_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9ac3aa1d48630f70": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice",
+   "name": "第01章_思考题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8c59feda59f5388e": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice",
+   "name": "第02章_思考题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_97be8fe297f4ef06": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice",
+   "name": "第03章_思考题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_63a122ade73707ab": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice",
+   "name": "第04章_思考题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1d466d87b65e2eec": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice",
+   "name": "第05章_思考题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_766919a9d7093bab": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice",
+   "name": "第06章_思考题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_27891f1759bb6c6f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Practice",
+   "name": "第07章_思考题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a21316230d829aaf": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_35376564027e25e7": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验1_WireShark软件使用与以太网帧格式_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ee6357f626e0ec2c": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验2_IP及TCP协议分析_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_87527945bcef07ac": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "其他学院试卷",
+   "name": "2021-2022学年_期中_计算机网络_安徽大学互联网学院_试卷.pdf",
+   "dedupe_key": "计算机网络|2021-2022||期中|互联网学院",
+   "duplicate_of": ""
+  },
+  "m_35e704fb1a43bbc5": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "其他学院试卷",
+   "name": "2021-2022学年_期中_计算机网络_安徽大学互联网学院_答案.pdf",
+   "dedupe_key": "计算机网络|2021-2022||期中|互联网学院",
+   "duplicate_of": ""
+  },
+  "m_a16cd3be7a38ce70": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "计算机网络_1-4章作业习题整理.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fa98ab1c457d6efc": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "计算机网络_1-4章复习整理.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5d5f261e8420bc39": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "计算机网络_期末试卷.doc",
+   "dedupe_key": "计算机网络|||期末|final",
+   "duplicate_of": ""
+  },
+  "m_6ea60cf7258e5337": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "计算机网络_期末试卷.pdf",
+   "dedupe_key": "计算机网络|||期末|final",
+   "duplicate_of": ""
+  },
+  "m_79be45f79905521e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "计算机网络_缩写和全称.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d00603f8188dd958": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_期末_计算机网络_试卷.pdf",
+   "dedupe_key": "计算机网络|2010-2011||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_862d488cdf62deb4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_期末_计算机网络_试卷.pdf",
+   "dedupe_key": "计算机网络|2011-2012||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_7a9115a4bd88c576": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_第一学期_期中_计算机网络_试卷_v2.pdf",
+   "dedupe_key": "计算机网络|2025-2026|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_77f3db10309eaa15": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2026-2027",
+   "subdir": "",
+   "name": "2026-2027学年_第一学期_期中_计算机网络_试卷.pdf",
+   "dedupe_key": "计算机网络|2026-2027|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_a5cb51d66c9410f6": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "计算机网络_术语英文缩写.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_34fcd6385aa1bef7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_计算机网络_互联网学院_A卷_试卷.pdf",
+   "dedupe_key": "计算机网络|2019-2020||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a5791f9dffc5efd6": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_计算机网络_互联网学院_A卷_答案.pdf",
+   "dedupe_key": "计算机网络|2019-2020||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_69c1743d0b7e9ddc": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "计算机网络_传输层复习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2cbccfba0458bc26": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机网络实验",
+   "name": "实验1_操作步骤.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8cb6f6a821323405": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机网络实验",
+   "name": "实验1_环境介绍与基本操作.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9015b5128836d0a1": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机网络实验",
+   "name": "实验2_VLAN实验.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c9f2e497f8bb9dd5": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机网络实验",
+   "name": "实验3_链路聚合与STP协议.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86fbb994aa27614e": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机网络实验",
+   "name": "实验4_单臂路由.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0e54c2e5e9bb1c99": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机网络实验",
+   "name": "实验三_操作步骤.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_adb8357752fc151b": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机网络实验",
+   "name": "实验二_操作步骤.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_50a03d6e0ad5f1bc": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "计算机网络实验",
+   "name": "实验四_操作步骤.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_334eac23a87e88fe": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "计算机网络自顶向下方法_第7版_习题解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2cfd55d146f0630a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "计算机网络_复习资料_20250113.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_81423317c52e118d": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期中_计算机网络_试卷.pdf",
+   "dedupe_key": "计算机网络|2024-2025|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_c5ad25c74a5632df": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_概述_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_33fde8014f98fd1a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_物理层_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1cdbb40bc88d224e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_数据链路层_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_406ce1520d429b4e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_网络层_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e66cff4befcec61a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_运输层_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4683c10dfe4934d1": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_应用层_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_542a0386da8db3e0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_网络安全_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_93c45dd642ce2e03": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_互联网上的音频和视频服务_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6dcb9bb624584aac": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第09章_无线网络和移动网络_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1c628f6521f1bb0c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1.pcapng",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eec7e5923e2fb1f5": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Wireshark_User's_Guide.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3e2f9f2baca152b0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_Introduction_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ccf6243acb3bd99b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_Physical_Layer_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_571ca946159f8556": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_Data_Link_Layer_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4cf06683f3ab9668": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_MAC_Sublayer_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e3f9a9fabec3a242": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_Network_Layer_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9de5867e995d55af": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_Transport_Layer_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fcd9003b66dd668f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_Application_Layer_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  }
+ }
+}

@@ -1,0 +1,7067 @@
+{
+ "batch": "electronics-security",
+ "notes": "按课程分别整理（course_map 为空，未合并课程）；试卷统一为 <学年>学年_<学期>_<期中/期末/模拟>_<课程>_<卷型>_<试卷|答案|试卷及答案>，同考试多来源/多格式共享 dedupe_key。仅 通信电子线路.doc 与 通信电子线路题库-答案版.doc 经正文比对确认重复（antiword 提取文本仅相差 1 个空格），保留题库-答案版，另一条标 duplicate_of。代码/工程保留原始目录结构：UNIX网络编程 experiments/… 全套（源码/可执行/测试数据/录屏/流程图/7FTP 服务端 PDF 均按原目录 subdir）、Web程序设计 素材/ 与 素材/风景、include指令素材、DSP实验 LAB2–LAB8（代码 .m/.mlx/.py 归代码与项目，报告/导出 PDF/HTML/MD 归作业与实验）、电子线路实验 各实验子目录与 latex/、matlab代码/，电路模电大物实验 弗兰克赫兹实验/霍尔效应 子目录。通信原理 2006-2007、2012-2013 的 45 张 jpg 是整份试卷（含答案）逐页照片，归试卷并用 subdir 保留 A/B 卷与页码；原目录缺页保持原样（2006-2007 B 缺第18页，2012-2013 A 缺第10页、B 缺第13页）。DSP 17-18 的 3 张 png 是长截图试卷（带答案），归试卷，其中两张无卷标命名 试卷2/试卷3；未知年份 5 张 jpg 为同一份含答案试卷逐页，归试卷。电路实验abcefh卷 19 张 jpg 为 A/B/C/E/F/H 卷试卷照片，归试卷，subdir 按卷分目录。电磁场例题 jpg/bmp 归习题与答案；2014-2015「试卷」文件实为参考答案及评分标准，归答案与解析；21-22电磁场期中 doc/pdf 为参考答案，21-23 文件为 2021-2022 第二学期试卷，均按实际内容归类型。电子线路实验 .ms14 (Security copy) 为 Multisim 安全副本，保留并保留原后缀格式。",
+ "course_map": {},
+ "materials": {
+  "m_a0fb483a388379cc": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_数字电子技术_A卷_答案.pdf",
+   "dedupe_key": "数字电子技术|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_20ac7706bc410b45": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_数字电子技术_B卷_答案.pdf",
+   "dedupe_key": "数字电子技术|2020-2021|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_082f79c08ad7d8d4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_数字电子技术_A卷_试卷.pdf",
+   "dedupe_key": "数字电子技术|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_47c6c8f3e41f0a8b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_数字电子技术_B卷_试卷.pdf",
+   "dedupe_key": "数字电子技术|2020-2021|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_eedf9ff2c01b989d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_复习二_20200716.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4b88c445d05187ad": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_复习二_20200716.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f2cf4e72f67c7f94": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_复习二.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a9857c5c53ed6143": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_数字电子技术_A卷_试卷.pdf",
+   "dedupe_key": "数字电子技术|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1597634fe1a5f76d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_数字电子技术_A卷_答案.pdf",
+   "dedupe_key": "数字电子技术|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a344ce6f295d3525": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_数字电子技术_B卷_试卷.pdf",
+   "dedupe_key": "数字电子技术|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_2f197ec745af0c36": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_数字电子技术_B卷_答案.pdf",
+   "dedupe_key": "数字电子技术|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_aa5b480e7e47dac2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_数字电子技术_试卷及答案.pdf",
+   "dedupe_key": "数字电子技术|2021-2022|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_b44d8f311a223924": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_数字电子技术_试卷及答案.pdf",
+   "dedupe_key": "数字电子技术|2021-2022|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_c98258405e4f792a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_数字电子技术_试卷.pdf",
+   "dedupe_key": "数字电子技术|2021-2022|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_13c729a9f47d269b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_数字电子技术_试卷_版本2.pdf",
+   "dedupe_key": "数字电子技术|2021-2022|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_73727a814cc20435": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_数字电子技术_答案.pdf",
+   "dedupe_key": "数字电子技术|2022-2023|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_5ae8349e4c708768": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_数字电子技术_试卷.pdf",
+   "dedupe_key": "数字电子技术|2022-2023|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_aa466519642b5439": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数字电子技术_考情总览.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6deddbd636dad777": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_数字电子技术_试卷.pdf",
+   "dedupe_key": "数字电子技术|2023-2024|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_b8c9b29f3a5ebdc4": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_数字电子技术_答案.pdf",
+   "dedupe_key": "数字电子技术|2023-2024|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_085d51bd7507404f": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_数字电子技术_答案.pdf",
+   "dedupe_key": "数字电子技术|2024-2025|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_02e165b03fadf66a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_数字电子技术_试卷.pdf",
+   "dedupe_key": "数字电子技术|2024-2025|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_808125ac35b251c6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2025",
+   "subdir": "",
+   "name": "2025年_期末_数字电子技术_试卷_回忆版.md",
+   "dedupe_key": "数字电子技术|2025||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_9965ca6e88cde71f": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_600828ed3a8975df": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "从二进制到现代计算机.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d8fed2e4f579ecbb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_期末_数字电子技术_A卷_试卷.pdf",
+   "dedupe_key": "数字电子技术|2009-2010||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_db44031cbcc03252": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_期末_数字电子技术_B卷_试卷.doc",
+   "dedupe_key": "数字电子技术|2011-2012||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b85dcf6466dc0b9c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_往年期中试题.docx",
+   "dedupe_key": "数字电子技术|||期中|往年期中试题",
+   "duplicate_of": ""
+  },
+  "m_6e8920dbdebdba13": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_各章要点总结和习题解答_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b42c6932b99a7383": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_手写笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_521bf030e535e9ab": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电路与逻辑设计学习指导及习题详解.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_04064b96a5135bff": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电路与逻辑设计_课后习题解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6c463f69bf179ff0": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_复习笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2d9a8e9b3e5a046d": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_期中复习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_61fcf7b937b95648": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_期末复习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e887cce7845b3dce": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_期末_数字电子技术_A卷_试卷.doc",
+   "dedupe_key": "数字电子技术|2010-2011||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ecb66a85a7192d41": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_数字电子技术_A卷_试卷.doc",
+   "dedupe_key": "数字电子技术|2011-2012|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9fc62176c5d182a4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_期末_数字电子技术_A卷_试卷.pdf",
+   "dedupe_key": "数字电子技术|2012-2013||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_dcdab5b632f99a7c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第二学期_期末_数字电子技术_A卷_试卷.doc",
+   "dedupe_key": "数字电子技术|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9973a18530d6489f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第二学期_期末_数字电子技术_A卷_试卷.doc",
+   "dedupe_key": "数字电子技术|2013-2014|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_567688936cd9b75a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第二学期_期末_数字电子技术_A卷_试卷_物联网.doc",
+   "dedupe_key": "数字电子技术|2014-2015|第二学期|期末|A卷_物联网",
+   "duplicate_of": ""
+  },
+  "m_8a6c216c3c8c2a41": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第二学期_期末_数字电子技术_A卷_试卷.doc",
+   "dedupe_key": "数字电子技术|2014-2015|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d000a02cd898a0b2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_复习一.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5a45c2bd5b3c033e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_期末复习三_试卷.pdf",
+   "dedupe_key": "数字电子技术|||模拟|复习三",
+   "duplicate_of": ""
+  },
+  "m_3504e4302ab5ed74": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_期末复习三_试卷及答案.pdf",
+   "dedupe_key": "数字电子技术|||模拟|复习三",
+   "duplicate_of": ""
+  },
+  "m_c4b6dbc259818de0": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_期末复习二.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_62f645d0b6a9777f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_期末复习二_试卷及答案.doc",
+   "dedupe_key": "数字电子技术|||模拟|复习二",
+   "duplicate_of": ""
+  },
+  "m_49ce042aaa66571a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_期末复习四_试卷及答案.pdf",
+   "dedupe_key": "数字电子技术|||模拟|复习四",
+   "duplicate_of": ""
+  },
+  "m_e59695ee8ffa9e3a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_期末复习四_试卷.pdf",
+   "dedupe_key": "数字电子技术|||模拟|复习四",
+   "duplicate_of": ""
+  },
+  "m_18222c24b547cada": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数字电子技术_A卷_试卷.pdf",
+   "dedupe_key": "数字电子技术|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_edf6171d75cbbf22": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数字电子技术_A卷_答案.pdf",
+   "dedupe_key": "数字电子技术|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_70259e82863c7b84": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数字电子技术_B卷_试卷.pdf",
+   "dedupe_key": "数字电子技术|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b2b60bafbf0ae050": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数字电子技术_B卷_答案.pdf",
+   "dedupe_key": "数字电子技术|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_6dba37e7325fb74d": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_数字电子技术_A卷_试卷.pdf",
+   "dedupe_key": "数字电子技术|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5c3b663a2180ccdc": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_数字电子技术_A卷_答案.pdf",
+   "dedupe_key": "数字电子技术|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b3644ac89669e85e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_数字电子技术_B卷_试卷.pdf",
+   "dedupe_key": "数字电子技术|2023-2024|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_6ea946c364371b3d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_数字电子技术_B卷_答案.pdf",
+   "dedupe_key": "数字电子技术|2023-2024|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b47ccc70d2813a5a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_期末复习1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c56bb03a7aa21f8c": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字电子技术_期末复习2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_95e197208fc4042a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "清华大学王红课件",
+   "name": "第00章_绪论_数字电子技术概况_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8630c808a9f22a59": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "清华大学王红课件",
+   "name": "第01章_信息和编码_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_33b0378e0a8cd04c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "清华大学王红课件",
+   "name": "第02章_逻辑代数基础_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5fecd5cf3cd20924": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "清华大学王红课件",
+   "name": "第03章_门电路_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3685cd13af45b0f1": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "清华大学王红课件",
+   "name": "第04章_组合逻辑电路_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_27d8e8e04acdc254": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "清华大学王红课件",
+   "name": "第05章_触发器_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_496ddd5fcb5efc34": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "清华大学王红课件",
+   "name": "第06章_时序逻辑电路_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6f1fa18b39ea4ce1": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "清华大学王红课件",
+   "name": "第07章_半导体存储器_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1e5d5fdbcb08e565": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "清华大学王红课件",
+   "name": "第08章_可编程逻辑器件_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c99034910ff54bb9": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "清华大学王红课件",
+   "name": "第10章_脉冲波形的产生和整形_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_616dfdd5e14d72b8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "清华大学王红课件",
+   "name": "第11章_数-模和模-数转换_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e359597a73fce099": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_数字逻辑_试卷.pdf",
+   "dedupe_key": "数字逻辑|2018-2019||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_d083207bd83b55a5": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_数字逻辑_答案.pdf",
+   "dedupe_key": "数字逻辑|2018-2019||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_ec46db2cefcacebb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_数字逻辑_试卷.pdf",
+   "dedupe_key": "数字逻辑|2019-2020||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_079ca097ee0685d6": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_数字逻辑_答案.pdf",
+   "dedupe_key": "数字逻辑|2019-2020||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_032396d92c81d7b0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_数字逻辑_试卷.pdf",
+   "dedupe_key": "数字逻辑|2020-2021||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_9df1e477cf7653d4": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_数字逻辑_答案.pdf",
+   "dedupe_key": "数字逻辑|2020-2021||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_9988db88dc5684b5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期末_数字逻辑_试卷.pdf",
+   "dedupe_key": "数字逻辑|2021-2022||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_29ebbcb9edace297": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期末_数字逻辑_答案.pdf",
+   "dedupe_key": "数字逻辑|2021-2022||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_7e6085b62c549b4e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期中_数字逻辑_试卷.pdf",
+   "dedupe_key": "数字逻辑|2020-2021||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_b2517b5e800925cb": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期中_数字逻辑_答案.pdf",
+   "dedupe_key": "数字逻辑|2021-2022||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_b44cda511b47d2dc": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期中_数字逻辑_试卷.pdf",
+   "dedupe_key": "数字逻辑|2021-2022||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_32c768a32545cbba": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_期中_数字逻辑_试卷.pdf",
+   "dedupe_key": "数字逻辑|2022-2023||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_4a2720da5e8df48c": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_数字逻辑_复习大纲.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4bc58d2779c9e0fd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数字逻辑_A卷_试卷.pdf",
+   "dedupe_key": "数字逻辑|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0e77dd690aadcb48": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数字逻辑_A卷_试卷_修正版.pdf",
+   "dedupe_key": "数字逻辑|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2b25cdffc7a93738": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数字逻辑_A卷_答案.pdf",
+   "dedupe_key": "数字逻辑|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_cadfac5c8ef62ea4": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_数字逻辑_A卷_答案_评分标准.pdf",
+   "dedupe_key": "数字逻辑|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_610108d528d1700c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字逻辑_2022复习与习题_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2917f78063217491": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_数字逻辑_复习大纲.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1fb8626ed08c208c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_数字逻辑_A卷_答案.pdf",
+   "dedupe_key": "数字逻辑|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9061db62b5cddddd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_期中_数字逻辑_试卷.pdf",
+   "dedupe_key": "数字逻辑|2025-2026||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_7195871805e0aff2": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字逻辑_期末练习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d85341f943a8d780": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8611255b59fa7408": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "数字逻辑_期末样卷_试卷.pdf",
+   "dedupe_key": "数字逻辑|||期末|样卷",
+   "duplicate_of": ""
+  },
+  "m_f405c5c565515c90": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验三_数据选择器及应用_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac60ac52636b2669": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字逻辑_组合逻辑电路设计.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_79720ed8fc9dbf03": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字逻辑_同步时序逻辑电路_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fbbb80627486bf1e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字逻辑_同步时序逻辑电路的分析_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_09c7d26d54aee9b2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验一_74LS00应用_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_636fea9f524e1cbe": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验三_数据选择器及应用_课件_2022秋.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4c1c835cc95e0166": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验二_编码器和译码器及应用_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bc851551ce5bdafb": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验五_同步计数器_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9fc4593787fbf63a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验六_集成移位寄存器应用_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_adf3210b13a458b0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验四_触发器及应用_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_77feee25801728ab": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字逻辑_习题与解答.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c4e5679c8bb57b65": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "数字逻辑_期末考试题.doc",
+   "dedupe_key": "数字逻辑|||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_beb8945a57b236bb": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字逻辑_组合逻辑电路例题.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e61398c292d2d80": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字逻辑_组合逻辑电路分析与设计习题解答_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_613cdd0900bcc783": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字逻辑_组合逻辑电路的设计_题目_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_09316e51213b6468": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字逻辑_中英文单词对照.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_08a59e360f61645f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_模拟电子技术_试卷_回忆版.pdf",
+   "dedupe_key": "模拟电子技术|2023-2024||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_b396c42bdaabbba0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期中_模拟电子技术_试卷.pdf",
+   "dedupe_key": "模拟电子技术|2019-2020||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_c2d98755c2a7f192": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期中_模拟电子技术_答案.pdf",
+   "dedupe_key": "模拟电子技术|2019-2020||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_c6ca444281230ade": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_期末_模拟电子技术_试卷.pdf",
+   "dedupe_key": "模拟电子技术|2025-2026||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_0fc05b461ba6030d": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_期末_电路_试卷.pdf",
+   "dedupe_key": "电路|2012-2013||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_5595c800b945c92a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电路_作业题目和答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c7fc932d6d759aee": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_电路_试卷.pdf",
+   "dedupe_key": "电路|2021-2022|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_e6eef40416af8631": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期中_电路_答案.pdf",
+   "dedupe_key": "电路|2020-2021|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_bb13b1442a975120": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期中_电路_试卷.pdf",
+   "dedupe_key": "电路|2020-2021|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_1a83297ef5bc3539": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "电路_期中试卷.pdf",
+   "dedupe_key": "电路|||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_fd64e3c15b101489": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_电路_A卷_试卷.pdf",
+   "dedupe_key": "电路|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e3570ead0459033f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_电路_A卷_试卷_版本2.pdf",
+   "dedupe_key": "电路|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8b54816161fba2a9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_电路_B卷_试卷.pdf",
+   "dedupe_key": "电路|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_8ee48715c51cfb4f": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "电路_期末参考答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_89fa2f2add6c6317": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_电路_B卷_试卷.pdf",
+   "dedupe_key": "电路|2009-2010|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_28a25f640b4aabeb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_电路_B卷_试卷.pdf",
+   "dedupe_key": "电路|2010-2011|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_fbe90c285e4b8f9c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第一学期_期末_电路_A卷_试卷.pdf",
+   "dedupe_key": "电路|2012-2013|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_45e17ff3ad3cca7e": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第二学期_期末_电路_A卷_答案.doc",
+   "dedupe_key": "电路|2013-2014|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b132edea2a78d56a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第二学期_期末_电路_A卷_试卷.doc",
+   "dedupe_key": "电路|2013-2014|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5d0f495ed53a537d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第二学期_期末_电路_B卷_答案.doc",
+   "dedupe_key": "电路|2013-2014|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_921afbec6f56e7e4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第二学期_期末_电路_B卷_试卷.doc",
+   "dedupe_key": "电路|2013-2014|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_4171152e5ce6453a": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第一学期_期末_电路_A卷_答案.pdf",
+   "dedupe_key": "电路|2014-2015|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5a73e04531e7baf7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第一学期_期末_电路_A卷_试卷.pdf",
+   "dedupe_key": "电路|2014-2015|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_400b313d99462ceb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第一学期_期末_电路_A卷_试卷.pdf",
+   "dedupe_key": "电路|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8caa1742762be7f1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_电路_A卷_试卷.pdf",
+   "dedupe_key": "电路|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7bf05b432f576cb9": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_电路_A卷_答案.doc",
+   "dedupe_key": "电路|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3bd2fccf3124bb76": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_电路_A卷_试卷.pdf",
+   "dedupe_key": "电路|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_31cea31fce8c2ae2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/A卷",
+   "name": "4a110445bac01580.jpg",
+   "dedupe_key": "电路|电路实验||其他|A卷",
+   "duplicate_of": ""
+  },
+  "m_bab13f1c0af6ce91": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/A卷",
+   "name": "2f939077b61fc830.jpg",
+   "dedupe_key": "电路|电路实验||其他|A卷",
+   "duplicate_of": ""
+  },
+  "m_e082d6793e7ceb9f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/A卷",
+   "name": "3c37acfd2e925cbe.jpg",
+   "dedupe_key": "电路|电路实验||其他|A卷",
+   "duplicate_of": ""
+  },
+  "m_dd100ac68ec06e42": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/A卷",
+   "name": "7723f805d047aebe.jpg",
+   "dedupe_key": "电路|电路实验||其他|A卷",
+   "duplicate_of": ""
+  },
+  "m_0dc3c5e635990d97": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/B卷",
+   "name": "1cba409286d01030.jpg",
+   "dedupe_key": "电路|电路实验||其他|B卷",
+   "duplicate_of": ""
+  },
+  "m_bd055b64bc8423da": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/B卷",
+   "name": "716142e322d3723b.jpg",
+   "dedupe_key": "电路|电路实验||其他|B卷",
+   "duplicate_of": ""
+  },
+  "m_cce21e5bc2fe7a43": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/B卷",
+   "name": "1b70d72631d4176e.jpg",
+   "dedupe_key": "电路|电路实验||其他|B卷",
+   "duplicate_of": ""
+  },
+  "m_11acd6fc9a427256": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/C卷",
+   "name": "Cache_2a2ca84e54a409b2.jpg",
+   "dedupe_key": "电路|电路实验||其他|C卷",
+   "duplicate_of": ""
+  },
+  "m_221934bd9b21da8a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/C卷",
+   "name": "Cache_7ba26583d208595a.jpg",
+   "dedupe_key": "电路|电路实验||其他|C卷",
+   "duplicate_of": ""
+  },
+  "m_6e4647b14cb5af95": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/E卷",
+   "name": "6e1f2bb0817b4481.jpg",
+   "dedupe_key": "电路|电路实验||其他|E卷",
+   "duplicate_of": ""
+  },
+  "m_6de811bb79ab7db9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/E卷",
+   "name": "163e8119136b5789.jpg",
+   "dedupe_key": "电路|电路实验||其他|E卷",
+   "duplicate_of": ""
+  },
+  "m_3bc724ac1c1a27a5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/E卷",
+   "name": "64c30f92ef91755d.jpg",
+   "dedupe_key": "电路|电路实验||其他|E卷",
+   "duplicate_of": ""
+  },
+  "m_769095a8ebe86558": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/E卷",
+   "name": "d1a5a7b24b35e20.jpg",
+   "dedupe_key": "电路|电路实验||其他|E卷",
+   "duplicate_of": ""
+  },
+  "m_466090bd7503cdb8": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/F卷",
+   "name": "28182dc3c1c389c2.jpg",
+   "dedupe_key": "电路|电路实验||其他|F卷",
+   "duplicate_of": ""
+  },
+  "m_ea89df04ed42493a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/F卷",
+   "name": "672bae92ca9d952e.jpg",
+   "dedupe_key": "电路|电路实验||其他|F卷",
+   "duplicate_of": ""
+  },
+  "m_208499a179b635fe": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/F卷",
+   "name": "682934bfd16f019c.jpg",
+   "dedupe_key": "电路|电路实验||其他|F卷",
+   "duplicate_of": ""
+  },
+  "m_313b811a89c32474": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/H卷",
+   "name": "1.jpg",
+   "dedupe_key": "电路|电路实验||其他|H卷",
+   "duplicate_of": ""
+  },
+  "m_4898943f2494d0cd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/H卷",
+   "name": "2.jpg",
+   "dedupe_key": "电路|电路实验||其他|H卷",
+   "duplicate_of": ""
+  },
+  "m_c0d0738aea499904": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "电路实验试卷/H卷",
+   "name": "3.jpg",
+   "dedupe_key": "电路|电路实验||其他|H卷",
+   "duplicate_of": ""
+  },
+  "m_28c0d31e9bd1568c": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电路实验复习.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3494ac44786d162f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电路_知识总结.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5510193aa8b15bbb": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8613f7bedc6cc7eb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "其他学院参考试卷",
+   "name": "2014-2015学年_期末_线性电子线路_A卷_试卷.pdf",
+   "dedupe_key": "线性电子线路|2014-2015||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_df675ee14a80c13b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "其他学院参考试卷",
+   "name": "模拟电子技术基础_模拟综合试卷十套_试卷及答案.pdf",
+   "dedupe_key": "模拟电子技术基础|||模拟|综合试卷十套",
+   "duplicate_of": ""
+  },
+  "m_61b47026ef280b48": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2016-2017",
+   "subdir": "其他学院参考试卷",
+   "name": "2016-2017学年_模拟_电子线路_模拟试卷1_IOT_试卷.doc",
+   "dedupe_key": "电子线路|2016-2017||模拟|模拟试卷1_IOT",
+   "duplicate_of": ""
+  },
+  "m_8c1950e9d10d728c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "2016-2017",
+   "subdir": "其他学院参考试卷",
+   "name": "2016-2017学年_模拟_电子线路_模拟试卷1_IOT_答案.doc",
+   "dedupe_key": "电子线路|2016-2017||模拟|模拟试卷1_IOT",
+   "duplicate_of": ""
+  },
+  "m_9b597588f35803fa": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2016-2017",
+   "subdir": "其他学院参考试卷",
+   "name": "2016-2017学年_模拟_电子线路_模拟试卷2_IOT_试卷.doc",
+   "dedupe_key": "电子线路|2016-2017||模拟|模拟试卷2_IOT",
+   "duplicate_of": ""
+  },
+  "m_3afb6f7a496775df": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "2016-2017",
+   "subdir": "其他学院参考试卷",
+   "name": "2016-2017学年_模拟_电子线路_模拟试卷2_IOT_答案.doc",
+   "dedupe_key": "电子线路|2016-2017||模拟|模拟试卷2_IOT",
+   "duplicate_of": ""
+  },
+  "m_425163b4e421e6b6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "其他学院参考试卷",
+   "name": "电子线路_试卷.docx",
+   "dedupe_key": "电子线路|||其他|试卷",
+   "duplicate_of": ""
+  },
+  "m_ae543f15b269f4c0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "本学院实验PPT",
+   "name": "实验一_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4bf2688a8a8510aa": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "本学院实验PPT",
+   "name": "实验二_基尔霍夫定理和叠加定理_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b25943ddad7cc85": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "本学院实验PPT",
+   "name": "实验三_戴维南定理验证_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cca8b55cdfb42841": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "本学院实验PPT",
+   "name": "实验四_典型电信号的观察与测试_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_851259bc33a63f4a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "本学院实验PPT",
+   "name": "实验五_一阶RC电路的零输入响应与零状态响应_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7ef0614e1653a3c4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "本学院实验PPT",
+   "name": "实验六_RLC元件阻抗特性的测试_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eda883e464641722": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "本学院实验PPT",
+   "name": "实验七_RC电路频率特性的研究_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d7bae7eace3d1f59": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "本学院实验PPT",
+   "name": "实验八_RLC串联谐振电路特性的测试_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fe883416d9249eb2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电路模拟电子技术实验",
+   "name": "实验1-2_电路与电子技术实验_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_38a76d3ebcf34161": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电路模拟电子技术实验",
+   "name": "实验3_电路与电子技术实验_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bbd32881a9a09d76": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电路模拟电子技术实验",
+   "name": "实验4_电路与电子技术实验_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0a1962b838577cd0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电路模拟电子技术实验",
+   "name": "实验5_电路与电子技术实验_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_56b2b134814c4914": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电路模拟电子技术实验",
+   "name": "实验6_电路与电子技术实验_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_38a647ab16f6754f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电路与模电作业答案",
+   "name": "第一至第三章_习题解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3820f6e5d1dbf4c6": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电路与模电作业答案",
+   "name": "第四章_习题解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d6d5ec8f14f5159a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电路与模电作业答案",
+   "name": "第七章_习题解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d2116fe64847e19": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电路与模电作业答案",
+   "name": "第八章_习题解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a5d43d1dde6c00a3": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电路与模电作业答案",
+   "name": "第十、十一章_习题解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e7b61686a200df12": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_电路与模拟电子技术_A卷_试卷.pdf",
+   "dedupe_key": "电路与模拟电子技术|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_75a3463888f64ee0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_电路与模拟电子技术_A卷_试卷_版本2.pdf",
+   "dedupe_key": "电路与模拟电子技术|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c4f2f822701f1968": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_电路与模拟电子技术_B卷_试卷.pdf",
+   "dedupe_key": "电路与模拟电子技术|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_655be60e9a1131e3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_电路与模拟电子技术_B卷_试卷_版本2.pdf",
+   "dedupe_key": "电路与模拟电子技术|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_1c841d0d1f658b97": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_电路与模拟电子技术_B卷_答案.doc",
+   "dedupe_key": "电路与模拟电子技术|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_1a9da6c9a0ea75f5": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_电路与模拟电子技术_B卷_答案.pdf",
+   "dedupe_key": "电路与模拟电子技术|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_c3da071b67bcb559": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_电路与模拟电子技术_B卷_试卷_V3.pdf",
+   "dedupe_key": "电路与模拟电子技术|2024-2025|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_7d8141021776f45e": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_电路与模拟电子技术_B卷_答案_V2.doc",
+   "dedupe_key": "电路与模拟电子技术|2024-2025|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_fe7b71c52756cdb3": {
+   "type": "教材",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "大学物理实验_下册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b90c3cccaf51d642": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "大学物理实验_考题.jpg",
+   "dedupe_key": "大学物理实验|||其他|考题",
+   "duplicate_of": ""
+  },
+  "m_55a62889bb9fc63a": {
+   "type": "作业与实验",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验21_声速的测量.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_91443d22a71abf25": {
+   "type": "作业与实验",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验31_迈克耳孙干涉仪的调整与使用.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4b85a497552974d9": {
+   "type": "代码与项目",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "弗兰克赫兹实验",
+   "name": "Franck_Hertz_experiment.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fdae3a05b0336457": {
+   "type": "作业与实验",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "弗兰克赫兹实验",
+   "name": "弗兰克赫兹实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b8b0eed22824492b": {
+   "type": "代码与项目",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "霍尔效应",
+   "name": "Hall_effect_1.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b43888292205c2ff": {
+   "type": "代码与项目",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "霍尔效应",
+   "name": "Hall_effect_2.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1448a7911c4a949a": {
+   "type": "作业与实验",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "霍尔效应",
+   "name": "霍尔效应实验表格.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e59961ec7f9a6dd2": {
+   "type": "作业与实验",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "大学物理实验报告_上册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2121fa404bbc6f6d": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "其他",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_电子线路实验_测试_B卷_试卷.md",
+   "dedupe_key": "电子线路实验|2023-2024|第一学期|其他|B卷",
+   "duplicate_of": ""
+  },
+  "m_1b317263f740b419": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "其他",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_电子线路实验_测试_B卷_试卷.pdf",
+   "dedupe_key": "电子线路实验|2023-2024|第一学期|其他|B卷",
+   "duplicate_of": ""
+  },
+  "m_d0de11add237008a": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "其他",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_电子线路实验_测试_D卷_试卷.md",
+   "dedupe_key": "电子线路实验|2024-2025|第一学期|其他|D卷",
+   "duplicate_of": ""
+  },
+  "m_894088589cc8f41b": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "其他",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_电子线路实验_测试_D卷_试卷.pdf",
+   "dedupe_key": "电子线路实验|2024-2025|第一学期|其他|D卷",
+   "duplicate_of": ""
+  },
+  "m_c09bc84e14c8b44b": {
+   "type": "作业与实验",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电实验_差分放大电路.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ea9cbc8bd03bf60": {
+   "type": "其他",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电子线路考试图.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3b0edb66ea919414": {
+   "type": "作业与实验",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电路实验_RC电路频率特性的研究.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f4ae3886a071fece": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_DSP_A卷_试卷_含答案截图.png",
+   "dedupe_key": "DSP|2017-2018||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e9bee8e3b884f668": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_DSP_试卷2_含答案截图.png",
+   "dedupe_key": "DSP|2017-2018||期末|试卷2",
+   "duplicate_of": ""
+  },
+  "m_6fbebc5c83bf5786": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_DSP_试卷3_含答案截图.png",
+   "dedupe_key": "DSP|2017-2018||期末|试卷3",
+   "duplicate_of": ""
+  },
+  "m_98f466c8e1d97108": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_DSP_试卷.pdf",
+   "dedupe_key": "DSP|2019-2020||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_110ba2726293dde1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_期末_DSP_A卷_试卷及答案.doc",
+   "dedupe_key": "DSP|2009-2010||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1bd1e01e8c6ae431": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_期末_DSP_B卷_试卷及答案.doc",
+   "dedupe_key": "DSP|2009-2010||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_110d20f5453b9d05": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_期末_DSP_A卷_试卷.doc",
+   "dedupe_key": "DSP|2011-2012||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ddd599413658b5df": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_期末_DSP_A卷_答案.pdf",
+   "dedupe_key": "DSP|2011-2012||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0f5dff7b87d90237": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_期末_DSP_B卷_试卷.doc",
+   "dedupe_key": "DSP|2011-2012||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_a687d3a88ef59d7f": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_期末_DSP_B卷_答案.pdf",
+   "dedupe_key": "DSP|2011-2012||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_2bacd49d102e20c0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_DSP_试卷.pdf",
+   "dedupe_key": "DSP|2023-2024||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_08090a7729ebafc8": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_DSP_答案.pdf",
+   "dedupe_key": "DSP|2023-2024||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_7870b41f0c6b0c68": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "DSP_期末试题及答案.doc",
+   "dedupe_key": "DSP|||期末|试题及答案",
+   "duplicate_of": ""
+  },
+  "m_10e905fc94566b3f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "未知年份期末试卷_含答案",
+   "name": "第1页.jpg",
+   "dedupe_key": "DSP|||期末|未知年份",
+   "duplicate_of": ""
+  },
+  "m_078c31ac897a2723": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "未知年份期末试卷_含答案",
+   "name": "第2页.jpg",
+   "dedupe_key": "DSP|||期末|未知年份",
+   "duplicate_of": ""
+  },
+  "m_28d0ef433f5a70b7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "未知年份期末试卷_含答案",
+   "name": "第3页.jpg",
+   "dedupe_key": "DSP|||期末|未知年份",
+   "duplicate_of": ""
+  },
+  "m_81c00225e664d337": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "未知年份期末试卷_含答案",
+   "name": "第4页.jpg",
+   "dedupe_key": "DSP|||期末|未知年份",
+   "duplicate_of": ""
+  },
+  "m_24bffd8e4ee0c54a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "未知年份期末试卷_含答案",
+   "name": "第5页.jpg",
+   "dedupe_key": "DSP|||期末|未知年份",
+   "duplicate_of": ""
+  },
+  "m_71e18523176c94b6": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB2",
+   "name": "实验2.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a5dc31dee3fbf39": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB3",
+   "name": "LAB1.mlx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4e51c810fd119112": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB3",
+   "name": "LAB3.html",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e35e83b7c0f3e55f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB3",
+   "name": "LAB3.mlx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4c6dba0160421b3d": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB3",
+   "name": "LAB3.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eccc194732579f23": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB3",
+   "name": "lab3.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c6c12fb602188513": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB4",
+   "name": "LAB4.mlx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_37d06ac38c9b51e3": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB4",
+   "name": "LAB4.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e8d06c91689d0d4d": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB4",
+   "name": "实验4.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bea628d5f272a42e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB5",
+   "name": "LAB5.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9e5b094a08620c2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB5",
+   "name": "LAB5.mlx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_85e3c0be502ba9ca": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB5",
+   "name": "LAB5.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_489b16b6b21f5e75": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB5",
+   "name": "LAB5Processing3.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_053037d0d5711d44": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB5",
+   "name": "LAB5Processing3.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_df2afc8620b92551": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB6",
+   "name": "FFT.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_57504033c3c60f35": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB6",
+   "name": "FFT.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29a0abcb4cf8f156": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB6",
+   "name": "LAB6.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9d44d4a8c154c136": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB6",
+   "name": "LAB6.mlx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bb36302afcba2852": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB6",
+   "name": "LAB6.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc9bddf0904dca19": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB6",
+   "name": "LAB6FFT.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_911b92ddac0deb73": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB6",
+   "name": "LAB6FFT.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f27ac1230df26830": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB6",
+   "name": "Lab6Report.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9695aba51e32d11a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB6",
+   "name": "test.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ee304b61911876c": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB7",
+   "name": "LAB7.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e1357b9c8d74d8dc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB7",
+   "name": "LAB7.mlx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f3d4b222a7aed876": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB7",
+   "name": "LAB7.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_747f0d0814664c98": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB7",
+   "name": "LAB72.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0123eb7b80420388": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB7",
+   "name": "LAB7_Report.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2f2f49d89d21c5e4": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB7",
+   "name": "LAB7实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4e70b2c054d51016": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB7",
+   "name": "实验7.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2f3b6f71deaba706": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB7",
+   "name": "实验结果.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ffc7d909a0b04a99": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB8",
+   "name": "LAB8.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_409dbd0994cc291a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB8",
+   "name": "LAB8.mlx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_be85f624fea61f7a": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB8",
+   "name": "LAB8.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d1ac670f091fb5e6": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "LAB8",
+   "name": "实验8.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_48cc51fb6325c6e2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2017",
+   "subdir": "",
+   "name": "2017年_EDA_试卷.doc",
+   "dedupe_key": "FPGA|2017||其他|EDA试卷",
+   "duplicate_of": ""
+  },
+  "m_9e213c98df204873": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "FPGA_试卷_含手写答案.pdf",
+   "dedupe_key": "FPGA|||其他|试卷",
+   "duplicate_of": ""
+  },
+  "m_d7101b87102956a5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_期中_FPGA_试卷.pdf",
+   "dedupe_key": "FPGA|2022-2023||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_9616ba0b33eb50c1": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "FPGA_期中复习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_071df531fe172fe7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_FPGA_A卷_试卷_修复版.pdf",
+   "dedupe_key": "FPGA|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d699f9186a38e5f9": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_FPGA_A卷_答案_修复版.pdf",
+   "dedupe_key": "FPGA|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_936f9b7a0e2dbf1a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_FPGA_A卷_试卷.pdf",
+   "dedupe_key": "FPGA|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6d3d425942ac1c98": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末_FPGA_A卷_试卷_修复版.pdf",
+   "dedupe_key": "FPGA|2024-2025|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_18aa94c740c1b0c4": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末_FPGA_A卷_答案_修复版.pdf",
+   "dedupe_key": "FPGA|2024-2025|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2cabe47ac3f06051": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末_FPGA_A卷_试卷.pdf",
+   "dedupe_key": "FPGA|2024-2025|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7f79409c9c0da518": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末_FPGA_A卷_答案.pdf",
+   "dedupe_key": "FPGA|2024-2025|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_67d1f45e7e58f326": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_专业英语_A卷_答案.doc",
+   "dedupe_key": "专业英语|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_cbe9be694226d491": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_专业英语_A卷_试卷.doc",
+   "dedupe_key": "专业英语|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5e2716bc3ae56bb5": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_专业英语_B卷_答案.doc",
+   "dedupe_key": "专业英语|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_aa200560cc7fb9d5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_专业英语_B卷_试卷.doc",
+   "dedupe_key": "专业英语|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_cda21dc3b7a42a76": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024",
+   "subdir": "",
+   "name": "2024年_期末_专业英语_试卷.pdf",
+   "dedupe_key": "专业英语|2024||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_51c96d2ea0b1d8ef": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2026-2027",
+   "subdir": "",
+   "name": "2026-2027学年_第一学期_期中_专业英语_答案.docx",
+   "dedupe_key": "专业英语|2026-2027|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_13f067f9410046a0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2026-2027",
+   "subdir": "",
+   "name": "2026-2027学年_第一学期_期中_专业英语_试卷.pdf",
+   "dedupe_key": "专业英语|2026-2027|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_171f95385c0022f1": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "专业英语_词汇复习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8b7e445b92f1cce0": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "专业英语_词汇梳理.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86e0276f7dec5d05": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "专业英语_练习.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_18cd41cdb1a7eb34": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "新手必备-电子工程师英语专业词汇.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d4eac20d276edb54": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_信息论_试卷.pdf",
+   "dedupe_key": "信息论|2016-2017||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_18f114c1d49e7c54": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_期末_信息论_试卷.pdf",
+   "dedupe_key": "信息论|2022-2023||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_ca99adb224bd7407": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "2023",
+   "subdir": "",
+   "name": "信息理论基础_复习2023.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8871cdf70fda838a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "半导体制造工艺_某年期中试卷及答案_部分.md",
+   "dedupe_key": "半导体制造工艺|某年||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_b77bdc28386b1c11": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_半导体制造工艺_A卷_试卷.pdf",
+   "dedupe_key": "半导体制造工艺|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_dad9233b6b67216e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_半导体器件物理_A卷_试卷.docx",
+   "dedupe_key": "半导体器件物理|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3c5319fa320e005b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_半导体器件物理_B卷_试卷.docx",
+   "dedupe_key": "半导体器件物理|2024-2025|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_94b40ec9f5e3d0ce": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_半导体器件物理_试卷.docx",
+   "dedupe_key": "半导体器件物理|2023-2024|第一学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_33d606c03e776fd2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_半导体器件物理_B卷_试卷.docx",
+   "dedupe_key": "半导体器件物理|2023-2024|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_17de6afacf41c53d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_半导体器件物理_A卷_答案.docx",
+   "dedupe_key": "半导体器件物理|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_508d8624538800fc": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_半导体器件物理_B卷_答案.docx",
+   "dedupe_key": "半导体器件物理|2024-2025|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_4bac0b7f2b410a54": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_期中_半导体器件物理_试卷.pdf",
+   "dedupe_key": "半导体器件物理|2024-2025||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_edfd5fca293446af": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_期中_半导体器件物理_答案.pdf",
+   "dedupe_key": "半导体器件物理|2024-2025||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_63b324d90cc5072e": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "半导体器件物理_21级随堂测合集.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d2d7d0e70ba2aa7b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "半导体器件物理_22级期末考试试卷.pdf",
+   "dedupe_key": "半导体器件物理|22级||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_46a9d72e591ddd6b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "半导体器件物理_22级集电3班第一次随堂测试.jpg",
+   "dedupe_key": "半导体器件物理|22级||其他|第一次随堂测试",
+   "duplicate_of": ""
+  },
+  "m_bdd9e9dd47b8676c": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_半导体器件课设_答辩题目.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bfc69207b0abe7ad": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8d61543ba1105379": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2025",
+   "subdir": "",
+   "name": "2025年_期末_半导体物理_试卷_回忆版.md",
+   "dedupe_key": "半导体物理|2025||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_915644b884a2b516": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "半导体物理学题库.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e9621addcdc6cff6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2025",
+   "subdir": "",
+   "name": "2025年_期末_单片机原理_试卷_回忆版.md",
+   "dedupe_key": "单片机原理|2025||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_69b80869c0ea8019": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2026-2027",
+   "subdir": "",
+   "name": "2026-2027学年_第一学期_期中_单片机原理_试卷_部分_原图.jpg",
+   "dedupe_key": "单片机原理|2026-2027|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_3539b5b721254ac2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2026-2027",
+   "subdir": "",
+   "name": "2026-2027学年_第一学期_期中_单片机原理_试卷_部分.md",
+   "dedupe_key": "单片机原理|2026-2027|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_d5588acc8e7d8e67": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "工程制图试卷.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2f0f9956fd417089": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "工程制图_试卷来源说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4e92150afe58faa0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023",
+   "subdir": "",
+   "name": "2023年_期中_微波技术_试卷.pdf",
+   "dedupe_key": "微波技术|2023||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_bbb88032f917049a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "微波技术_习题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f0830e9a5ffdd507": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "微波技术_试卷汇总.pdf",
+   "dedupe_key": "微波技术|||其他|试卷汇总",
+   "duplicate_of": ""
+  },
+  "m_01eed3648c76e178": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_晶体学基础_试卷_回忆版.pdf",
+   "dedupe_key": "晶体学基础|2023-2024||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_5852c37e9469ec74": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024",
+   "subdir": "",
+   "name": "2024年_期中_晶体学基础_试卷_部分回忆版.md",
+   "dedupe_key": "晶体学基础|2024||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_b460c4917263ca60": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024",
+   "subdir": "",
+   "name": "2024年_期中_晶体学基础_试卷_部分回忆版.pdf",
+   "dedupe_key": "晶体学基础|2024||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_262efc11ba9125b8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第13周_晶体结构_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e0795540f014712f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "晶体学基础_第三章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_da7d25f97cfa3ca0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_量子力学基础_上_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fb7ec0ee8752c83a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_量子力学基础_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_820074fcdb313161": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_量子力学基础_课后作业习题.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_541ef5a896f86f3b": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_量子力学基础下_课后作业习题.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc8a9e109e9b7462": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_作业及答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9f002f0101593c74": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_随堂测试及答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b4a2f87db0fcbb84": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_期末复习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9747f64051e26d69": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_硬件描述语言与FPGA应用_A卷_试卷.pdf",
+   "dedupe_key": "硬件描述语言与FPGA应用|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ded865d88753162f": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_硬件描述语言与FPGA应用_A卷_答案.pdf",
+   "dedupe_key": "硬件描述语言与FPGA应用|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_17ef6aa1c924a35b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_硬件描述语言与FPGA应用_A卷_试卷.pdf",
+   "dedupe_key": "硬件描述语言与FPGA应用|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6919ebed43edf51c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_硬件描述语言与FPGA应用_A卷_答案.pdf",
+   "dedupe_key": "硬件描述语言与FPGA应用|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_751f61b01de4a0c3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_硬件描述语言与FPGA应用_B卷_试卷.pdf",
+   "dedupe_key": "硬件描述语言与FPGA应用|2023-2024|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f4fe797c5d5c09eb": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_硬件描述语言与FPGA应用_B卷_答案.pdf",
+   "dedupe_key": "硬件描述语言与FPGA应用|2023-2024|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_a320faee3b88f2cb": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "佳课宝典_选课指导.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_90c11755827f2018": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "小猪想逃离内卷.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_34e0858d0af03afb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2025",
+   "subdir": "",
+   "name": "2025年_期末_电磁场与电磁波_试卷_回忆版.md",
+   "dedupe_key": "电磁场与电磁波|2025||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_8e597ebd947d0346": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT（王坤坤班）",
+   "name": "第02章_2.1-2.4.1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aee4a28f84006620": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT（王坤坤班）",
+   "name": "第01章_矢量分析_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_125c02cdae5adb87": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT（王坤坤班）",
+   "name": "第01章_矢量分析_习题_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e809fec53c4f9bc4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT（王坤坤班）",
+   "name": "第03章_静态场及其边值问题的解_2025_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9bfa4475e7ecdd64": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT（王坤坤班）",
+   "name": "第02章_电磁场的基本规律_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_69db70bfcc1c64d0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT（王坤坤班）",
+   "name": "第05章_均匀平面波在无界媒质中的传播_2025_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_640a64dfa084d4fb": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT（王坤坤班）",
+   "name": "第04章_时变电磁场_2025_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af052254c4161e35": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT（王坤坤班）",
+   "name": "第04章_电磁场与电磁波_2026_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1d3d3267b4cb1648": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT（王坤坤班）",
+   "name": "第03章_静态场及其边值问题的解_2026_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8a26c8307a08ab25": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT（王坤坤班）",
+   "name": "第05章_电磁波分析基础_2026_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d014fad647408b0b": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "3-13.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2458244b5fa9c553": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "3-15.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_090a6248d8fe8231": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "3.3.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a15c2c23f335bf05": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "4-21.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_456981a3a4b2caf6": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "4-24续.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_00f9486469eda936": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "5-15续.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6e94a1960124ff93": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "5-19.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bd27e8fa6e38ab10": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "5-27_1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5ad9123645d7b1ac": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "5.1.bmp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd3270efbfea3ce3": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "5.12.bmp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_15cb32a52ce88c47": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "5.15.bmp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_23f497840186b5e5": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "5.15续.bmp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd74d0192935bb63": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "5.26.bmp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fd294767dbf3b833": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "5.27_2.bmp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_84f6e8d6e1d4c724": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "5.4.bmp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5bb62d7328c33ad1": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "6.18.bmp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c0573bd2ad85d6fd": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "6.2.bmp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dfdc47ae6d911073": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "例题",
+   "name": "6.9.bmp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c117be3a9ecee3d5": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁场与电磁波_习题答案_第4版_谢处方.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bbff5bd88db559b5": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_电磁场与电磁波_答案.doc",
+   "dedupe_key": "电磁场与电磁波|2021-2022|第二学期|期中|答案",
+   "duplicate_of": ""
+  },
+  "m_60d2d0816f86c132": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_电磁场与电磁波_答案.pdf",
+   "dedupe_key": "电磁场与电磁波|2021-2022|第二学期|期中|答案",
+   "duplicate_of": ""
+  },
+  "m_3557d5a63030cd28": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_电磁场与电磁波_试卷.pdf",
+   "dedupe_key": "电磁场与电磁波|2021-2022|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_469b289b7fdd2dd0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期中_电磁场与电磁波_试卷.pdf",
+   "dedupe_key": "电磁场与电磁波|2024-2025|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_4cd0967af693ed56": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024",
+   "subdir": "",
+   "name": "2024年_期中_电磁场与电磁波_试卷.pdf",
+   "dedupe_key": "电磁场与电磁波|2024||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_d31018a70a390e91": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_电磁场与电磁波_试卷.pdf",
+   "dedupe_key": "电磁场与电磁波|2017-2018||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_66347971bcdd946b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_电磁场与电磁波_AB卷_试卷.docx",
+   "dedupe_key": "电磁场与电磁波|2019-2020|第一学期|期末|AB卷",
+   "duplicate_of": ""
+  },
+  "m_dd9afad1cc1523c6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_电磁场与电磁波_A卷_试卷.pdf",
+   "dedupe_key": "电磁场与电磁波|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_bee72df96badeff6": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_期末_电磁场与电磁波_答案.pdf",
+   "dedupe_key": "电磁场与电磁波|2014-2015||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_9f4fad3d869156e6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_电磁场与电磁波_A卷_试卷.pdf",
+   "dedupe_key": "电磁场与电磁波|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_63b015285b58884e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_电磁场与电磁波_B卷_试卷及答案.pdf",
+   "dedupe_key": "电磁场与电磁波|2018-2019|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_665629a26487292b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_电磁场与电磁波_试卷.pdf",
+   "dedupe_key": "电磁场与电磁波|2019-2020|第一学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_dd5714ff1beb45a5": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁场与电磁波_大作业_调研报告.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3e789de3c40afed7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期中_电磁场与电磁波_试卷.pdf",
+   "dedupe_key": "电磁场与电磁波|2022-2023|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_52d0595b3cd913f7": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期中_电磁场与电磁波_答案.pdf",
+   "dedupe_key": "电磁场与电磁波|2022-2023|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_a11ddf7dfa6e8735": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_电磁场与电磁波_A卷_试卷.pdf",
+   "dedupe_key": "电磁场与电磁波|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6ba449a607e5361c": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6cb7e46fa7905711": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_通信电子线路_B卷_试卷.pdf",
+   "dedupe_key": "通信电子线路|2016-2017||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f865187c52072514": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期中_通信电子线路_试卷.pdf",
+   "dedupe_key": "通信电子线路|2023-2024|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_d4c4a4970aa74974": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023",
+   "subdir": "",
+   "name": "2023年_期末_通信电子线路_试卷.pdf",
+   "dedupe_key": "通信电子线路|2023||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_96b5f4db52bb0567": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "通信电子线路_课堂测试下.pdf",
+   "dedupe_key": "通信电子线路|||其他|课堂测试下",
+   "duplicate_of": ""
+  },
+  "m_34ef1b5b5aa05783": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "通信电子线路_课堂测试及答案.docx",
+   "dedupe_key": "通信电子线路|||其他|课堂测试",
+   "duplicate_of": ""
+  },
+  "m_fb424a913d1a7e65": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第一学期_期末_通信电子线路_A卷_试卷.doc",
+   "dedupe_key": "通信电子线路|2012-2013|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e51d712a747e037b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第一学期_期末_通信电子线路_B卷_试卷.doc",
+   "dedupe_key": "通信电子线路|2012-2013|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_168cca0ebb704d98": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "",
+   "name": "通信电子线路_期中模拟试卷.pdf",
+   "dedupe_key": "通信电子线路|||模拟|期中模拟试卷",
+   "duplicate_of": ""
+  },
+  "m_2b219f056210b73b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_通信电子线路_A卷_试卷.pdf",
+   "dedupe_key": "通信电子线路|2021-2022|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_9a2574f792b8ba24": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_通信电子线路_A卷_试卷_含手写答案.jpg",
+   "dedupe_key": "通信电子线路|2021-2022|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_21ba619ca4713ed9": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "通信电子线路_复习题库_答案版.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a1c5a465df8e20ab": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "通信电子线路_复习题库.doc",
+   "dedupe_key": "",
+   "duplicate_of": "m_21ba619ca4713ed9"
+  },
+  "m_ed1acc86515d2b12": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "通信电子线路_试题及答案.pdf",
+   "dedupe_key": "通信电子线路|||其他|试题及答案",
+   "duplicate_of": ""
+  },
+  "m_342fdaf2fd625139": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_模拟_线性电子线路_模拟试卷1_IOT_试卷.doc",
+   "dedupe_key": "线性电子线路|2016-2017||模拟|模拟试卷1_IOT",
+   "duplicate_of": ""
+  },
+  "m_ec454af71b8ff7c3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_线性电子线路_A卷_试卷.pdf",
+   "dedupe_key": "线性电子线路|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_054ea1d1a539bb2f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_线性电子线路_A卷_试卷_版本2.pdf",
+   "dedupe_key": "线性电子线路|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_455f584f79b091ae": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_线性电子线路_A卷_试卷.doc",
+   "dedupe_key": "线性电子线路|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_daa5eb5d1df94f48": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_线性电子线路_A卷_答案.doc",
+   "dedupe_key": "线性电子线路|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6f520f40f27436a7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_线性电子线路_B卷_试卷.doc",
+   "dedupe_key": "线性电子线路|2019-2020|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_51b739629fc6fc08": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_线性电子线路_B卷_答案.docx",
+   "dedupe_key": "线性电子线路|2019-2020|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_af330f3199f210c2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_期中_线性电子线路_试卷.pdf",
+   "dedupe_key": "线性电子线路|2022-2023||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_a162f88153ebba4a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_模拟_线性电子线路_模拟试卷1_试卷.pdf",
+   "dedupe_key": "线性电子线路|2016-2017||模拟|模拟试卷1",
+   "duplicate_of": ""
+  },
+  "m_18016ac5ff025ac4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_模拟_线性电子线路_模拟试卷2_试卷.pdf",
+   "dedupe_key": "线性电子线路|2016-2017||模拟|模拟试卷2",
+   "duplicate_of": ""
+  },
+  "m_de4d725ae10abe94": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_期末_线性电子线路_A卷_答案.doc",
+   "dedupe_key": "线性电子线路|2012-2013||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ca9c486a5ce45bc4": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_期末_线性电子线路_B卷_答案.doc",
+   "dedupe_key": "线性电子线路|2012-2013||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_183751d294c94c1c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_期末_线性电子线路_A卷_试卷.doc",
+   "dedupe_key": "线性电子线路|2012-2013||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9773dbd56acdee8a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_期末_线性电子线路_B卷_试卷.doc",
+   "dedupe_key": "线性电子线路|2012-2013||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_fc45a4e79faac77e": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_期末_线性电子线路_答案.doc",
+   "dedupe_key": "线性电子线路|2013-2014||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_c9228dc19ba2a103": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "线性电子线路_复习题2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_969ab744b2905c21": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "线性电子线路_复习题2参考答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eb146a7b2e242d71": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "线性电子线路_模电各章复习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_defdb4d369c74daa": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模拟电子技术基础_课程各章复习题.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b859a8d477dee316": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模拟电子技术基础_课程各章复习题_副本.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad2fca0d3c694624": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模拟电子技术基础_课程各章复习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f23faf29000419ac": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "线性电子线路_复习导图_第1章_二极管.xmind",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12b9b140d40dc425": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "线性电子线路_复习_课上.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_829c49c5e8a9617b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "线性电子线路_电子线路笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8565116275fe57b2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "线性电子线路_第三章复习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f3d56d74dd7a7bcf": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "线性电子线路_试卷_B卷.pdf",
+   "dedupe_key": "线性电子线路|||其他|B卷",
+   "duplicate_of": ""
+  },
+  "m_d317e92a71421da9": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7300aed41e4bba18": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "hub.ipynb",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_20de0a1132d11d98": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "latex/logo",
+   "name": "ahu1.bmp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6de64dbe2d929128": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "latex",
+   "name": "课程总结.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c755b374e4cc3a0e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "latex",
+   "name": "课程总结.synctex.gz",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8f276c665a046b01": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "latex",
+   "name": "课程总结.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bd2f11f5307b18f2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "matlab代码",
+   "name": "cffdq.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f66e7a477cfe9e71": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "matlab代码",
+   "name": "untitled2.mlx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_27c4f3727540d9fd": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "多级反馈放大器",
+   "name": "多级反馈放大器.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_942f357b125ff041": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "多级反馈放大器",
+   "name": "多级反馈放大器.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ee403dbf7c1371e9": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "差分放大器",
+   "name": "差分放大器.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_08d8ae54c9c75582": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "差分放大器",
+   "name": "差分放大器.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b997f3d6c89921d8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "差分放大器",
+   "name": "设计1.ms14",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d8922cb93fc564a4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "差分放大器",
+   "name": "设计1.ms14 (security copy)",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f6f2c773e8c0db0b": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "晶体管单级放大器",
+   "name": "实验数据.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3f9c242d49c2d5f3": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "晶体管单级放大器",
+   "name": "实验数据.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_45069152761c9537": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "晶体管单级放大器",
+   "name": "模电.opju",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_55ec11313fa01b18": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "晶体管单级放大器",
+   "name": "波特图.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4dcc9843f58bd186": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "晶体管单级放大器",
+   "name": "波特图2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aeb2103df6a0d00a": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程总结.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_971995e67e5e2a04": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "集成运放构成的三角波方波发生器",
+   "name": "实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b537f8e90f1e8b5c": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "集成运放构成的三角波方波发生器",
+   "name": "工作簿1.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b121e5d7251cfde9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "集成运放构成的三角波方波发生器",
+   "name": "设计1.ms14",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ce1f2a7fe74f8da": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "集成运放构成的三角波方波发生器",
+   "name": "设计1.ms14 (security copy)",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5d26d09293486ad9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第01页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_092a3397f276b81f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第02页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_53cce5ab63a24e57": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第03页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_168d65bacc3e79c5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第04页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_aefc24df6c4628ec": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第05页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4e39063d5f02db5b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第06页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6decb204117a3770": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第07页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4a352c3b6d08489d": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第08页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d2de73356fca8312": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第09页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7b0aa6557440cb43": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第10页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e5fe98d61e335754": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第11页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_40175ec12604341c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第12页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4b49448a1ffce147": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_A卷_试卷及答案",
+   "name": "第13页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1d181466a3734776": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_B卷_试卷及答案",
+   "name": "第14页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_a8656223b8721633": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_B卷_试卷及答案",
+   "name": "第15页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_758380cf50f4c9ba": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_B卷_试卷及答案",
+   "name": "第16页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_98bd3f398fc7291f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_B卷_试卷及答案",
+   "name": "第17页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_01910ca4272718d9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_B卷_试卷及答案",
+   "name": "第19页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_df2357d2b30af4ca": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_B卷_试卷及答案",
+   "name": "第20页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_25137f2a084a3bcf": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_B卷_试卷及答案",
+   "name": "第21页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_febfd17313524fae": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_B卷_试卷及答案",
+   "name": "第22页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_08d5792239dd476d": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_B卷_试卷及答案",
+   "name": "第23页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_62f496e2813898d0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_B卷_试卷及答案",
+   "name": "第24页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_916eb14ca3d9040f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_B卷_试卷及答案",
+   "name": "第25页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_20b5be1b916de231": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "2006-2007学年_B卷_试卷及答案",
+   "name": "第26页.jpg",
+   "dedupe_key": "通信原理|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_d746afcc4d3d8e41": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_A卷_试卷及答案",
+   "name": "第01页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c67d01b9cfb9ff3f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_A卷_试卷及答案",
+   "name": "第02页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_66cad021f448c3a1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_A卷_试卷及答案",
+   "name": "第03页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5b038d9aed22da0f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_A卷_试卷及答案",
+   "name": "第04页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_15a3451914ba4d3a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_A卷_试卷及答案",
+   "name": "第05页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_340189923ab3e9a7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_A卷_试卷及答案",
+   "name": "第06页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_064e9f69bae81d43": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_A卷_试卷及答案",
+   "name": "第07页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8aa64dde05e76b70": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_A卷_试卷及答案",
+   "name": "第08页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8967dccf3cd27ac4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_A卷_试卷及答案",
+   "name": "第09页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_807b062d1aad2200": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_A卷_试卷及答案",
+   "name": "第11页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2e6ecd52844329f3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_B卷_试卷及答案",
+   "name": "第12页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_de9ccec6c9ebc1a6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_B卷_试卷及答案",
+   "name": "第14页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_49ea7b9daf636227": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_B卷_试卷及答案",
+   "name": "第15页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b15ea97c264f527f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_B卷_试卷及答案",
+   "name": "第16页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_3d356f0649a76bc3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_B卷_试卷及答案",
+   "name": "第17页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_49e489edb80ba64e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_B卷_试卷及答案",
+   "name": "第18页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_87b03bc536528308": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_B卷_试卷及答案",
+   "name": "第19页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_1e7ce6bb70c7d2e4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_B卷_试卷及答案",
+   "name": "第20页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_18113643ce64c3ba": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_B卷_试卷及答案",
+   "name": "第21页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_851ab4ca99cbaec3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "2012-2013学年_B卷_试卷及答案",
+   "name": "第22页.jpg",
+   "dedupe_key": "通信原理|2012-2013|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_bdacf81ee5fa708b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_通信原理_A卷_试卷.pdf",
+   "dedupe_key": "通信原理|2016-2017||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_01cf06c586ddb010": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_通信原理_A卷_答案.pdf",
+   "dedupe_key": "通信原理|2016-2017||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c27a4327e097ce9d": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_通信原理_B卷_试卷.pdf",
+   "dedupe_key": "通信原理|2017-2018||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_7c2821372872ec30": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_通信原理_B卷_答案.pdf",
+   "dedupe_key": "通信原理|2017-2018||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_3c8a8d0ffb6a4255": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "通信原理_选择题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7232a95228de149e": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "通信原理_填空题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3531772334ab8ecf": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "通信原理_21级电子专业期中试卷.pdf",
+   "dedupe_key": "通信原理|21级||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_7d566fc8f9bc2b29": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期中_通信原理_试卷_含手写答案.docx",
+   "dedupe_key": "通信原理|2020-2021||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_f6a3700f07c22b97": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_通信原理_试卷.pdf",
+   "dedupe_key": "通信原理|2023-2024||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_ea7a5c5e8b881e7a": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C-Cpp中文帮助文档.chm",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_94f493d57d938816": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C和指针.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8b0618469452a134": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C程序设计语言.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a9666615553a64cd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "Linux_期末考试样卷_试卷.pdf",
+   "dedupe_key": "Linux|||期末|样卷",
+   "duplicate_of": ""
+  },
+  "m_c0fa0a5df500ee70": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Linux命令行与shell脚本编程大全_第3版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d079e03f2d204757": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "精通Linux_第2版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fa14021737900f2c": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "鸟哥的Linux私房菜_基础篇_第四版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3bbdb0cbcc9c22f7": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "鸟哥的Linux私房菜_服务器篇.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bfaa6225d8dd1f8a": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Linux_Unix系统编程手册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12a2858c7572e1f3": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Computer_Systems_A_Programmers_Perspective_3rd.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bee12e5562860e13": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "GCC内嵌汇编及AT&T汇编语法.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2e6f26dd098afde6": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "x86汇编语言_从实模式到保护模式_完整扫描版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3209653d52c641f8": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "深入理解计算机系统.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ae2f9159fffefd6d": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "琢石成器_Windows环境下32位汇编语言程序设计.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_695c39e66118056d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_网络安全基础_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_73c775e2518d35ac": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第10章_数据库及数据安全_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_97860df60549e30d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第11章_电子商务安全_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_631d03b24de59e94": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第12章_网络安全新技术及解决方案_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fa1f0fb597b3e108": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_网络安全技术基础_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_07d2097cee891b21": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_网络安全体系与管理_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1dd4553a67b98bd5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_黑客攻防与检测防御_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c0e072382128dca4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_密码与加密技术_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2cd22b7c62dff611": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_身份认证与访问控制_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_50fd825bee82b670": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_计算机及手机病毒防范_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_61c11a3e6f736445": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_防火墙常用技术_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_20917dcdc287c4b1": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第09章_操作系统安全_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d3e1bccfb1b8e221": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_04867a3426c7448f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "pak1.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3e0a6d4cc62c31df": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "pak2.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c53d27a50a528add": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "pak3.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d9d6f5a6ca3f04e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "pak4.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_091fbeab143b1436": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "可信计算第一次实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_046aedd0c561127b": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "可信计算第二次实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_84089e846d11f5db": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "可信计算第三次实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_32c1837cfcecc429": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "可信计算第四次实验_版本2.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6806040bdeef7fe5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第1章_1.1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bd49a4dacc039b25": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_2.1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f09968b1902f4e28": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_2.2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1fd59888f921a30e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_2.3_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b7addffa1273d576": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_2.4_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_10aec6401e9d1f8d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第3章_3.1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9919043de0284aba": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第4章_4.1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3c8e9ebf82036b41": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第4章_4.2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_562c95d225cff13e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第4章_4.3_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4343c4a6ab67c540": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第5章_5.1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2ec92086dd058c06": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第5章_5.2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_278860c1c4f9279e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第6章_6.1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7ff9142b7fd74ee8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第6章_6.2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_afe9eeef3cd2d3c7": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "CA_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3cf472136e7d9ee0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Hmac_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_93a94957b207217f": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "TPM-Rev-2.0-Part-1-Architecture-01.38.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_85deb7a188d537a2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_绪论_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5ea559802236a9cd": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_传输控制协议TCP_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_35bcc3c2271d5c78": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_套接字_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_37849e26c576f4ec": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_并行服务_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e8799ca3e0ebf3be": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_进程间通信_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f48d108cd78430c3": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_同步_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4aa524b87f4df191": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验一_Linux操作系统安装和使用.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d414345a18f32d9d": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验二_发送时间服务器.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5fe3bcfb566f8fc5": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "UNIX网络编程_复习函数.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6a678bf6e60aabcf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/1systemTIme",
+   "name": "client.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_66390e9b608c5b71": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/1systemTIme",
+   "name": "server.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f4a500c703de0595": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/2fileTransmission",
+   "name": "2.tif",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2ef1c1efc5af6032": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/2fileTransmission",
+   "name": "实验演示录屏_20240927_133516.webm",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_be29b082dfe810f3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/2fileTransmission",
+   "name": "client",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_62ecd0ab89fe10dd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/2fileTransmission",
+   "name": "client.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_183a23c4073237c6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/2fileTransmission",
+   "name": "server",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_14554963d3cbe126": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/2fileTransmission",
+   "name": "server.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ba70086c46c68ae5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/2fileTransmission",
+   "name": "setup.sh",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e82b52ec73129602": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/3videoMornitoring",
+   "name": "实验演示录屏_20240927_133253.webm",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4a56b2c7a8e5b6a1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/3videoMornitoring",
+   "name": "client",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ee6ea761534259a3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/3videoMornitoring",
+   "name": "client.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_282ac031b74945a2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/3videoMornitoring",
+   "name": "server",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dce77ae8cad67f73": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/3videoMornitoring",
+   "name": "server.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_87fe3d4a5c313685": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/1Socket/3videoMornitoring",
+   "name": "setup.sh",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d78998b5ebf69d0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer/concurrentServer/processVersion",
+   "name": "client",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6ef6539ef6f4edd6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer/concurrentServer/processVersion",
+   "name": "server",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eacc2fe07b95f299": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer/concurrentServer/processVersion",
+   "name": "server.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1997b8ab6f7e21a2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer/concurrentServer/threadVersion",
+   "name": "a.out",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9e07f2c734e21d75": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer/concurrentServer/threadVersion",
+   "name": "client",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12aa70d0db663237": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer/concurrentServer/threadVersion",
+   "name": "client.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c0021a2fb81b5442": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer/concurrentServer/threadVersion",
+   "name": "server",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_90bab1d7a1b59e33": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer/concurrentServer/threadVersion",
+   "name": "server.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bb774ded372c0ebf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer",
+   "name": "exec1",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_69dc98b51b500213": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer",
+   "name": "fork",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2ecebd850705174e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer/systemCall",
+   "name": "exec1.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_967e0648f719d274": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer/systemCall",
+   "name": "exec2",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eac74737d854bbbb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer/systemCall",
+   "name": "exec2.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d934800341a97ebd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/2ConcurrentServer/systemCall",
+   "name": "fork.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ff3328bb84d1f723": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/3ChatRoom/threadVersion",
+   "name": "client.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0517f01a0693d92a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/3ChatRoom/threadVersion",
+   "name": "server.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_138d4a6b80bf8041": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/3ChatRoom/threadVersion",
+   "name": "工作流程图.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ae65f969a9530941": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/4IPC/message queue",
+   "name": "msgReceiver.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fac223946a3c8d9f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/4IPC/message queue",
+   "name": "msgSender.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aa2ccdbb47106883": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/4IPC/message queue",
+   "name": "receiver",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_58e4b1ebaf91f023": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/4IPC/message queue",
+   "name": "sender",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_924a9d776472d6f1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/4IPC/shared memory",
+   "name": "msgReceiver.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b4592d2b1cae7019": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/4IPC/shared memory",
+   "name": "msgSender.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5428ca70944b8074": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/4IPC/shared memory",
+   "name": "syn.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7e5d15b800d632d3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/5Synchronization/mutexes",
+   "name": "out",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_49c29ad355e4a566": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/5Synchronization/mutexes",
+   "name": "pcp.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a0f4fe86c788f4ec": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/5Synchronization/mutexes",
+   "name": "processMutex.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c00cb07a6d4eb6e8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/5Synchronization/mutexes",
+   "name": "threadMutex.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_72a3377349f8ea51": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/5Synchronization/read-write lock",
+   "name": "1.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_891f559e1f1a18b3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/5Synchronization/read-write lock",
+   "name": "out",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_264de78f6dd2f1f5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/5Synchronization/semaphore",
+   "name": "out",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5a227c1a3f5a948c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/5Synchronization/semaphore",
+   "name": "spcp.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b148187b2fe5447": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/5Synchronization",
+   "name": "syn_pv.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a43883be753a28c4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/6TrojamHorse",
+   "name": "client",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dce53a3e58e4aa3f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/6TrojamHorse",
+   "name": "client.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c7ed2ff55cb8c2c1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/6TrojamHorse",
+   "name": "server",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1f71191c6d6e7754": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/6TrojamHorse",
+   "name": "server.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_15180c553feb54cf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/7FTP",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_439ed62e175955db": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/7FTP",
+   "name": "client.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e285799ab85cb3b1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/7FTP/server",
+   "name": "11.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4fd8ddebaef32d92": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/7FTP/server",
+   "name": "22.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_158762e0d29f9b7e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "experiments/7FTP/server",
+   "name": "server.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_30f2cbd512fd816f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "3-Navicat.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ae3c64c1f13fe42d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "3-Tomcat的安装和使用.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29f59779b2188e1c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "4-JSP+mysql的jar包.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d199e237892b5a04": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Java_第01章_标识符和数据类型_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6889996e5a8b8ece": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Java_第02章_表达式和流程控制语句_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0286a3dd5c9ef26f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Java_第03章_数组向量和字符串_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_491e9649bcd3ebd3": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Java_第04章_类和对象_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dedafbce406cb4d8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Java_第05章_Java语言_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e87d7616430ef03e": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Java_Web题库_完整版.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e0582747ff9bda67": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材/include指令素材",
+   "name": "banner.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fbb3be7eb4dda864": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材/include指令素材",
+   "name": "center.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4d23d77613798698": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材/include指令素材",
+   "name": "copyright.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_70a0768567526ad5": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "大作业_XXX管理系统.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d125cfbc4b7e37a6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验1_html写注册界面.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_593a5256bcca9b03": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验2_html+css写注册登陆界面.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_82096e8bcf9ba350": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验3_鼠标和键盘控制扑克牌.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6d0077d8bc31fcba": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验_JDBC实现增删改查.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2b8d7849b786b9f5": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验_Servlet参数解析实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd69bd3e9e81e3dc": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验_扑克牌游戏的字符串模拟.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bd0aa7fcee324ce1": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验_编写一个类.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7ba1cd4fa637d05b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第10次课_JSP与MVC_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_505c46fe6164ff97": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_绪论_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_76c4b298e49f9394": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_HTML语言_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6333b75986eaa61f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03次课_Html语言_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc499cf27abec5ee": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_CSS样式_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0fe109b406215657": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04次课_CSS_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b43a2328d5b5aee6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_JS_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_30885fcec665786a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05次课_JavaScript_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_88446e4d1dca0926": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06次课_数据库与Web开发环境的安装与配置_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4aaf29722b755f97": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_JDBC数据库_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2e9e6b5da653fb80": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07次课_Eclipse与Java基础_建立数据库连接_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_32cd83bc2669f8c0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_Servlet技术_课件.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9cd41a4359557432": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08次课_JDBC进阶_Tomcat_初识Servlet_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b813192a8f89844c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_JSP语言_课件.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3018dada2eb1a6f3": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第09次课_Servlet_Request_Response_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_042f41d12bd4c965": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "JavaWeb学习资料.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9bbaec2aa8169bbb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "ChessBackGround.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc34067272fad6e7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "image.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2e5b5394e249d1f3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "image.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a47ff543101ec20f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "login.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_80ebc921bb258857": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "mingrisoft.mp4",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_82f8162b23f9e8f9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "paris.mp4",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f4f7531232a8e9ac": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "test.gif",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2c075bb82e3d584d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "test.mp3",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fea877e7a5b0338c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "test.wav",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_46769f5861a511ac": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "关灯.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ec3b7a06282b31cf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "图像.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7e9e0616bcf8431a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "开灯.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8ac1727272bc0f0d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "王宝强.gif",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d6f7cd9175d34129": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "田园.gif",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_32242d72912a9250": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材",
+   "name": "chimes.wav",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_58529955d12ed67e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材/风景",
+   "name": "b1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_63392d1b5d92e9d4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材/风景",
+   "name": "b2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0698e70c602a4963": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材/风景",
+   "name": "b3.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2652641ea611a51a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材/风景",
+   "name": "b4.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1c7b3e04ef1904f6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材/风景",
+   "name": "b5.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8620a3c49fbe22e3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材/风景",
+   "name": "b6.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_20e4a8a8b576cf95": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材/风景",
+   "name": "b7.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_26eea49ff38be08f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材/风景",
+   "name": "b8.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6e8e40f726e143b1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "素材/风景",
+   "name": "b9.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_39aa78587221cc2d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_1.1_带余除法和整除性_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_73f4e774c3e3d2fc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_1.2_整数的表示_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_55fc9e60ca6fffbd": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_1.3_最大公因子与辗转相除法_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac4980792a1337be": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_1.4_整数的唯一分解定理_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2f691bdfe495dc8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_1.5_素数_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_794c41604a53f9ca": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_1.6_多项式的整除性_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_35f1e2cafabe4e4c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_2.1_中国剩余定理_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0e3d636a1077d50b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_2.2_剩余类环_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e6782fe84ea9f40b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_2.3_同余方程_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8f5d0fa402cd2dd2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_2.4_原根_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e236a8c773923d68": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_3.1_Legendre符号及Euler判别法则_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_196665edecb66e4e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_3.2_二次互反律_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6bafd07516b14398": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_3.3_Jacobi符号和二次剩余问题_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_98beefa4ba065dcb": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_4.1_简单连分数_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4c088ad78a2ba70e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_4.2_用连分数表示实数_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_de18c2e10b2650e0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_4.3_连分数因子分解算法_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_490d7b9f8fc36605": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_4.4_连分式_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_684bcce2d79f2a55": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_4.5_连分式和线性递归序列_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_547702bd61fea982": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_5.1_群的定义_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_97d4bfbd9363021e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_5.2_群的乘法表_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5d82adee6411f9d9": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_5.3_变换群、置换群_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f551039843ace7f5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_5.4_等价关系、子群的陪集分解_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f40b61e2496b556d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_5.5_正规子群、商群、同态_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_76db9635bcc4e374": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_5.6_循环群_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d7777c38c179bdb8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_6.1_环的定义_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b1ddfa9f04065c77": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_6.2_子环、理想和商环_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aec959c585b12f10": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_6.3_多项式环_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ef75e8c933000723": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_7.1_分式域_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd8a495ef88e7cc2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_7.2_素域_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_11f6223e2e0c4a4a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_7.3_单扩张_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b1e5896e96bc53cb": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_7.4_代数扩张_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3baf57a617223e1a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_7.5_二次域_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_965fb9a6b9060db0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_7.6_多项式的分裂域_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  }
+ }
+}

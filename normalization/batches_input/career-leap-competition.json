@@ -1,0 +1,8573 @@
+{
+ "batch": "career-leap-competition",
+ "count": 446,
+ "categories": [
+  "升学与发展/竞赛",
+  "升学与发展/飞跃手册与经验攻略"
+ ],
+ "courses": [
+  "升学与发展/竞赛|数学建模",
+  "升学与发展/竞赛|数维杯",
+  "升学与发展/竞赛|美赛",
+  "升学与发展/飞跃手册与经验攻略|信息安全专业攻略",
+  "升学与发展/飞跃手册与经验攻略|安徽大学飞跃手册",
+  "升学与发展/飞跃手册与经验攻略|经验分享"
+ ],
+ "materials": [
+  {
+   "id": "m_bbd3b3408e34e259",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "TSpredict_v2",
+   "ext": ".p",
+   "size": 16239,
+   "out_path": "升学与发展/竞赛/数学建模/单时间序列工具箱V2/TSpredict_v2.p",
+   "relpath": "单时间序列工具箱V2/TSpredict_v2.p",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/单时间序列工具箱V2/TSpredict_v2.p"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_0beab4d705ee4094",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "TSpredict_v2_UTF8",
+   "ext": ".p",
+   "size": 16497,
+   "out_path": "升学与发展/竞赛/数学建模/单时间序列工具箱V2/TSpredict_v2_UTF8.p",
+   "relpath": "单时间序列工具箱V2/TSpredict_v2_UTF8.p",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/单时间序列工具箱V2/TSpredict_v2_UTF8.p"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_c6479a8abda46be5",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "color_list",
+   "ext": ".mat",
+   "size": 2202,
+   "out_path": "升学与发展/竞赛/数学建模/单时间序列工具箱V2/color_list.mat",
+   "relpath": "单时间序列工具箱V2/color_list.mat",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/单时间序列工具箱V2/color_list.mat"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_b389d942d1261ef0",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "data1",
+   "ext": ".mat",
+   "size": 380,
+   "out_path": "升学与发展/竞赛/数学建模/单时间序列工具箱V2/data1.mat",
+   "relpath": "单时间序列工具箱V2/data1.mat",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/单时间序列工具箱V2/data1.mat"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_adc11bb1fd150aba",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "data_load",
+   "ext": ".mat",
+   "size": 11917,
+   "out_path": "升学与发展/竞赛/数学建模/单时间序列工具箱V2/data_load.mat",
+   "relpath": "单时间序列工具箱V2/data_load.mat",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/单时间序列工具箱V2/data_load.mat"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_2df4d04565e5f677",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "data_zouqi",
+   "ext": ".mat",
+   "size": 273,
+   "out_path": "升学与发展/竞赛/数学建模/单时间序列工具箱V2/data_zouqi.mat",
+   "relpath": "单时间序列工具箱V2/data_zouqi.mat",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/单时间序列工具箱V2/data_zouqi.mat"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_5125f4888d48d7b7",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "matlab",
+   "ext": ".mat",
+   "size": 7226,
+   "out_path": "升学与发展/竞赛/数学建模/单时间序列工具箱V2/matlab.mat",
+   "relpath": "单时间序列工具箱V2/matlab.mat",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/单时间序列工具箱V2/matlab.mat"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_ded4e3aa6bcba0b4",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "时间测试数据",
+   "ext": ".xlsx",
+   "size": 9813,
+   "out_path": "升学与发展/竞赛/数学建模/单时间序列工具箱V2/时间测试数据.xlsx",
+   "relpath": "单时间序列工具箱V2/时间测试数据.xlsx",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/单时间序列工具箱V2/时间测试数据.xlsx"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_635c4eb1fe0df53b",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "数学建模论文中的常见错误-以课后大作业为例",
+   "ext": ".pdf",
+   "size": 9299543,
+   "out_path": "升学与发展/竞赛/数学建模/数学建模论文中的常见错误-以课后大作业为例.pdf",
+   "relpath": "数学建模论文中的常见错误-以课后大作业为例.pdf",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/数学建模论文中的常见错误-以课后大作业为例.pdf"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_b660ce49b155519c",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "数学模型与数学建模_13482326(1)",
+   "ext": ".pdf",
+   "size": 62981510,
+   "out_path": "升学与发展/竞赛/数学建模/数学模型与数学建模_13482326(1).pdf",
+   "relpath": "数学模型与数学建模_13482326(1).pdf",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/数学模型与数学建模_13482326(1).pdf"
+    }
+   ],
+   "flags": [
+    "large_pdf_review",
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_014b0f82e5e00ed1",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "作业1_图1",
+   "ext": ".png",
+   "size": 474115,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/图片/作业1_图1.png",
+   "relpath": "第一次作业3月16日/图片还原/图片/作业1_图1.png",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/图片/作业1_图1.png"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_5bc3a66a89e99e89",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "作业1_图3",
+   "ext": ".png",
+   "size": 247844,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/图片/作业1_图3.png",
+   "relpath": "第一次作业3月16日/图片还原/图片/作业1_图3.png",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/图片/作业1_图3.png"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_dbd4503bcc3bff78",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "作业1_图5",
+   "ext": ".png",
+   "size": 99904,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/图片/作业1_图5.png",
+   "relpath": "第一次作业3月16日/图片还原/图片/作业1_图5.png",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/图片/作业1_图5.png"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_94b8012ec8d69592",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "作业2_Fig1",
+   "ext": ".png",
+   "size": 868562,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/图片/作业2_Fig1.png",
+   "relpath": "第一次作业3月16日/图片还原/图片/作业2_Fig1.png",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/图片/作业2_Fig1.png"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_8a11e847ed8d5f4b",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "作业2_Fig4",
+   "ext": ".png",
+   "size": 3794048,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/图片/作业2_Fig4.png",
+   "relpath": "第一次作业3月16日/图片还原/图片/作业2_Fig4.png",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/图片/作业2_Fig4.png"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_a065fcd770066740",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "作业3_fig4",
+   "ext": ".png",
+   "size": 1338780,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/图片/作业3_fig4.png",
+   "relpath": "第一次作业3月16日/图片还原/图片/作业3_fig4.png",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/图片/作业3_fig4.png"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_73f7beda7ff8c9ed",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "模板1_fig1",
+   "ext": ".png",
+   "size": 572469,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/图片/模板1_fig1.png",
+   "relpath": "第一次作业3月16日/图片还原/图片/模板1_fig1.png",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/图片/模板1_fig1.png"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_cbe47cacb9d131d8",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "模板2_Fig3",
+   "ext": ".png",
+   "size": 1154658,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/图片/模板2_Fig3.png",
+   "relpath": "第一次作业3月16日/图片还原/图片/模板2_Fig3.png",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/图片/模板2_Fig3.png"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_297ea01ac95f733d",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "模板3_fig3(1)",
+   "ext": ".png",
+   "size": 1291682,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/图片/模板3_fig3(1).png",
+   "relpath": "第一次作业3月16日/图片还原/图片/模板3_fig3(1).png",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/图片/模板3_fig3(1).png"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_d0f86125e724d9a7",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "作业1_图1",
+   "ext": ".xmind",
+   "size": 481460,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/源文件/作业1_图1.xmind",
+   "relpath": "第一次作业3月16日/图片还原/源文件/作业1_图1.xmind",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/源文件/作业1_图1.xmind"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_3947b477a5577376",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "作业1_图3",
+   "ext": ".xmind",
+   "size": 236396,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/源文件/作业1_图3.xmind",
+   "relpath": "第一次作业3月16日/图片还原/源文件/作业1_图3.xmind",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/源文件/作业1_图3.xmind"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_c4b537dcdd5d6bc1",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "作业1_图5",
+   "ext": ".drawio",
+   "size": 15139,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/源文件/作业1_图5.drawio",
+   "relpath": "第一次作业3月16日/图片还原/源文件/作业1_图5.drawio",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/源文件/作业1_图5.drawio"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_ae6b7f022bca801f",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "作业2_Fig1",
+   "ext": ".eddx",
+   "size": 35947,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/源文件/作业2_Fig1.eddx",
+   "relpath": "第一次作业3月16日/图片还原/源文件/作业2_Fig1.eddx",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/源文件/作业2_Fig1.eddx"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_fa2949e3a97c60dc",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "作业2_Fig4",
+   "ext": ".eddx",
+   "size": 30303,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/源文件/作业2_Fig4.eddx",
+   "relpath": "第一次作业3月16日/图片还原/源文件/作业2_Fig4.eddx",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/源文件/作业2_Fig4.eddx"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_0e86207296732a3d",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "作业3_fig4",
+   "ext": ".eddx",
+   "size": 53337,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/源文件/作业3_fig4.eddx",
+   "relpath": "第一次作业3月16日/图片还原/源文件/作业3_fig4.eddx",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/源文件/作业3_fig4.eddx"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_372f86c5f2594f40",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "模板1_fig1",
+   "ext": ".eddx",
+   "size": 20347,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/源文件/模板1_fig1.eddx",
+   "relpath": "第一次作业3月16日/图片还原/源文件/模板1_fig1.eddx",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/源文件/模板1_fig1.eddx"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_c1f6aa0672325f30",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "模板2.Fig.3",
+   "ext": ".eddx",
+   "size": 28410,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/源文件/模板2.Fig.3.eddx",
+   "relpath": "第一次作业3月16日/图片还原/源文件/模板2.Fig.3.eddx",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/源文件/模板2.Fig.3.eddx"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_5462e1d30aa92b7f",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "模板3_Fig2",
+   "ext": ".eddx",
+   "size": 42122,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/图片还原/源文件/模板3_Fig2.eddx",
+   "relpath": "第一次作业3月16日/图片还原/源文件/模板3_Fig2.eddx",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/图片还原/源文件/模板3_Fig2.eddx"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_7533336c4a0fee0b",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "数学建模第一次作业",
+   "ext": ".docx",
+   "size": 183769,
+   "out_path": "升学与发展/竞赛/数学建模/第一次作业3月16日/数学建模第一次作业.docx",
+   "relpath": "第一次作业3月16日/数学建模第一次作业.docx",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第一次作业3月16日/数学建模第一次作业.docx"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_3948909737c8ead4",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "数学建模第二次作业",
+   "ext": ".docx",
+   "size": 383398,
+   "out_path": "升学与发展/竞赛/数学建模/第二次作业4月12日/数学建模第二次作业.docx",
+   "relpath": "第二次作业4月12日/数学建模第二次作业.docx",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/第二次作业4月12日/数学建模第二次作业.docx"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_f3aaaab98b19a0fe",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "UMAP412",
+   "ext": ".pdf",
+   "size": 7817224,
+   "out_path": "升学与发展/竞赛/数学建模/美赛杂志/UMAP412.pdf",
+   "relpath": "美赛杂志/UMAP412.pdf",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/美赛杂志/UMAP412.pdf"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_dbc8edc7664ac5d9",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "UMAP_44-3_SM",
+   "ext": ".pdf",
+   "size": 6485319,
+   "out_path": "升学与发展/竞赛/数学建模/美赛杂志/UMAP_44-3_SM.pdf",
+   "relpath": "美赛杂志/UMAP_44-3_SM.pdf",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/美赛杂志/UMAP_44-3_SM.pdf"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_6bf5f3620691ba19",
+   "category": "升学与发展/竞赛",
+   "course": "数学建模",
+   "title": "UMAP_44-4",
+   "ext": ".pdf",
+   "size": 8377858,
+   "out_path": "升学与发展/竞赛/数学建模/美赛杂志/UMAP_44-4.pdf",
+   "relpath": "美赛杂志/UMAP_44-4.pdf",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "数学建模/美赛杂志/UMAP_44-4.pdf"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_5b8afcfb0e0542a9",
+   "category": "升学与发展/竞赛",
+   "course": "数维杯",
+   "title": "2024_“ShuWei Cup”C_Problem",
+   "ext": ".pdf",
+   "size": 1373249,
+   "out_path": "升学与发展/竞赛/数维杯/2024_“ShuWei Cup”C_Problem.pdf",
+   "relpath": "2024_“ShuWei Cup”C_Problem.pdf",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "2024数维杯国际赛/2024_“ShuWei Cup”C_Problem.pdf"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_6dbe3cc9a96274e8",
+   "category": "升学与发展/竞赛",
+   "course": "数维杯",
+   "title": "Attachment 1",
+   "ext": ".xlsx",
+   "size": 39358,
+   "out_path": "升学与发展/竞赛/数维杯/Attachment 1.xlsx",
+   "relpath": "Attachment 1.xlsx",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "2024数维杯国际赛/Attachment 1.xlsx"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_958ac0ebad8e553a",
+   "category": "升学与发展/竞赛",
+   "course": "数维杯",
+   "title": "C2024111431582",
+   "ext": ".pdf",
+   "size": 1521433,
+   "out_path": "升学与发展/竞赛/数维杯/C2024111431582.pdf",
+   "relpath": "C2024111431582.pdf",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "2024数维杯国际赛/C2024111431582.pdf"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_3fe9ee3306cbc514",
+   "category": "升学与发展/竞赛",
+   "course": "数维杯",
+   "title": "Chapter 6.1 of 《Space-Time Reference Systems》",
+   "ext": ".pdf",
+   "size": 753813,
+   "out_path": "升学与发展/竞赛/数维杯/Chapter 6.1 of 《Space-Time Reference Systems》.pdf",
+   "relpath": "Chapter 6.1 of 《Space-Time Reference Systems》.pdf",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "2024数维杯国际赛/Chapter 6.1 of 《Space-Time Reference Systems》.pdf"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_9b2ffa296a04e613",
+   "category": "升学与发展/竞赛",
+   "course": "数维杯",
+   "title": "C题",
+   "ext": ".md",
+   "size": 5581,
+   "out_path": "升学与发展/竞赛/数维杯/C题.md",
+   "relpath": "C题.md",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "2024数维杯国际赛/C题.md"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_98896b9da2c33c49",
+   "category": "升学与发展/竞赛",
+   "course": "数维杯",
+   "title": "Our work",
+   "ext": ".eddx",
+   "size": 17078,
+   "out_path": "升学与发展/竞赛/数维杯/Our work.eddx",
+   "relpath": "Our work.eddx",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "2024数维杯国际赛/Our work.eddx"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_6ccf257bbdee1b5e",
+   "category": "升学与发展/竞赛",
+   "course": "数维杯",
+   "title": "README",
+   "ext": ".md",
+   "size": 65,
+   "out_path": "升学与发展/竞赛/数维杯/README.md",
+   "relpath": "README.md",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "2024数维杯国际赛/README.md"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_0490fb8695d7a64e",
+   "category": "升学与发展/竞赛",
+   "course": "数维杯",
+   "title": "prompt",
+   "ext": ".md",
+   "size": 3506,
+   "out_path": "升学与发展/竞赛/数维杯/prompt.md",
+   "relpath": "prompt.md",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "2024数维杯国际赛/prompt.md"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_d292c8f469613c68",
+   "category": "升学与发展/竞赛",
+   "course": "数维杯",
+   "title": "q1V2_2",
+   "ext": ".py",
+   "size": 11875,
+   "out_path": "升学与发展/竞赛/数维杯/q1V2_2.py",
+   "relpath": "q1V2_2.py",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "2024数维杯国际赛/q1V2_2.py"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_5feb42f14df40d3a",
+   "category": "升学与发展/竞赛",
+   "course": "数维杯",
+   "title": "q2V6_final",
+   "ext": ".py",
+   "size": 20711,
+   "out_path": "升学与发展/竞赛/数维杯/q2V6_final.py",
+   "relpath": "q2V6_final.py",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "2024数维杯国际赛/q2V6_final.py"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_511d8108d9233bad",
+   "category": "升学与发展/竞赛",
+   "course": "数维杯",
+   "title": "q3V6_final",
+   "ext": ".py",
+   "size": 10405,
+   "out_path": "升学与发展/竞赛/数维杯/q3V6_final.py",
+   "relpath": "q3V6_final.py",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "2024数维杯国际赛/q3V6_final.py"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_a36b43a1e01940b9",
+   "category": "升学与发展/竞赛",
+   "course": "数维杯",
+   "title": "q4V4_3_final",
+   "ext": ".py",
+   "size": 11587,
+   "out_path": "升学与发展/竞赛/数维杯/q4V4_3_final.py",
+   "relpath": "q4V4_3_final.py",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "2024数维杯国际赛/q4V4_3_final.py"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_adb930dea921acff",
+   "category": "升学与发展/竞赛",
+   "course": "美赛",
+   "title": "2418161",
+   "ext": ".pdf",
+   "size": 2647797,
+   "out_path": "升学与发展/竞赛/美赛/2418161.pdf",
+   "relpath": "2418161.pdf",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "美赛/2418161.pdf"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_087158c0359cfeb9",
+   "category": "升学与发展/竞赛",
+   "course": "美赛",
+   "title": "README",
+   "ext": ".md",
+   "size": 6,
+   "out_path": "升学与发展/竞赛/美赛/README.md",
+   "relpath": "README.md",
+   "sources": [
+    {
+     "repo": "ic",
+     "path": "美赛/README.md"
+    }
+   ],
+   "flags": [
+    "no_license",
+    "source_no_selling_teacher_ppt"
+   ]
+  },
+  {
+   "id": "m_2dc30569074f8841",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "信息安全专业攻略",
+   "title": "README",
+   "ext": ".md",
+   "size": 17779,
+   "out_path": "升学与发展/飞跃手册与经验攻略/信息安全专业攻略/README.md",
+   "relpath": "README.md",
+   "sources": [
+    {
+     "repo": "security",
+     "path": "README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_99ab0e27d5d54068",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "CNAME",
+   "ext": "(none)",
+   "size": 12,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/CNAME",
+   "relpath": "CNAME",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/CNAME"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_44048c1a6624ac14",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景",
+   "ext": ".md",
+   "size": 1813,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/17-新闻-张景.md",
+   "relpath": "Golden-years/17-新闻-张景.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/17-新闻-张景.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d80f97555a901702",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景",
+   "ext": ".pdf",
+   "size": 7222391,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/17-新闻-张景.pdf",
+   "relpath": "Golden-years/17-新闻-张景.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/17-新闻-张景.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_6a69ff22a9d73c1f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-电子-顾成超",
+   "ext": ".md",
+   "size": 5736,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/18-电子-顾成超.md",
+   "relpath": "Golden-years/18-电子-顾成超.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/18-电子-顾成超.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7abdf0b6e35ee2cd",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 1216,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/README.md",
+   "relpath": "Golden-years/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0e3f6d2f3fca151c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.001",
+   "ext": ".jpeg",
+   "size": 69815,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.001.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.001.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.001.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f5f4e5b3a86b52ad",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.002",
+   "ext": ".jpeg",
+   "size": 30887,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.002.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.002.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.002.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7e03b81ab8f287ae",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.003",
+   "ext": ".jpeg",
+   "size": 268122,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.003.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.003.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.003.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_8914878b50250e1b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.004",
+   "ext": ".jpeg",
+   "size": 149509,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.004.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.004.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.004.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_cca9d8f76834bbbd",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.005",
+   "ext": ".jpeg",
+   "size": 275250,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.005.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.005.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.005.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e09e9d47867fcc0f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.006",
+   "ext": ".jpeg",
+   "size": 224149,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.006.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.006.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.006.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b50b5398d2a4c27b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.007",
+   "ext": ".jpeg",
+   "size": 233073,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.007.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.007.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.007.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_36bad370142afb2c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.008",
+   "ext": ".jpeg",
+   "size": 321285,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.008.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.008.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.008.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f0999a16fec8bac0",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.009",
+   "ext": ".jpeg",
+   "size": 304544,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.009.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.009.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.009.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_956aa55402753193",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.010",
+   "ext": ".jpeg",
+   "size": 301842,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.010.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.010.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.010.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0593d29dfe0bfb55",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.011",
+   "ext": ".jpeg",
+   "size": 294706,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.011.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.011.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.011.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_37e026dc35a726da",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.012",
+   "ext": ".jpeg",
+   "size": 255297,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.012.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.012.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.012.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2634ec9132c7918c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.013",
+   "ext": ".jpeg",
+   "size": 39637,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.013.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.013.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.013.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_80211308877fb7d5",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.014",
+   "ext": ".jpeg",
+   "size": 141066,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.014.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.014.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.014.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_65ebdd4f5bf0a29c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.015",
+   "ext": ".jpeg",
+   "size": 263108,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.015.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.015.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.015.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1aa5913623f451c4",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.016",
+   "ext": ".jpeg",
+   "size": 286583,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.016.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.016.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.016.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_6efeefda3d9deac9",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.017",
+   "ext": ".jpeg",
+   "size": 182803,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.017.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.017.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.017.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d39cd5bd0e8d815e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.018",
+   "ext": ".jpeg",
+   "size": 224078,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.018.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.018.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.018.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f7ed2f1166b63d22",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.019",
+   "ext": ".jpeg",
+   "size": 25953,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.019.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.019.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.019.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_35474257b1649050",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.020",
+   "ext": ".jpeg",
+   "size": 124730,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.020.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.020.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.020.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ca7eec004d46415b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.021",
+   "ext": ".jpeg",
+   "size": 290175,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.021.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.021.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.021.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b319f7f355c85c12",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.022",
+   "ext": ".jpeg",
+   "size": 720027,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.022.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.022.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.022.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c2494fe45fb8d89f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻-张景《大学学习生活课干货分享》.023",
+   "ext": ".jpeg",
+   "size": 52253,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.023.jpeg",
+   "relpath": "Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.023.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/_media/17-新闻-张景《大学学习生活课干货分享》.023.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_200896cfb6f1ff95",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "新生入学指导-偏物理类-杨思奇-USTC",
+   "ext": ".pdf",
+   "size": 671943,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Golden-years/新生入学指导-偏物理类-杨思奇-USTC.pdf",
+   "relpath": "Golden-years/新生入学指导-偏物理类-杨思奇-USTC.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Golden-years/新生入学指导-偏物理类-杨思奇-USTC.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_23daeed309af344a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "1",
+   "ext": ".png",
+   "size": 229856,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Preface/_media/1.png",
+   "relpath": "Preface/_media/1.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Preface/_media/1.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_26f61fdbebcff236",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "2",
+   "ext": ".png",
+   "size": 209798,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Preface/_media/2.png",
+   "relpath": "Preface/_media/2.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Preface/_media/2.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_3a8ae9c9adadec7e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "3",
+   "ext": ".png",
+   "size": 232099,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Preface/_media/3.png",
+   "relpath": "Preface/_media/3.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Preface/_media/3.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_06e391ea40b2bc26",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "4",
+   "ext": ".png",
+   "size": 177037,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Preface/_media/4.png",
+   "relpath": "Preface/_media/4.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Preface/_media/4.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_538cf3be65ac7763",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "5",
+   "ext": ".png",
+   "size": 298000,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Preface/_media/5.png",
+   "relpath": "Preface/_media/5.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Preface/_media/5.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_062a62cd4716ff70",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "6",
+   "ext": ".png",
+   "size": 261950,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Preface/_media/6.png",
+   "relpath": "Preface/_media/6.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Preface/_media/6.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_57e5aa60bb97bfd2",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "7",
+   "ext": ".png",
+   "size": 140229,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Preface/_media/7.png",
+   "relpath": "Preface/_media/7.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Preface/_media/7.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_24b4eb1d4bd228d3",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "about",
+   "ext": ".md",
+   "size": 4547,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Preface/about.md",
+   "relpath": "Preface/about.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Preface/about.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c49aeb74697721f0",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "fenxiang",
+   "ext": ".md",
+   "size": 1801,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Preface/fenxiang.md",
+   "relpath": "Preface/fenxiang.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Preface/fenxiang.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_02ad51775c38aee9",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "future",
+   "ext": ".md",
+   "size": 4041,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Preface/future.md",
+   "relpath": "Preface/future.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Preface/future.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_dd3e797356feb554",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "zhixie",
+   "ext": ".md",
+   "size": 900,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/Preface/zhixie.md",
+   "relpath": "Preface/zhixie.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/Preface/zhixie.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f2dc6cc5ce65af76",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README 老版本20211225",
+   "ext": ".md",
+   "size": 7274,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/README 老版本20211225.md",
+   "relpath": "README 老版本20211225.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/README 老版本20211225.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_09997fe5d5288e55",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README 老版本目录",
+   "ext": ".md",
+   "size": 7465,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/README 老版本目录.md",
+   "relpath": "README 老版本目录.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/README 老版本目录.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_78eb15476833e068",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 8655,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/README.md",
+   "relpath": "README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_86b511a280685789",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "_coverpage old",
+   "ext": ".md",
+   "size": 456,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_coverpage old.md",
+   "relpath": "_coverpage old.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_coverpage old.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_5355de34e11cdb44",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "_coverpage",
+   "ext": ".md",
+   "size": 502,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_coverpage.md",
+   "relpath": "_coverpage.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_coverpage.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ccd4aaec558fb3be",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "_coverpage夏",
+   "ext": ".md",
+   "size": 478,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_coverpage夏.md",
+   "relpath": "_coverpage夏.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_coverpage夏.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_3b328290a058ad5f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "_coverpage春",
+   "ext": ".md",
+   "size": 479,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_coverpage春.md",
+   "relpath": "_coverpage春.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_coverpage春.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c8caad1545d047b7",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "_coverpage秋",
+   "ext": ".md",
+   "size": 483,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_coverpage秋.md",
+   "relpath": "_coverpage秋.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_coverpage秋.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_570a8b61fa9fe9a8",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "88x31",
+   "ext": ".png",
+   "size": 1566,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/88x31.png",
+   "relpath": "_media/88x31.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/88x31.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7017fbdbc57f5cf6",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "AHU-logo-冬",
+   "ext": ".png",
+   "size": 349831,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/AHU-logo-冬.png",
+   "relpath": "_media/AHU-logo-冬.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/AHU-logo-冬.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0a998a8b754fc6c7",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "AHU-logo-夏",
+   "ext": ".jpg",
+   "size": 339194,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/AHU-logo-夏.jpg",
+   "relpath": "_media/AHU-logo-夏.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/AHU-logo-夏.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_851d981782788895",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "by-nc-nd",
+   "ext": ".png",
+   "size": 20935,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/by-nc-nd.png",
+   "relpath": "_media/by-nc-nd.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/by-nc-nd.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_fff430d65f005759",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "cc",
+   "ext": ".png",
+   "size": 71535,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/cc.png",
+   "relpath": "_media/cc.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/cc.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_a5a15f7f2f7ac94c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "icon_ahu",
+   "ext": ".ico",
+   "size": 278590,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/icon_ahu.ico",
+   "relpath": "_media/icon_ahu.ico",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/icon_ahu.ico"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1f2c50ee0bb3e905",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "icon_ahu虚",
+   "ext": ".ico",
+   "size": 83631,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/icon_ahu虚.ico",
+   "relpath": "_media/icon_ahu虚.ico",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/icon_ahu虚.ico"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0e698b6e4c536ecb",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "八角楼之阶-春",
+   "ext": ".jpg",
+   "size": 4635068,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/八角楼之阶-春.jpg",
+   "relpath": "_media/八角楼之阶-春.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/八角楼之阶-春.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_4a61336425fa1edb",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "手册二维码链接",
+   "ext": ".png",
+   "size": 199975,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/手册二维码链接.PNG",
+   "relpath": "_media/手册二维码链接.PNG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/手册二维码链接.PNG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b99868d1c8d9d645",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享步骤1",
+   "ext": ".png",
+   "size": 404532,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/经验分享步骤1.png",
+   "relpath": "_media/经验分享步骤1.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/经验分享步骤1.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_fc09fb7963ab15b4",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享步骤2",
+   "ext": ".png",
+   "size": 392904,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/经验分享步骤2.png",
+   "relpath": "_media/经验分享步骤2.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/经验分享步骤2.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_08d8f3441d361abe",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享步骤3",
+   "ext": ".png",
+   "size": 318800,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/经验分享步骤3.png",
+   "relpath": "_media/经验分享步骤3.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/经验分享步骤3.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_48a79e8bfcd1ac82",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享步骤4",
+   "ext": ".png",
+   "size": 215753,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/经验分享步骤4.png",
+   "relpath": "_media/经验分享步骤4.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/经验分享步骤4.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c5c1a91c7a652da2",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享步骤5",
+   "ext": ".png",
+   "size": 333987,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/经验分享步骤5.png",
+   "relpath": "_media/经验分享步骤5.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/经验分享步骤5.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_dcfb75b2d1a61d1e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享步骤6",
+   "ext": ".png",
+   "size": 290267,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/经验分享步骤6.png",
+   "relpath": "_media/经验分享步骤6.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/经验分享步骤6.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_fbb1f3af30859a48",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享步骤7",
+   "ext": ".png",
+   "size": 257582,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/经验分享步骤7.png",
+   "relpath": "_media/经验分享步骤7.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/经验分享步骤7.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c85ff24c7b0285a2",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享步骤8",
+   "ext": ".png",
+   "size": 365095,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/经验分享步骤8.png",
+   "relpath": "_media/经验分享步骤8.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/经验分享步骤8.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e88b116ca307ffab",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享步骤9",
+   "ext": ".png",
+   "size": 344940,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_media/经验分享步骤9.png",
+   "relpath": "_media/经验分享步骤9.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_media/经验分享步骤9.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_eb27434b44ed00bb",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "_sidebar",
+   "ext": ".md",
+   "size": 2547,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/_sidebar.md",
+   "relpath": "_sidebar.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/_sidebar.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1cb282c93a7a78a0",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "contents",
+   "ext": ".md",
+   "size": 80,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/contents.md",
+   "relpath": "contents.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/contents.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_77b897cf898629ba",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "index",
+   "ext": ".html",
+   "size": 2114,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/index.html",
+   "relpath": "index.html",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/index.html"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_38c277a1556697f7",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "more",
+   "ext": ".md",
+   "size": 26616,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/more.md",
+   "relpath": "more.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/more.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1069471d1671ccaf",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "my404",
+   "ext": ".md",
+   "size": 185,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/my404.md",
+   "relpath": "my404.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/my404.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b2ed5f563b11435e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "不大行的黑暗模式index",
+   "ext": ".html",
+   "size": 2254,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/不大行的黑暗模式index.html",
+   "relpath": "不大行的黑暗模式index.html",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/不大行的黑暗模式index.html"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_07a5f39ac2e610a6",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "从0到1创建安徽大学飞跃手册",
+   "ext": ".md",
+   "size": 1612,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/从0到1创建安徽大学飞跃手册.md",
+   "relpath": "从0到1创建安徽大学飞跃手册.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/从0到1创建安徽大学飞跃手册.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_5037fa730d6490cc",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-物联网-吴昌广",
+   "ext": ".md",
+   "size": 3782,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/互联网学院/18-物联网-吴昌广.md",
+   "relpath": "升学就业/互联网学院/18-物联网-吴昌广.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/互联网学院/18-物联网-吴昌广.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_a3bdbdcad8ed6a90",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-通信-舒灵杰",
+   "ext": ".md",
+   "size": 12998,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/互联网学院/18-通信-舒灵杰.md",
+   "relpath": "升学就业/互联网学院/18-通信-舒灵杰.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/互联网学院/18-通信-舒灵杰.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ada73650430ed0f1",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 482,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/互联网学院/README.md",
+   "relpath": "升学就业/互联网学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/互联网学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_04c3fc6cefe879be",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-化工-方润凯",
+   "ext": ".md",
+   "size": 2600,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/16-化工-方润凯.md",
+   "relpath": "升学就业/化学化工学院/16-化工-方润凯.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/16-化工-方润凯.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_8f6040d5fdd1f69e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-化工-韩笑",
+   "ext": ".md",
+   "size": 21451,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/16-化工-韩笑.md",
+   "relpath": "升学就业/化学化工学院/16-化工-韩笑.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/16-化工-韩笑.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_25703cb28a675388",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-化学-封闻窨",
+   "ext": ".md",
+   "size": 2668,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/17-化学-封闻窨.md",
+   "relpath": "升学就业/化学化工学院/17-化学-封闻窨.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/17-化学-封闻窨.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d4e460b47eb677de",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-化院-暗夜",
+   "ext": ".md",
+   "size": 6582,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/17-化院-暗夜.md",
+   "relpath": "升学就业/化学化工学院/17-化院-暗夜.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/17-化院-暗夜.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2b1dab1c512d370b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-应化-刘洪平",
+   "ext": ".md",
+   "size": 3131,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/17-应化-刘洪平.md",
+   "relpath": "升学就业/化学化工学院/17-应化-刘洪平.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/17-应化-刘洪平.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c2e7cbf9d19ee879",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-应化-文豪",
+   "ext": ".md",
+   "size": 8204,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/17-应化-文豪.md",
+   "relpath": "升学就业/化学化工学院/17-应化-文豪.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/17-应化-文豪.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1ce243c484e8e50c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新能源-陈炳旭",
+   "ext": ".md",
+   "size": 21735,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/17-新能源-陈炳旭.md",
+   "relpath": "升学就业/化学化工学院/17-新能源-陈炳旭.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/17-新能源-陈炳旭.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_bab462ca02a2caa2",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-高分子-翟容秀",
+   "ext": ".md",
+   "size": 4303,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/17-高分子-翟容秀.md",
+   "relpath": "升学就业/化学化工学院/17-高分子-翟容秀.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/17-高分子-翟容秀.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b18dc8f8731df932",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 1683,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/README.md",
+   "relpath": "升学就业/化学化工学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_58a3a0401491e4bb",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "学位网",
+   "ext": ".png",
+   "size": 838228,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/学位网.png",
+   "relpath": "升学就业/化学化工学院/_media/学位网.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/学位网.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_089e9915e0c90891",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "学位网2",
+   "ext": ".png",
+   "size": 282361,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/学位网2.png",
+   "relpath": "升学就业/化学化工学院/_media/学位网2.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/学位网2.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_07c1186015421cad",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "时间段",
+   "ext": ".png",
+   "size": 176156,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/时间段.png",
+   "relpath": "升学就业/化学化工学院/_media/时间段.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/时间段.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e6ed0e2913beb1e9",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "时间段2",
+   "ext": ".png",
+   "size": 154361,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/时间段2.png",
+   "relpath": "升学就业/化学化工学院/_media/时间段2.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/时间段2.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_8bb27fdf4b2ddd3d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "时间段3",
+   "ext": ".png",
+   "size": 234485,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/时间段3.png",
+   "relpath": "升学就业/化学化工学院/_media/时间段3.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/时间段3.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e6edea2eed2737b8",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "时间段4",
+   "ext": ".png",
+   "size": 371161,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/时间段4.png",
+   "relpath": "升学就业/化学化工学院/_media/时间段4.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/时间段4.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ab7cb7acd153a10c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "研招网",
+   "ext": ".png",
+   "size": 651658,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/研招网.png",
+   "relpath": "升学就业/化学化工学院/_media/研招网.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/研招网.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_cfa86325063d0c1f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "研究生院",
+   "ext": ".png",
+   "size": 408108,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/研究生院.png",
+   "relpath": "升学就业/化学化工学院/_media/研究生院.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/研究生院.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c28f290a383b9a9b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "研究生院2",
+   "ext": ".png",
+   "size": 336229,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/研究生院2.png",
+   "relpath": "升学就业/化学化工学院/_media/研究生院2.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/研究生院2.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_54ee6e041a3dd4cc",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "研究生院3",
+   "ext": ".png",
+   "size": 168192,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/研究生院3.png",
+   "relpath": "升学就业/化学化工学院/_media/研究生院3.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/研究生院3.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0bd564f47e8e2789",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "艾宾浩斯",
+   "ext": ".png",
+   "size": 42759,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/艾宾浩斯.png",
+   "relpath": "升学就业/化学化工学院/_media/艾宾浩斯.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/艾宾浩斯.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0520ec27ecc70512",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "艾宾浩斯2",
+   "ext": ".png",
+   "size": 75865,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/艾宾浩斯2.png",
+   "relpath": "升学就业/化学化工学院/_media/艾宾浩斯2.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/艾宾浩斯2.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d31f16f05c65b512",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "艾宾浩斯3",
+   "ext": ".png",
+   "size": 201558,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/艾宾浩斯3.png",
+   "relpath": "升学就业/化学化工学院/_media/艾宾浩斯3.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/艾宾浩斯3.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_bb3f13300ec755a0",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "附加1",
+   "ext": ".png",
+   "size": 3825770,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/附加1.PNG",
+   "relpath": "升学就业/化学化工学院/_media/附加1.PNG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/附加1.PNG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_dc6b13660752b031",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "附加2",
+   "ext": ".png",
+   "size": 3634712,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/附加2.PNG",
+   "relpath": "升学就业/化学化工学院/_media/附加2.PNG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/附加2.PNG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_992ab5139ff4b487",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭1",
+   "ext": ".jpg",
+   "size": 171037,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭1.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭1.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭1.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_015c3281d76701d4",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭10",
+   "ext": ".jpg",
+   "size": 69760,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭10.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭10.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭10.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7875c6a7a5bd110c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭11",
+   "ext": ".jpg",
+   "size": 68268,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭11.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭11.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭11.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0f860a7f2689b323",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭12",
+   "ext": ".jpg",
+   "size": 75239,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭12.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭12.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭12.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_08b19149f2bbb59e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭13",
+   "ext": ".jpg",
+   "size": 43832,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭13.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭13.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭13.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_26b78415a093f45b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭14",
+   "ext": ".jpg",
+   "size": 18562,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭14.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭14.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭14.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_95a6f17d19bacb42",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭15",
+   "ext": ".jpg",
+   "size": 13238,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭15.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭15.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭15.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_5b12a33a60dd579c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭16",
+   "ext": ".jpg",
+   "size": 9508,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭16.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭16.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭16.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_5da0e8b3f0eb0926",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭17",
+   "ext": ".jpg",
+   "size": 13627,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭17.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭17.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭17.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_cce85094fb2b29fc",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭18",
+   "ext": ".jpg",
+   "size": 34904,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭18.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭18.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭18.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_643d72292c487ac1",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭19",
+   "ext": ".jpg",
+   "size": 16491,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭19.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭19.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭19.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e96e1949c1606e6f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭2",
+   "ext": ".jpg",
+   "size": 169852,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭2.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭2.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭2.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7606e4c9073013b6",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭20",
+   "ext": ".jpg",
+   "size": 15393,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭20.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭20.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭20.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_bf1249e2283bcd57",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭21",
+   "ext": ".jpg",
+   "size": 16762,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭21.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭21.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭21.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_5470f2591f07c516",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭22",
+   "ext": ".jpg",
+   "size": 24688,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭22.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭22.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭22.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_28041ab3e0e73814",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭3",
+   "ext": ".jpg",
+   "size": 178306,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭3.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭3.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭3.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_4333d09ee3ddace4",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭4",
+   "ext": ".jpg",
+   "size": 112828,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭4.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭4.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭4.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_87f8d87e19857370",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭5",
+   "ext": ".jpg",
+   "size": 111799,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭5.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭5.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭5.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_61790b4604ca9a54",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭6",
+   "ext": ".jpg",
+   "size": 108588,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭6.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭6.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭6.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_64dae36ac4706d6d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭7",
+   "ext": ".jpg",
+   "size": 97033,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭7.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭7.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭7.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7cb5f460b31907c6",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭8",
+   "ext": ".jpg",
+   "size": 119878,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭8.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭8.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭8.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c5a8662f84b00821",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陈炳旭9",
+   "ext": ".jpg",
+   "size": 77377,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/化学化工学院/_media/陈炳旭9.jpg",
+   "relpath": "升学就业/化学化工学院/_media/陈炳旭9.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/化学化工学院/_media/陈炳旭9.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_9cf8dc44f8661c14",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 3936,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/升学就业概述/README.md",
+   "relpath": "升学就业/升学就业概述/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/升学就业概述/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_915603940c64d92e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "飞跃手册(第二版)--北大未名飞跃重洋版",
+   "ext": ".pdf",
+   "size": 4052720,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/升学就业概述/飞跃手册(第二版)--北大未名飞跃重洋版.pdf",
+   "relpath": "升学就业/升学就业概述/飞跃手册(第二版)--北大未名飞跃重洋版.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/升学就业概述/飞跃手册(第二版)--北大未名飞跃重洋版.pdf"
+    }
+   ],
+   "flags": [
+    "copyright_review_book",
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_4747f94ad3e7b6f1",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-历史-J同学",
+   "ext": ".md",
+   "size": 5219,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/历史学院/17-历史-J同学.md",
+   "relpath": "升学就业/历史学院/17-历史-J同学.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/历史学院/17-历史-J同学.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_705511765a2d0a92",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-历史-王雨婷",
+   "ext": ".md",
+   "size": 13516,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/历史学院/17-历史-王雨婷.md",
+   "relpath": "升学就业/历史学院/17-历史-王雨婷.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/历史学院/17-历史-王雨婷.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b5d9311a51f77630",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 498,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/历史学院/README.md",
+   "relpath": "升学就业/历史学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/历史学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_83aafe4294b520f1",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "时间安排",
+   "ext": ".jpg",
+   "size": 418000,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/历史学院/_media/时间安排.jpg",
+   "relpath": "升学就业/历史学院/_media/时间安排.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/历史学院/_media/时间安排.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c74f86ad082c0ee4",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-人力-摸鱼罐头",
+   "ext": ".md",
+   "size": 11691,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/商学院/17-人力-摸鱼罐头.md",
+   "relpath": "升学就业/商学院/17-人力-摸鱼罐头.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/商学院/17-人力-摸鱼罐头.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_5f39ac6203d86381",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-人力-汤远馨",
+   "ext": ".md",
+   "size": 6858,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/商学院/17-人力-汤远馨.md",
+   "relpath": "升学就业/商学院/17-人力-汤远馨.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/商学院/17-人力-汤远馨.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_909ef093956e991d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-人力-许小年",
+   "ext": ".md",
+   "size": 718,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/商学院/17-人力-许小年.md",
+   "relpath": "升学就业/商学院/17-人力-许小年.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/商学院/17-人力-许小年.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_3822958267ee9b05",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-工商管理-杨玉",
+   "ext": ".md",
+   "size": 11278,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/商学院/18-工商管理-杨玉.md",
+   "relpath": "升学就业/商学院/18-工商管理-杨玉.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/商学院/18-工商管理-杨玉.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e31d38e762e76788",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-物流管理-龙婧",
+   "ext": ".md",
+   "size": 13031,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/商学院/18-物流管理-龙婧.md",
+   "relpath": "升学就业/商学院/18-物流管理-龙婧.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/商学院/18-物流管理-龙婧.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_86dbdd635a633818",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 3014,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/商学院/README.md",
+   "relpath": "升学就业/商学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/商学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_6181dfa81c362ad1",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "985",
+   "ext": ".png",
+   "size": 15927,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/商学院/_media/985.png",
+   "relpath": "升学就业/商学院/_media/985.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/商学院/_media/985.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c786c9dac4c276f5",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "保研去向",
+   "ext": ".png",
+   "size": 48504,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/商学院/_media/保研去向.png",
+   "relpath": "升学就业/商学院/_media/保研去向.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/商学院/_media/保研去向.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_95557f4fa10ba4d6",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "等级",
+   "ext": ".png",
+   "size": 51883,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/商学院/_media/等级.png",
+   "relpath": "升学就业/商学院/_media/等级.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/商学院/_media/等级.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_9762dd1b8303de38",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "龙婧1",
+   "ext": ".png",
+   "size": 120949,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/商学院/_media/龙婧1.png",
+   "relpath": "升学就业/商学院/_media/龙婧1.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/商学院/_media/龙婧1.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7e8ac4af0d9cc689",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 225,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/国际商学院/README.md",
+   "relpath": "升学就业/国际商学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/国际商学院/README.md"
+    },
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/国际教育学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_66227eb3ac918656",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-英语-方圆",
+   "ext": ".md",
+   "size": 4254,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/外语学院/17-英语-方圆.md",
+   "relpath": "升学就业/外语学院/17-英语-方圆.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/外语学院/17-英语-方圆.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_691345f324cd202e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-英语-汤雨晨",
+   "ext": ".md",
+   "size": 4977,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/外语学院/17-英语-汤雨晨.md",
+   "relpath": "升学就业/外语学院/17-英语-汤雨晨.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/外语学院/17-英语-汤雨晨.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_a4ea191d16211b38",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 407,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/外语学院/README.md",
+   "relpath": "升学就业/外语学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/外语学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f6de5e80502649ee",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-数学-苏生",
+   "ext": ".md",
+   "size": 10276,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/16-数学-苏生.md",
+   "relpath": "升学就业/数学科学学院/16-数学-苏生.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/16-数学-苏生.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7d79ec5b66ad6eb0",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-应统-李灿",
+   "ext": ".md",
+   "size": 243,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/17-应统-李灿.md",
+   "relpath": "升学就业/数学科学学院/17-应统-李灿.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/17-应统-李灿.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ee9ab621dd3d729a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-应统-程实",
+   "ext": ".md",
+   "size": 6812,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/17-应统-程实.md",
+   "relpath": "升学就业/数学科学学院/17-应统-程实.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/17-应统-程实.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e5f9e5969a4c38e2",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强",
+   "ext": ".md",
+   "size": 1431,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/17-金数-余志强.md",
+   "relpath": "升学就业/数学科学学院/17-金数-余志强.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/17-金数-余志强.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_51213464220fec17",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强",
+   "ext": ".pdf",
+   "size": 983896,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/17-金数-余志强.pdf",
+   "relpath": "升学就业/数学科学学院/17-金数-余志强.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/17-金数-余志强.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_aed4f22b30721f31",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-信计-陆艾静",
+   "ext": ".md",
+   "size": 8453,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/18-信计-陆艾静.md",
+   "relpath": "升学就业/数学科学学院/18-信计-陆艾静.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/18-信计-陆艾静.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_27dc2bc9c00fb51a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 941,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/README.md",
+   "relpath": "升学就业/数学科学学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_19c0ea76fb8ba28e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.001",
+   "ext": ".jpeg",
+   "size": 55945,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.001.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.001.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.001.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_eb91d51fd76933fd",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.002",
+   "ext": ".jpeg",
+   "size": 67200,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.002.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.002.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.002.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c887ce46f7787d22",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.003",
+   "ext": ".jpeg",
+   "size": 37906,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.003.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.003.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.003.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_5b7a2b1829712b9c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.004",
+   "ext": ".jpeg",
+   "size": 153766,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.004.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.004.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.004.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_316bf0045b18bc7b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.005",
+   "ext": ".jpeg",
+   "size": 57279,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.005.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.005.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.005.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_05b1f1ed851f3936",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.006",
+   "ext": ".jpeg",
+   "size": 92752,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.006.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.006.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.006.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1ae95f9033515667",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.007",
+   "ext": ".jpeg",
+   "size": 91452,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.007.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.007.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.007.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f0a493a3777d7466",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.008",
+   "ext": ".jpeg",
+   "size": 31354,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.008.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.008.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.008.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_414f947d95f65319",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.009",
+   "ext": ".jpeg",
+   "size": 67137,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.009.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.009.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.009.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b360bad8f4f3c9ad",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.010",
+   "ext": ".jpeg",
+   "size": 123118,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.010.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.010.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.010.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ad89c3ac303ad0e1",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.011",
+   "ext": ".jpeg",
+   "size": 30098,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.011.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.011.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.011.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1122f8d99e1a8312",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.012",
+   "ext": ".jpeg",
+   "size": 82443,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.012.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.012.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.012.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d6e15a1378722104",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.013",
+   "ext": ".jpeg",
+   "size": 137934,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.013.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.013.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.013.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e96865175ba8f97a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.014",
+   "ext": ".jpeg",
+   "size": 29755,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.014.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.014.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.014.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2c438ffe6e25caa9",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.015",
+   "ext": ".jpeg",
+   "size": 81462,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.015.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.015.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.015.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_5d803d5238ec51ab",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.016",
+   "ext": ".jpeg",
+   "size": 118934,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.016.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.016.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.016.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_5636e8b6d7e18a52",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.017",
+   "ext": ".jpeg",
+   "size": 89942,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.017.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.017.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.017.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0ee197a37ea7e2e9",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.018",
+   "ext": ".jpeg",
+   "size": 75854,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.018.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.018.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.018.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_3cd55abbca5ff82a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.019",
+   "ext": ".jpeg",
+   "size": 56269,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.019.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.019.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.019.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c7c60a0d0e9127bf",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.020",
+   "ext": ".jpeg",
+   "size": 49127,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.020.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.020.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.020.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f4c74643280df07c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.021",
+   "ext": ".jpeg",
+   "size": 78842,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.021.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.021.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.021.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0d26c05a7b5cdbfe",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-金数-余志强-保研经验分享会.022",
+   "ext": ".jpeg",
+   "size": 48132,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.022.jpeg",
+   "relpath": "升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.022.jpeg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/17-金数-余志强-保研经验分享会.022.jpeg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_72893ef8dc607b08",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "一堆书",
+   "ext": ".png",
+   "size": 831136,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/一堆书.png",
+   "relpath": "升学就业/数学科学学院/_media/一堆书.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/一堆书.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f4f9647b3daf4244",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "分数",
+   "ext": ".png",
+   "size": 115920,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/分数.png",
+   "relpath": "升学就业/数学科学学院/_media/分数.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/分数.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_9fab91d67a07d7cc",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "清单",
+   "ext": ".png",
+   "size": 361407,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/清单.png",
+   "relpath": "升学就业/数学科学学院/_media/清单.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/清单.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e01b9345ae658a27",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "考研经验",
+   "ext": ".jpg",
+   "size": 1321156,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/数学科学学院/_media/考研经验.jpg",
+   "relpath": "升学就业/数学科学学院/_media/考研经验.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/数学科学学院/_media/考研经验.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_59a9c7e714a88626",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-文典理科试验班-张仲毅-数学方向推免小结",
+   "ext": ".pdf",
+   "size": 1865400,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/文典学院/16-文典理科试验班-张仲毅-数学方向推免小结.pdf",
+   "relpath": "升学就业/文典学院/16-文典理科试验班-张仲毅-数学方向推免小结.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/文典学院/16-文典理科试验班-张仲毅-数学方向推免小结.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7fd9b2a1ecb5aff8",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-文典理科试验班-张仲毅",
+   "ext": ".md",
+   "size": 1307,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/文典学院/16-文典理科试验班-张仲毅.md",
+   "relpath": "升学就业/文典学院/16-文典理科试验班-张仲毅.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/文典学院/16-文典理科试验班-张仲毅.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_73efe10db21fc3c4",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-化学-韩战江",
+   "ext": ".md",
+   "size": 5802,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/文典学院/17-化学-韩战江.md",
+   "relpath": "升学就业/文典学院/17-化学-韩战江.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/文典学院/17-化学-韩战江.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_4f6e05c8c2837c0d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-文典微电子-张恒",
+   "ext": ".md",
+   "size": 14301,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/文典学院/18-文典微电子-张恒.md",
+   "relpath": "升学就业/文典学院/18-文典微电子-张恒.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/文典学院/18-文典微电子-张恒.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_966965d67774e4b7",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-文典理科试验班-钱志鹏",
+   "ext": ".md",
+   "size": 10915,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/文典学院/18-文典理科试验班-钱志鹏.md",
+   "relpath": "升学就业/文典学院/18-文典理科试验班-钱志鹏.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/文典学院/18-文典理科试验班-钱志鹏.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_946cd3d1f76421b0",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-文典理科试验班-祝至永",
+   "ext": ".md",
+   "size": 15297,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/文典学院/19-文典理科试验班-祝至永.md",
+   "relpath": "升学就业/文典学院/19-文典理科试验班-祝至永.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/文典学院/19-文典理科试验班-祝至永.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_8292bc2c8cfd3a50",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-文典理科试验班-贾海涛",
+   "ext": ".md",
+   "size": 12560,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/文典学院/19-文典理科试验班-贾海涛.md",
+   "relpath": "升学就业/文典学院/19-文典理科试验班-贾海涛.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/文典学院/19-文典理科试验班-贾海涛.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2c6b2116c96e226d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 1129,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/文典学院/README.md",
+   "relpath": "升学就业/文典学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/文典学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_9b8fcf32800cec03",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "张恒1",
+   "ext": ".png",
+   "size": 277836,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/文典学院/_media/张恒1.png",
+   "relpath": "升学就业/文典学院/_media/张恒1.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/文典学院/_media/张恒1.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c8c94c83dd4c482a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "张恒2",
+   "ext": ".png",
+   "size": 284446,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/文典学院/_media/张恒2.png",
+   "relpath": "升学就业/文典学院/_media/张恒2.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/文典学院/_media/张恒2.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_718d0369e7a9bdf9",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 232,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/文学院/README.md",
+   "relpath": "升学就业/文学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/人工智能学院/README.md"
+    },
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/哲学学院/README.md"
+    },
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/文学院/README.md"
+    },
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/管理学院/README.md"
+    },
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/纽约石溪学院/README.md"
+    },
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/资源与环境工程学院/README.md"
+    },
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/集成电路学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_070c3f581f6ca3de",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "15-新闻-童碧君",
+   "ext": ".md",
+   "size": 28885,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/15-新闻-童碧君.md",
+   "relpath": "升学就业/新闻传播学院/15-新闻-童碧君.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/15-新闻-童碧君.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_9e52e1f8e3b38f96",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-广告-何柯昊",
+   "ext": ".md",
+   "size": 11672,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/16-广告-何柯昊.md",
+   "relpath": "升学就业/新闻传播学院/16-广告-何柯昊.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/16-广告-何柯昊.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e40a38e012661c74",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-广告-何柯昊2",
+   "ext": ".md",
+   "size": 8355,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/16-广告-何柯昊2.md",
+   "relpath": "升学就业/新闻传播学院/16-广告-何柯昊2.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/16-广告-何柯昊2.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_90b11ebac6ba142a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-广电-Yuri",
+   "ext": ".md",
+   "size": 12045,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/16-广电-Yuri.md",
+   "relpath": "升学就业/新闻传播学院/16-广电-Yuri.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/16-广电-Yuri.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_63443e4540354afc",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-广电-徐升",
+   "ext": ".md",
+   "size": 15149,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/16-广电-徐升.md",
+   "relpath": "升学就业/新闻传播学院/16-广电-徐升.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/16-广电-徐升.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_db89aa6ffdbc791f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-新闻-野马学姐",
+   "ext": ".md",
+   "size": 12023,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/16-新闻-野马学姐.md",
+   "relpath": "升学就业/新闻传播学院/16-新闻-野马学姐.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/16-新闻-野马学姐.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_4ed6d367cd3c2619",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-网媒-陈少宏",
+   "ext": ".md",
+   "size": 42158,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/16-网媒-陈少宏.md",
+   "relpath": "升学就业/新闻传播学院/16-网媒-陈少宏.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/16-网媒-陈少宏.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_a178f615ea9b814d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-广告-吴思娴",
+   "ext": ".md",
+   "size": 12460,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-广告-吴思娴.md",
+   "relpath": "升学就业/新闻传播学院/17-广告-吴思娴.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-广告-吴思娴.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_66db779ffce3dc8e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-广告-章毓婧",
+   "ext": ".md",
+   "size": 15474,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-广告-章毓婧.md",
+   "relpath": "升学就业/新闻传播学院/17-广告-章毓婧.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-广告-章毓婧.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ba6837766d7d7d41",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-广告-龚绎明",
+   "ext": ".md",
+   "size": 12971,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-广告-龚绎明.md",
+   "relpath": "升学就业/新闻传播学院/17-广告-龚绎明.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-广告-龚绎明.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7440e2bbeb9e4469",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-广电-夏婉青",
+   "ext": ".md",
+   "size": 21727,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-广电-夏婉青.md",
+   "relpath": "升学就业/新闻传播学院/17-广电-夏婉青.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-广电-夏婉青.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_904f57ab6f75884c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-广电-小宋学长",
+   "ext": ".md",
+   "size": 12767,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-广电-小宋学长.md",
+   "relpath": "升学就业/新闻传播学院/17-广电-小宋学长.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-广电-小宋学长.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_76a47165e1552cf5",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-广电-小宋学长2",
+   "ext": ".md",
+   "size": 7494,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-广电-小宋学长2.md",
+   "relpath": "升学就业/新闻传播学院/17-广电-小宋学长2.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-广电-小宋学长2.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1946560694d178e5",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-广电-徐启珍",
+   "ext": ".md",
+   "size": 8057,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-广电-徐启珍.md",
+   "relpath": "升学就业/新闻传播学院/17-广电-徐启珍.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-广电-徐启珍.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_46c874a31b12eb07",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-广电-李清晨",
+   "ext": ".md",
+   "size": 502,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-广电-李清晨.md",
+   "relpath": "升学就业/新闻传播学院/17-广电-李清晨.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-广电-李清晨.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7b152e577ffbd61f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-广电-连叶煖",
+   "ext": ".md",
+   "size": 938,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-广电-连叶煖.md",
+   "relpath": "升学就业/新闻传播学院/17-广电-连叶煖.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-广电-连叶煖.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_328133ebd3308524",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-广电-阿泽",
+   "ext": ".md",
+   "size": 14915,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-广电-阿泽.md",
+   "relpath": "升学就业/新闻传播学院/17-广电-阿泽.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-广电-阿泽.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_4f985c9d2cc97052",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻学-L同学",
+   "ext": ".md",
+   "size": 13429,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-新闻学-L同学.md",
+   "relpath": "升学就业/新闻传播学院/17-新闻学-L同学.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-新闻学-L同学.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0665551cfd8ce294",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新闻学-郭陶亮",
+   "ext": ".md",
+   "size": 23560,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-新闻学-郭陶亮.md",
+   "relpath": "升学就业/新闻传播学院/17-新闻学-郭陶亮.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-新闻学-郭陶亮.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_17810afab002c2d9",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-编辑-张诗苑",
+   "ext": ".md",
+   "size": 11097,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-编辑-张诗苑.md",
+   "relpath": "升学就业/新闻传播学院/17-编辑-张诗苑.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-编辑-张诗苑.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ca84fd16aec0ac9a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-网媒-曹时雨",
+   "ext": ".md",
+   "size": 12979,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/17-网媒-曹时雨.md",
+   "relpath": "升学就业/新闻传播学院/17-网媒-曹时雨.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/17-网媒-曹时雨.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f0729ddde17b6007",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-新闻-Panda",
+   "ext": ".md",
+   "size": 552,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/18-新闻-Panda.md",
+   "relpath": "升学就业/新闻传播学院/18-新闻-Panda.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/18-新闻-Panda.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2deea86cf10892c9",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 4180,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/README.md",
+   "relpath": "升学就业/新闻传播学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b828178720a2eb97",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "1",
+   "ext": ".jpg",
+   "size": 521956,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/1.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/1.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/1.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7a604e7869d1caa7",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "2",
+   "ext": ".jpg",
+   "size": 595948,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/2.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/2.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/2.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1057473a80a9e48f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "3",
+   "ext": ".jpg",
+   "size": 644872,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/3.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/3.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/3.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_95ef94dd3fd387f7",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "4",
+   "ext": ".jpg",
+   "size": 371833,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/4.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/4.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/4.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_3187791c9e4b0361",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "5",
+   "ext": ".jpg",
+   "size": 595179,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/5.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/5.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/5.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b49f0b30ca32d09a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "6",
+   "ext": ".jpg",
+   "size": 699666,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/6.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/6.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/6.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_dc9ed74a9b090cda",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "7",
+   "ext": ".jpg",
+   "size": 755582,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/7.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/7.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/7.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d56b89950ed7912a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "8",
+   "ext": ".jpg",
+   "size": 730147,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/8.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/8.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/8.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_dd10db197dae6c90",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "9",
+   "ext": ".jpg",
+   "size": 507976,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/9.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/9.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/9.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7fe47f6dbd5f7068",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "91",
+   "ext": ".jpg",
+   "size": 129660,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/91.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/91.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/91.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2196a7f9991f59fc",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "910",
+   "ext": ".jpg",
+   "size": 9623972,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/910.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/910.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/910.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b598e6746fa05839",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "911",
+   "ext": ".png",
+   "size": 18857729,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/911.png",
+   "relpath": "升学就业/新闻传播学院/_media/911.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/911.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f4dabd583be58b32",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "912",
+   "ext": ".png",
+   "size": 2662534,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/912.png",
+   "relpath": "升学就业/新闻传播学院/_media/912.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/912.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d7d270d9ec976310",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "92",
+   "ext": ".png",
+   "size": 422597,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/92.png",
+   "relpath": "升学就业/新闻传播学院/_media/92.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/92.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_04af8a014ba71c7d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "93",
+   "ext": ".png",
+   "size": 4742646,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/93.png",
+   "relpath": "升学就业/新闻传播学院/_media/93.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/93.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_aec9aceb77666aad",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "94",
+   "ext": ".jpg",
+   "size": 530942,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/94.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/94.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/94.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_dd9de169e07c3c32",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "95",
+   "ext": ".jpg",
+   "size": 455513,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/95.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/95.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/95.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f0fb8db9fa5335d9",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "96",
+   "ext": ".jpg",
+   "size": 4491677,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/96.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/96.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/96.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f491d61901a76f9d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "97",
+   "ext": ".png",
+   "size": 11558677,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/97.png",
+   "relpath": "升学就业/新闻传播学院/_media/97.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/97.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1380fae4b214139e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "98",
+   "ext": ".jpg",
+   "size": 10314554,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/98.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/98.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/98.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2bf5c982d11a39c7",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "99",
+   "ext": ".jpg",
+   "size": 7761771,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/99.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/99.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/99.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_54023f50254c2e47",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0983",
+   "ext": ".jpg",
+   "size": 171389,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0983.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0983.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0983.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d93a8495b180fb27",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0984",
+   "ext": ".jpg",
+   "size": 175249,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0984.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0984.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0984.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_6f1b86441080a228",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0985",
+   "ext": ".jpg",
+   "size": 404381,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0985.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0985.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0985.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_93f14d9f8d1b6f0f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0986",
+   "ext": ".jpg",
+   "size": 537600,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0986.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0986.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0986.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2742e4e16bd64b60",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0987",
+   "ext": ".jpg",
+   "size": 436801,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0987.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0987.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0987.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0cb5aacbbfc088f0",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0988",
+   "ext": ".jpg",
+   "size": 559645,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0988.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0988.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0988.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_a07035dc22804ed0",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0989",
+   "ext": ".jpg",
+   "size": 430528,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0989.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0989.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0989.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e53a1f0d24ad4677",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0990",
+   "ext": ".jpg",
+   "size": 442315,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0990.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0990.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0990.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d3d916a04e766f37",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0991",
+   "ext": ".jpg",
+   "size": 596919,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0991.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0991.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0991.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_86d9ea002a0f6268",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0992",
+   "ext": ".jpg",
+   "size": 505030,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0992.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0992.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0992.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_47f23be656d54661",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0993",
+   "ext": ".jpg",
+   "size": 572714,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0993.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0993.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0993.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_cc876b53d9bf7210",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0994",
+   "ext": ".jpg",
+   "size": 564786,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0994.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0994.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0994.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_a777158ead7b647a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0995",
+   "ext": ".jpg",
+   "size": 590836,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0995.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0995.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0995.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_34cb77ae6e3578a6",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0996",
+   "ext": ".jpg",
+   "size": 531591,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0996.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0996.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0996.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_8a17dc2a619f1e69",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0997",
+   "ext": ".jpg",
+   "size": 605601,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0997.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0997.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0997.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_67be66decdfba100",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0998",
+   "ext": ".jpg",
+   "size": 572918,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0998.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0998.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0998.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_457dc80967f0bf81",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_0999",
+   "ext": ".jpg",
+   "size": 451937,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_0999.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_0999.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_0999.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_4d4cdf89bae3af87",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_1001",
+   "ext": ".jpg",
+   "size": 538024,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_1001.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_1001.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_1001.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_a0fdb54a6b20a4bd",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_1002",
+   "ext": ".jpg",
+   "size": 558110,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_1002.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_1002.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_1002.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_9bb3aa3d9d5ed2fd",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_1003",
+   "ext": ".jpg",
+   "size": 246628,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/IMG_1003.JPG",
+   "relpath": "升学就业/新闻传播学院/_media/IMG_1003.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/IMG_1003.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_cc0cc2a1e62bfe49",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "list",
+   "ext": ".png",
+   "size": 44914,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/list.png",
+   "relpath": "升学就业/新闻传播学院/_media/list.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/list.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_026d71e8e0b6b3d5",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "二维码",
+   "ext": ".jpg",
+   "size": 54691,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/二维码.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/二维码.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/二维码.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1964dc78b5e9bcd8",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "厉害",
+   "ext": ".jpg",
+   "size": 100983,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/厉害.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/厉害.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/厉害.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_4f6c5229a1f4ae0e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "回复",
+   "ext": ".png",
+   "size": 130860,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/回复.png",
+   "relpath": "升学就业/新闻传播学院/_media/回复.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/回复.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1d3bcd0a1f745f53",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图1",
+   "ext": ".png",
+   "size": 242072,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/图1.png",
+   "relpath": "升学就业/新闻传播学院/_media/图1.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/图1.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_84d29b6a32a38a75",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "备忘",
+   "ext": ".png",
+   "size": 582959,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/备忘.png",
+   "relpath": "升学就业/新闻传播学院/_media/备忘.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/备忘.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ce10231f7d5efd21",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "干饭",
+   "ext": ".png",
+   "size": 318117,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/干饭.png",
+   "relpath": "升学就业/新闻传播学院/_media/干饭.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/干饭.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b3167ad3a1e4dc5e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "排名",
+   "ext": ".png",
+   "size": 214315,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/排名.PNG",
+   "relpath": "升学就业/新闻传播学院/_media/排名.PNG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/排名.PNG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_208e4378418047f4",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "文件分类",
+   "ext": ".png",
+   "size": 888831,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/文件分类.png",
+   "relpath": "升学就业/新闻传播学院/_media/文件分类.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/文件分类.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_a2884cc44d8bebe8",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "时间点",
+   "ext": ".jpg",
+   "size": 201856,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/时间点.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/时间点.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/时间点.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_bb1cda18176917a5",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "松果碎碎念",
+   "ext": ".jpg",
+   "size": 28237,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/松果碎碎念.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/松果碎碎念.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/松果碎碎念.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_96ddb72aeebb6f9b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "湖大",
+   "ext": ".jpg",
+   "size": 209470,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/湖大.jpg",
+   "relpath": "升学就业/新闻传播学院/_media/湖大.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/湖大.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e7d8f66296df7763",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "签证",
+   "ext": ".png",
+   "size": 632201,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/新闻传播学院/_media/签证.png",
+   "relpath": "升学就业/新闻传播学院/_media/签证.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/新闻传播学院/_media/签证.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_af6996a144046467",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-知产-李海青",
+   "ext": ".md",
+   "size": 1677,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/法学院/17-知产-李海青.md",
+   "relpath": "升学就业/法学院/17-知产-李海青.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/法学院/17-知产-李海青.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_50fde5004b503e10",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 394,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/法学院/README.md",
+   "relpath": "升学就业/法学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/法学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0c995ca30e87af3b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-应物-杨洋",
+   "ext": ".md",
+   "size": 5593,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/物理与光电工程学院/17-应物-杨洋.md",
+   "relpath": "升学就业/物理与光电工程学院/17-应物-杨洋.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/物理与光电工程学院/17-应物-杨洋.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_5e4d9eeec6c91703",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "20-应物-胡未名",
+   "ext": ".md",
+   "size": 25544,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/物理与光电工程学院/20-应物-胡未名.md",
+   "relpath": "升学就业/物理与光电工程学院/20-应物-胡未名.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/物理与光电工程学院/20-应物-胡未名.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_90730be5ceb7c145",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 435,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/物理与光电工程学院/README.md",
+   "relpath": "升学就业/物理与光电工程学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/物理与光电工程学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_11745032bb58491a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-生科-何诗曼",
+   "ext": ".md",
+   "size": 7873,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/生命科学学院/17-生科-何诗曼.md",
+   "relpath": "升学就业/生命科学学院/17-生科-何诗曼.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/生命科学学院/17-生科-何诗曼.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_030b7758e1cef3ca",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-生科-陈冉",
+   "ext": ".md",
+   "size": 5111,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/生命科学学院/17-生科-陈冉.md",
+   "relpath": "升学就业/生命科学学院/17-生科-陈冉.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/生命科学学院/17-生科-陈冉.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7c9edf317cca49c6",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 422,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/生命科学学院/README.md",
+   "relpath": "升学就业/生命科学学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/生命科学学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_6ae003fefbf0a2a6",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "15-电子信息工程-马子熠",
+   "ext": ".md",
+   "size": 18290,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/15-电子信息工程-马子熠.md",
+   "relpath": "升学就业/电子信息工程学院/15-电子信息工程-马子熠.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/15-电子信息工程-马子熠.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_8d726c4863bf9509",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-电子信息工程-韩凯",
+   "ext": ".md",
+   "size": 12189,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/16-电子信息工程-韩凯.md",
+   "relpath": "升学就业/电子信息工程学院/16-电子信息工程-韩凯.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/16-电子信息工程-韩凯.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_4b14fc3af67c7cff",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-微电子科学与工程-张小凡",
+   "ext": ".md",
+   "size": 9844,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-微电子科学与工程-张小凡.md",
+   "relpath": "升学就业/电子信息工程学院/17-微电子科学与工程-张小凡.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-微电子科学与工程-张小凡.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_a2afd9dcd54433cd",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-微电子科学与工程-蔡翊健",
+   "ext": ".md",
+   "size": 3098,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-微电子科学与工程-蔡翊健.md",
+   "relpath": "升学就业/电子信息工程学院/17-微电子科学与工程-蔡翊健.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-微电子科学与工程-蔡翊健.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1161e7f671f56a22",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-微电子科学与工程-黄安吉",
+   "ext": ".md",
+   "size": 80561,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-微电子科学与工程-黄安吉.md",
+   "relpath": "升学就业/电子信息工程学院/17-微电子科学与工程-黄安吉.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-微电子科学与工程-黄安吉.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_6c489833bf650b01",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-电子信息工程-余海跃",
+   "ext": ".md",
+   "size": 7568,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-电子信息工程-余海跃.md",
+   "relpath": "升学就业/电子信息工程学院/17-电子信息工程-余海跃.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-电子信息工程-余海跃.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1fb5e494c93901ae",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-电子信息工程-刘宇桐",
+   "ext": ".md",
+   "size": 5871,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-电子信息工程-刘宇桐.md",
+   "relpath": "升学就业/电子信息工程学院/17-电子信息工程-刘宇桐.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-电子信息工程-刘宇桐.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_cb8ed2fa10f471d4",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-电子信息工程-杜晓宇",
+   "ext": ".md",
+   "size": 3142,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-电子信息工程-杜晓宇.md",
+   "relpath": "升学就业/电子信息工程学院/17-电子信息工程-杜晓宇.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-电子信息工程-杜晓宇.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_45465140ff1fdf7f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-电子信息工程-江浩林",
+   "ext": ".md",
+   "size": 4691,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-电子信息工程-江浩林.md",
+   "relpath": "升学就业/电子信息工程学院/17-电子信息工程-江浩林.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-电子信息工程-江浩林.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f9acfa301c94caac",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-电子信息工程-胡佳杰",
+   "ext": ".md",
+   "size": 9450,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-电子信息工程-胡佳杰.md",
+   "relpath": "升学就业/电子信息工程学院/17-电子信息工程-胡佳杰.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-电子信息工程-胡佳杰.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_041ae7e7cf4b0d95",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-电子信息工程-莫笑海-电院保研",
+   "ext": ".md",
+   "size": 1479,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-电子信息工程-莫笑海-电院保研.md",
+   "relpath": "升学就业/电子信息工程学院/17-电子信息工程-莫笑海-电院保研.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-电子信息工程-莫笑海-电院保研.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0014a56af161b8c7",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-电子信息工程-莫笑海",
+   "ext": ".md",
+   "size": 23246,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-电子信息工程-莫笑海.md",
+   "relpath": "升学就业/电子信息工程学院/17-电子信息工程-莫笑海.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-电子信息工程-莫笑海.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_3a10859eade9ad01",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-电子信息工程-莫笑海2",
+   "ext": ".md",
+   "size": 4531,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-电子信息工程-莫笑海2.md",
+   "relpath": "升学就业/电子信息工程学院/17-电子信息工程-莫笑海2.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-电子信息工程-莫笑海2.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1f1a8364ed187292",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-电子信息工程-韩金陵",
+   "ext": ".md",
+   "size": 4550,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-电子信息工程-韩金陵.md",
+   "relpath": "升学就业/电子信息工程学院/17-电子信息工程-韩金陵.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-电子信息工程-韩金陵.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_cb18a87d3f88e609",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-通信工程-张荣广",
+   "ext": ".md",
+   "size": 13574,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-通信工程-张荣广.md",
+   "relpath": "升学就业/电子信息工程学院/17-通信工程-张荣广.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-通信工程-张荣广.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ade3d902295f2e10",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-通信工程-陈锦莎",
+   "ext": ".md",
+   "size": 9152,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/17-通信工程-陈锦莎.md",
+   "relpath": "升学就业/电子信息工程学院/17-通信工程-陈锦莎.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/17-通信工程-陈锦莎.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f8148d7d297f7df8",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-电子-吴仪",
+   "ext": ".md",
+   "size": 12699,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/18-电子-吴仪.md",
+   "relpath": "升学就业/电子信息工程学院/18-电子-吴仪.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/18-电子-吴仪.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_5735b77b9e4e45ef",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-电子-尤栖冲",
+   "ext": ".md",
+   "size": 7987,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/18-电子-尤栖冲.md",
+   "relpath": "升学就业/电子信息工程学院/18-电子-尤栖冲.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/18-电子-尤栖冲.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1705f899674ec80b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-电子-张旭政",
+   "ext": ".md",
+   "size": 3168,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/18-电子-张旭政.md",
+   "relpath": "升学就业/电子信息工程学院/18-电子-张旭政.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/18-电子-张旭政.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d294f539f3faae42",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-电子-张龙恩",
+   "ext": ".md",
+   "size": 3336,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/18-电子-张龙恩.md",
+   "relpath": "升学就业/电子信息工程学院/18-电子-张龙恩.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/18-电子-张龙恩.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_593e202e1795f428",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-电子-曾欣",
+   "ext": ".md",
+   "size": 3518,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/18-电子-曾欣.md",
+   "relpath": "升学就业/电子信息工程学院/18-电子-曾欣.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/18-电子-曾欣.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_9d283e04e1e1e16d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-电子-李子琛",
+   "ext": ".md",
+   "size": 30332,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/18-电子-李子琛.md",
+   "relpath": "升学就业/电子信息工程学院/18-电子-李子琛.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/18-电子-李子琛.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_aa14b1dea1b6eeb1",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-电子-燕淼",
+   "ext": ".md",
+   "size": 3055,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/18-电子-燕淼.md",
+   "relpath": "升学就业/电子信息工程学院/18-电子-燕淼.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/18-电子-燕淼.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_3fc590a52d8f6b59",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-电子-韩旭",
+   "ext": ".md",
+   "size": 5600,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/18-电子-韩旭.md",
+   "relpath": "升学就业/电子信息工程学院/18-电子-韩旭.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/18-电子-韩旭.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_74d049fb5b14597d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-电子-顾成超",
+   "ext": ".md",
+   "size": 7917,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/18-电子-顾成超.md",
+   "relpath": "升学就业/电子信息工程学院/18-电子-顾成超.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/18-电子-顾成超.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1176a719fcfcea36",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-通信-吴康",
+   "ext": ".md",
+   "size": 5112,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/18-通信-吴康.md",
+   "relpath": "升学就业/电子信息工程学院/18-通信-吴康.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/18-通信-吴康.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_72ab7d192266427d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-通信-赵文涛",
+   "ext": ".md",
+   "size": 4536,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/18-通信-赵文涛.md",
+   "relpath": "升学就业/电子信息工程学院/18-通信-赵文涛.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/18-通信-赵文涛.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7d291b5f25a74e7b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-通信-陆梦雅",
+   "ext": ".md",
+   "size": 5252,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/18-通信-陆梦雅.md",
+   "relpath": "升学就业/电子信息工程学院/18-通信-陆梦雅.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/18-通信-陆梦雅.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0049d81f166d0168",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-电子-宋佳星",
+   "ext": ".md",
+   "size": 20428,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/19-电子-宋佳星.md",
+   "relpath": "升学就业/电子信息工程学院/19-电子-宋佳星.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/19-电子-宋佳星.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_a138677b38110950",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-电子-徐萍",
+   "ext": ".md",
+   "size": 6035,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/19-电子-徐萍.md",
+   "relpath": "升学就业/电子信息工程学院/19-电子-徐萍.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/19-电子-徐萍.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_149b8ee453acc70d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-电子-朱高翔",
+   "ext": ".md",
+   "size": 4165,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/19-电子-朱高翔.md",
+   "relpath": "升学就业/电子信息工程学院/19-电子-朱高翔.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/19-电子-朱高翔.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2a121e1b07f651f7",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-电子-田正光",
+   "ext": ".md",
+   "size": 4332,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/19-电子-田正光.md",
+   "relpath": "升学就业/电子信息工程学院/19-电子-田正光.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/19-电子-田正光.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_09b1369cbb8958fc",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-电子-罗红林",
+   "ext": ".md",
+   "size": 13097,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/19-电子-罗红林.md",
+   "relpath": "升学就业/电子信息工程学院/19-电子-罗红林.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/19-电子-罗红林.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_144a41241fa19a87",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-电子-陈超旭",
+   "ext": ".md",
+   "size": 4260,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/19-电子-陈超旭.md",
+   "relpath": "升学就业/电子信息工程学院/19-电子-陈超旭.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/19-电子-陈超旭.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_fb9a6f7e80bdc36b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-通信-吕聚良",
+   "ext": ".md",
+   "size": 5868,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/19-通信-吕聚良.md",
+   "relpath": "升学就业/电子信息工程学院/19-通信-吕聚良.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/19-通信-吕聚良.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_69c92fb01342921b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-通信-孙陶然",
+   "ext": ".md",
+   "size": 4600,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/19-通信-孙陶然.md",
+   "relpath": "升学就业/电子信息工程学院/19-通信-孙陶然.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/19-通信-孙陶然.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e2f72ce68f573ae7",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "20-电子-李尉",
+   "ext": ".md",
+   "size": 13414,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/20-电子-李尉.md",
+   "relpath": "升学就业/电子信息工程学院/20-电子-李尉.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/20-电子-李尉.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_63b77eae246ded06",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "21-电子-孙庭伟",
+   "ext": ".md",
+   "size": 16508,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/21-电子-孙庭伟.md",
+   "relpath": "升学就业/电子信息工程学院/21-电子-孙庭伟.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/21-电子-孙庭伟.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_35987c89ade324ca",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "21-电子-潘文瑞",
+   "ext": ".md",
+   "size": 12048,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/21-电子-潘文瑞.md",
+   "relpath": "升学就业/电子信息工程学院/21-电子-潘文瑞.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/21-电子-潘文瑞.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_153e96d2bfde184f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "21-电子-苏国泰",
+   "ext": ".md",
+   "size": 4737,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/21-电子-苏国泰.md",
+   "relpath": "升学就业/电子信息工程学院/21-电子-苏国泰.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/21-电子-苏国泰.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_14cd172e4a00b455",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 6205,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/README.md",
+   "relpath": "升学就业/电子信息工程学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_9bcc9b8e44980dca",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "clip_image002",
+   "ext": ".png",
+   "size": 75251,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/clip_image002.png",
+   "relpath": "升学就业/电子信息工程学院/_media/clip_image002.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/clip_image002.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c317a3b665b0d0ed",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "clip_image004",
+   "ext": ".png",
+   "size": 67435,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/clip_image004.png",
+   "relpath": "升学就业/电子信息工程学院/_media/clip_image004.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/clip_image004.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_be79fc79d925aaec",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "image-20210127154032166",
+   "ext": ".png",
+   "size": 1372802,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/image-20210127154032166.png",
+   "relpath": "升学就业/电子信息工程学院/_media/image-20210127154032166.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/image-20210127154032166.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_79750999e883da79",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "image-20210127154922817",
+   "ext": ".png",
+   "size": 24686,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/image-20210127154922817.png",
+   "relpath": "升学就业/电子信息工程学院/_media/image-20210127154922817.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/image-20210127154922817.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_4920606b8475b72f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "image-20210127154938430",
+   "ext": ".png",
+   "size": 23226,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/image-20210127154938430.png",
+   "relpath": "升学就业/电子信息工程学院/_media/image-20210127154938430.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/image-20210127154938430.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ef25130517124e57",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "书1",
+   "ext": ".png",
+   "size": 1356521,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/书1.png",
+   "relpath": "升学就业/电子信息工程学院/_media/书1.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/书1.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_3a64a50e308488d9",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "书2",
+   "ext": ".png",
+   "size": 1577181,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/书2.png",
+   "relpath": "升学就业/电子信息工程学院/_media/书2.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/书2.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f8f2cfcb16f09199",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "华南理工",
+   "ext": ".png",
+   "size": 86571,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/华南理工.png",
+   "relpath": "升学就业/电子信息工程学院/_media/华南理工.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/华南理工-1613650633660.png"
+    },
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/华南理工.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_786e391c9d02eb34",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "安详",
+   "ext": ".jpg",
+   "size": 7954,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/安详.JPG",
+   "relpath": "升学就业/电子信息工程学院/_media/安详.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/安详.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e2b9ee1c23db0e10",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "录取结果",
+   "ext": ".jpg",
+   "size": 260494,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/录取结果.jpg",
+   "relpath": "升学就业/电子信息工程学院/_media/录取结果.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/录取结果.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_97913832c73a7c75",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "李子琛1",
+   "ext": ".png",
+   "size": 379824,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/李子琛1.png",
+   "relpath": "升学就业/电子信息工程学院/_media/李子琛1.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/李子琛1.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_39de3f6487f12147",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "菜",
+   "ext": ".jpg",
+   "size": 16462,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/菜.JPG",
+   "relpath": "升学就业/电子信息工程学院/_media/菜.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/菜.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b5c6b1a29817453e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陆梦雅1",
+   "ext": ".png",
+   "size": 61613,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/陆梦雅1.png",
+   "relpath": "升学就业/电子信息工程学院/_media/陆梦雅1.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/陆梦雅1.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_980363ef7560552c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "陆梦雅2",
+   "ext": ".png",
+   "size": 42772,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/陆梦雅2.png",
+   "relpath": "升学就业/电子信息工程学院/_media/陆梦雅2.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/陆梦雅2.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_635043a9abdf44c0",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "面试题",
+   "ext": ".png",
+   "size": 867778,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/_media/面试题.png",
+   "relpath": "升学就业/电子信息工程学院/_media/面试题.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/_media/面试题.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2bcac9db85d2a870",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "中国科学技术大学信息科学技术学院实验室介绍和招生要求",
+   "ext": ".pdf",
+   "size": 19994685,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电子信息工程学院/中国科学技术大学信息科学技术学院实验室介绍和招生要求.pdf",
+   "relpath": "升学就业/电子信息工程学院/中国科学技术大学信息科学技术学院实验室介绍和招生要求.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电子信息工程学院/中国科学技术大学信息科学技术学院实验室介绍和招生要求.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_9f0b9ea98f4e65af",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-自动化-王冀",
+   "ext": ".md",
+   "size": 10950,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电气工程与自动化学院/16-自动化-王冀.md",
+   "relpath": "升学就业/电气工程与自动化学院/16-自动化-王冀.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电气工程与自动化学院/16-自动化-王冀.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d3fb599338d9b006",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-机械-姜伟",
+   "ext": ".md",
+   "size": 9758,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电气工程与自动化学院/17-机械-姜伟.md",
+   "relpath": "升学就业/电气工程与自动化学院/17-机械-姜伟.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电气工程与自动化学院/17-机械-姜伟.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_01f127731a33003e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-机械-荣华锐",
+   "ext": ".md",
+   "size": 6821,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电气工程与自动化学院/17-机械-荣华锐.md",
+   "relpath": "升学就业/电气工程与自动化学院/17-机械-荣华锐.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电气工程与自动化学院/17-机械-荣华锐.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0d565d0a53c653a1",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-机械-钱程辉",
+   "ext": ".md",
+   "size": 4438,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电气工程与自动化学院/17-机械-钱程辉.md",
+   "relpath": "升学就业/电气工程与自动化学院/17-机械-钱程辉.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电气工程与自动化学院/17-机械-钱程辉.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1a0cd9c858bff890",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-电气-段世杰",
+   "ext": ".md",
+   "size": 20491,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电气工程与自动化学院/17-电气-段世杰.md",
+   "relpath": "升学就业/电气工程与自动化学院/17-电气-段世杰.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电气工程与自动化学院/17-电气-段世杰.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_8c8373dc69822dbc",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-机械-陈宇",
+   "ext": ".md",
+   "size": 6745,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电气工程与自动化学院/18-机械-陈宇.md",
+   "relpath": "升学就业/电气工程与自动化学院/18-机械-陈宇.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电气工程与自动化学院/18-机械-陈宇.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_28beaab94e898284",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-电气工程及其自动化-尚永辉",
+   "ext": ".md",
+   "size": 19390,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电气工程与自动化学院/18-电气工程及其自动化-尚永辉.md",
+   "relpath": "升学就业/电气工程与自动化学院/18-电气工程及其自动化-尚永辉.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电气工程与自动化学院/18-电气工程及其自动化-尚永辉.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_7532923394f7b975",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-自动化-朱星辰",
+   "ext": ".md",
+   "size": 6019,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电气工程与自动化学院/18-自动化-朱星辰.md",
+   "relpath": "升学就业/电气工程与自动化学院/18-自动化-朱星辰.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电气工程与自动化学院/18-自动化-朱星辰.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ebd8a3d24f798553",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 1326,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/电气工程与自动化学院/README.md",
+   "relpath": "升学就业/电气工程与自动化学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/电气工程与自动化学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_612227fb825110b0",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-国关-何蜜",
+   "ext": ".md",
+   "size": 9032,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/社会与政治学院/17-国关-何蜜.md",
+   "relpath": "升学就业/社会与政治学院/17-国关-何蜜.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/社会与政治学院/17-国关-何蜜.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_6e9caf68ff576a7b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-国关-刘菁菁",
+   "ext": ".md",
+   "size": 5551,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/社会与政治学院/17-国关-刘菁菁.md",
+   "relpath": "升学就业/社会与政治学院/17-国关-刘菁菁.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/社会与政治学院/17-国关-刘菁菁.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_811e38126d8f64dd",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-社工-梁裕珠",
+   "ext": ".md",
+   "size": 3960,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/社会与政治学院/17-社工-梁裕珠.md",
+   "relpath": "升学就业/社会与政治学院/17-社工-梁裕珠.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/社会与政治学院/17-社工-梁裕珠.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_6fd0a1392808aa34",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 606,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/社会与政治学院/README.md",
+   "relpath": "升学就业/社会与政治学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/社会与政治学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ef675b182bea9496",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-国贸-张思敏",
+   "ext": ".md",
+   "size": 4312,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/经济学院/17-国贸-张思敏.md",
+   "relpath": "升学就业/经济学院/17-国贸-张思敏.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/经济学院/17-国贸-张思敏.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_18df273aa22c4af8",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-经济-谷梦雨",
+   "ext": ".md",
+   "size": 1039,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/经济学院/17-经济-谷梦雨.md",
+   "relpath": "升学就业/经济学院/17-经济-谷梦雨.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/经济学院/17-经济-谷梦雨.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d09dad406160c68c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-经院-G同学",
+   "ext": ".md",
+   "size": 8025,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/经济学院/17-经院-G同学.md",
+   "relpath": "升学就业/经济学院/17-经院-G同学.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/经济学院/17-经院-G同学.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c91fc00265fa704b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "22-经济-刘亚鹏",
+   "ext": ".md",
+   "size": 3992,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/经济学院/22-经济-刘亚鹏.md",
+   "relpath": "升学就业/经济学院/22-经济-刘亚鹏.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/经济学院/22-经济-刘亚鹏.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e07162cb0ca557fd",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "IMG_7200",
+   "ext": ".jpg",
+   "size": 97415,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/经济学院/IMG_7200.JPG",
+   "relpath": "升学就业/经济学院/IMG_7200.JPG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/经济学院/IMG_7200.JPG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d98af6d18df2afff",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 643,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/经济学院/README.md",
+   "relpath": "升学就业/经济学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/经济学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_6d6e9ca838751081",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享模板-保研",
+   "ext": ".md",
+   "size": 1916,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/经验分享模板-保研.md",
+   "relpath": "升学就业/经验分享模板-保研.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/经验分享模板-保研.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_8df8295c7ecd2596",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享模板-其他",
+   "ext": ".md",
+   "size": 644,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/经验分享模板-其他.md",
+   "relpath": "升学就业/经验分享模板-其他.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/经验分享模板-其他.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_a940d515163b49ca",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享模板-就业",
+   "ext": ".md",
+   "size": 1921,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/经验分享模板-就业.md",
+   "relpath": "升学就业/经验分享模板-就业.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/经验分享模板-就业.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_6b28bb951e5c816b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享模板-留学",
+   "ext": ".md",
+   "size": 2108,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/经验分享模板-留学.md",
+   "relpath": "升学就业/经验分享模板-留学.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/经验分享模板-留学.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_419f941d8191a953",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "经验分享模板-考研",
+   "ext": ".md",
+   "size": 1716,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/经验分享模板-考研.md",
+   "relpath": "升学就业/经验分享模板-考研.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/经验分享模板-考研.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_828f90079cd1e36d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-艺院-王欣",
+   "ext": ".md",
+   "size": 3060,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/艺术学院/16-艺院-王欣.md",
+   "relpath": "升学就业/艺术学院/16-艺院-王欣.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/艺术学院/16-艺院-王欣.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e7bf0537ac4efc75",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 308,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/艺术学院/README.md",
+   "relpath": "升学就业/艺术学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/艺术学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_e7d46ac10b810414",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-软工-徐奕",
+   "ext": ".md",
+   "size": 859,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/计算机科学与技术学院/16-软工-徐奕.md",
+   "relpath": "升学就业/计算机科学与技术学院/16-软工-徐奕.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/计算机科学与技术学院/16-软工-徐奕.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_3e770e1e0f9da303",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-计科-郭云",
+   "ext": ".md",
+   "size": 5910,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/计算机科学与技术学院/17-计科-郭云.md",
+   "relpath": "升学就业/计算机科学与技术学院/17-计科-郭云.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/计算机科学与技术学院/17-计科-郭云.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_4ff99a106a46da5a",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-软工-杨子坤",
+   "ext": ".md",
+   "size": 2294,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/计算机科学与技术学院/17-软工-杨子坤.md",
+   "relpath": "升学就业/计算机科学与技术学院/17-软工-杨子坤.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/计算机科学与技术学院/17-软工-杨子坤.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_38059eea82b1c051",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-软工-罗先林",
+   "ext": ".md",
+   "size": 3433,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/计算机科学与技术学院/17-软工-罗先林.md",
+   "relpath": "升学就业/计算机科学与技术学院/17-软工-罗先林.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/计算机科学与技术学院/17-软工-罗先林.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1e0d4016dffc14e9",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-软工-魏凡漪",
+   "ext": ".md",
+   "size": 2286,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/计算机科学与技术学院/17-软工-魏凡漪.md",
+   "relpath": "升学就业/计算机科学与技术学院/17-软工-魏凡漪.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/计算机科学与技术学院/17-软工-魏凡漪.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_8fe6b0d8b4ec1ca3",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 1319,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/计算机科学与技术学院/README.md",
+   "relpath": "升学就业/计算机科学与技术学院/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/计算机科学与技术学院/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_cea066b35ae597a6",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "录取",
+   "ext": ".png",
+   "size": 173153,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/计算机科学与技术学院/_media/录取.PNG",
+   "relpath": "升学就业/计算机科学与技术学院/_media/录取.PNG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/计算机科学与技术学院/_media/录取.PNG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2bf9baf0409576d0",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "数学辅导书",
+   "ext": ".png",
+   "size": 349301,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/计算机科学与技术学院/_media/数学辅导书.PNG",
+   "relpath": "升学就业/计算机科学与技术学院/_media/数学辅导书.PNG",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/计算机科学与技术学院/_media/数学辅导书.PNG"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_76b5b40778997301",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "zhihei2000",
+   "ext": ".md",
+   "size": 7767,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/升学就业/计算机科学与技术学院/zhihei2000.md",
+   "relpath": "升学就业/计算机科学与技术学院/zhihei2000.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/升学就业/计算机科学与技术学院/zhihei2000.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_450b23b9b06d50e8",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "16-文典理科试验班-张仲毅",
+   "ext": ".pdf",
+   "size": 2052052,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/其他/16-文典理科试验班-张仲毅.pdf",
+   "relpath": "大学学习/其他/16-文典理科试验班-张仲毅.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/其他/16-文典理科试验班-张仲毅.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b2fd2cc71b6fc7c1",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 396,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/其他/README.md",
+   "relpath": "大学学习/其他/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/其他/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_ac5cbf0067cf5740",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-电子-余海跃",
+   "ext": ".md",
+   "size": 7627,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/日常学习/17-电子-余海跃.md",
+   "relpath": "大学学习/日常学习/17-电子-余海跃.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/日常学习/17-电子-余海跃.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f691f014be05cd67",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-电子-胡佳杰",
+   "ext": ".md",
+   "size": 2174,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/日常学习/17-电子-胡佳杰.md",
+   "relpath": "大学学习/日常学习/17-电子-胡佳杰.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/日常学习/17-电子-胡佳杰.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b1a92d5e8b5a44b3",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-新闻-涂馨雨",
+   "ext": ".pdf",
+   "size": 3182793,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/日常学习/18-新闻-涂馨雨.pdf",
+   "relpath": "大学学习/日常学习/18-新闻-涂馨雨.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/日常学习/18-新闻-涂馨雨.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_54b03eb5a2281746",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-新闻-谢婉琳",
+   "ext": ".pdf",
+   "size": 8447121,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/日常学习/18-新闻-谢婉琳.pdf",
+   "relpath": "大学学习/日常学习/18-新闻-谢婉琳.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/日常学习/18-新闻-谢婉琳.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_6111dfeebb5d22d7",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-网媒-疏童",
+   "ext": ".pdf",
+   "size": 2242541,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/日常学习/18-网媒-疏童.pdf",
+   "relpath": "大学学习/日常学习/18-网媒-疏童.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/日常学习/18-网媒-疏童.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0783ac63d6ee507d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-新闻-王学勤",
+   "ext": ".pdf",
+   "size": 1143742,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/日常学习/19-新闻-王学勤.pdf",
+   "relpath": "大学学习/日常学习/19-新闻-王学勤.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/日常学习/19-新闻-王学勤.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0960489ee9ea3218",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-网媒-尹升志",
+   "ext": ".pdf",
+   "size": 2175083,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/日常学习/19-网媒-尹升志.pdf",
+   "relpath": "大学学习/日常学习/19-网媒-尹升志.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/日常学习/19-网媒-尹升志.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_300d46094cf52e7d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "19-网媒-祝旭冉",
+   "ext": ".pdf",
+   "size": 23028168,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/日常学习/19-网媒-祝旭冉.pdf",
+   "relpath": "大学学习/日常学习/19-网媒-祝旭冉.pdf",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/日常学习/19-网媒-祝旭冉.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0bc8e449c47c5519",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 2237,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/日常学习/README.md",
+   "relpath": "大学学习/日常学习/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/日常学习/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2769ee03ccfe6858",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "高数学习",
+   "ext": ".png",
+   "size": 978853,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/日常学习/_media/高数学习.png",
+   "relpath": "大学学习/日常学习/_media/高数学习.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/日常学习/_media/高数学习.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_13658111ab9a56fd",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "17-新能源-陈炳旭",
+   "ext": ".md",
+   "size": 25640,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/17-新能源-陈炳旭.md",
+   "relpath": "大学学习/比赛/17-新能源-陈炳旭.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/17-新能源-陈炳旭.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_f302f78bd231b128",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "18-广告-吴亚颖",
+   "ext": ".md",
+   "size": 8703,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/18-广告-吴亚颖.md",
+   "relpath": "大学学习/比赛/18-广告-吴亚颖.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/18-广告-吴亚颖.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_8661c08cad3b7fb0",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 421,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/README.md",
+   "relpath": "大学学习/比赛/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2c1d0af0a49dce8f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "二等奖",
+   "ext": ".jpg",
+   "size": 556285,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/二等奖.jpg",
+   "relpath": "大学学习/比赛/_media/二等奖.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/二等奖.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c467b8a79966074f",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图片1",
+   "ext": ".png",
+   "size": 33128,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/图片1.png",
+   "relpath": "大学学习/比赛/_media/图片1.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/图片1.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_6fc38a52c4f5f25d",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图片10",
+   "ext": ".png",
+   "size": 206054,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/图片10.png",
+   "relpath": "大学学习/比赛/_media/图片10.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/图片10.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d8fdb296396cf906",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图片11",
+   "ext": ".png",
+   "size": 313833,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/图片11.png",
+   "relpath": "大学学习/比赛/_media/图片11.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/图片11.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_8b6884051b8d4f81",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图片12",
+   "ext": ".png",
+   "size": 139409,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/图片12.png",
+   "relpath": "大学学习/比赛/_media/图片12.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/图片12.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b8b5fccf15a04565",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图片13",
+   "ext": ".png",
+   "size": 293859,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/图片13.png",
+   "relpath": "大学学习/比赛/_media/图片13.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/图片13.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_679994c27a068261",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图片2",
+   "ext": ".png",
+   "size": 13631,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/图片2.png",
+   "relpath": "大学学习/比赛/_media/图片2.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/图片2.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_2141f91815711e69",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图片3",
+   "ext": ".png",
+   "size": 38404,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/图片3.png",
+   "relpath": "大学学习/比赛/_media/图片3.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/图片3.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_1edda5e463890a24",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图片4",
+   "ext": ".png",
+   "size": 384667,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/图片4.png",
+   "relpath": "大学学习/比赛/_media/图片4.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/图片4.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_d0f341e372da46cf",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图片6",
+   "ext": ".png",
+   "size": 118068,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/图片6.png",
+   "relpath": "大学学习/比赛/_media/图片6.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/图片6.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_78ab383372b38662",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图片7",
+   "ext": ".png",
+   "size": 699836,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/图片7.png",
+   "relpath": "大学学习/比赛/_media/图片7.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/图片7.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_c58a4c26f5c0c2a9",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图片8",
+   "ext": ".png",
+   "size": 127753,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/图片8.png",
+   "relpath": "大学学习/比赛/_media/图片8.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/图片8.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_49bb6ffaae8e3f35",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "图片9",
+   "ext": ".png",
+   "size": 103452,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/图片9.png",
+   "relpath": "大学学习/比赛/_media/图片9.png",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/图片9.png"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_639986b1efe70135",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "特等奖",
+   "ext": ".jpg",
+   "size": 436470,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/比赛/_media/特等奖.jpg",
+   "relpath": "大学学习/比赛/_media/特等奖.jpg",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/比赛/_media/特等奖.jpg"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_732a69949e8fbe4e",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 165,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/大学学习/科研/README.md",
+   "relpath": "大学学习/科研/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/大学学习/科研/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_696b6ee73c55f8aa",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "如何使用GitHub进行经验分享",
+   "ext": ".md",
+   "size": 3000,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/如何使用GitHub进行经验分享.md",
+   "relpath": "如何使用GitHub进行经验分享.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/如何使用GitHub进行经验分享.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_b8b21562cc12713c",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "README",
+   "ext": ".md",
+   "size": 102,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/安大校友谈/README.md",
+   "relpath": "安大校友谈/README.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/安大校友谈/README.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_0baa4ca7e89437bc",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "安大飞跃手册",
+   "ext": ".webloc",
+   "size": 102,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/安大飞跃手册.webloc",
+   "relpath": "安大飞跃手册.webloc",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/安大飞跃手册.webloc"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_3151109895371865",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "安徽大学飞跃手册",
+   "title": "本Wiki创建者的一点故事",
+   "ext": ".md",
+   "size": 2222,
+   "out_path": "升学与发展/飞跃手册与经验攻略/安徽大学飞跃手册/本Wiki创建者的一点故事.md",
+   "relpath": "本Wiki创建者的一点故事.md",
+   "sources": [
+    {
+     "repo": "leap",
+     "path": "docs/本Wiki创建者的一点故事.md"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  },
+  {
+   "id": "m_887551ee8e56fc0b",
+   "category": "升学与发展/飞跃手册与经验攻略",
+   "course": "经验分享",
+   "title": "上海交通大学学生生存手册",
+   "ext": ".pdf",
+   "size": 692450,
+   "out_path": "升学与发展/飞跃手册与经验攻略/经验分享/上海交通大学学生生存手册.pdf",
+   "relpath": "上海交通大学学生生存手册.pdf",
+   "sources": [
+    {
+     "repo": "ai",
+     "path": "杂项/上海交通大学学生生存手册.pdf"
+    }
+   ],
+   "flags": [
+    "no_license"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4467 @@
+{
+ "batch": "career-leap-competition",
+ "notes": "飞跃手册 397 条全部 type=经验与攻略，subdir 保留原 docs/ 相对目录，文件名原样保留（含大写扩展名与空格），以免破坏 Markdown/_media/HTML 相对链接；首页与导航文件亦留在同一类型目录下，避免 docsify 根相对链接跨类型目录失效。竞赛按类型分组：论文归答案与解析、赛题归试卷、工具书/杂志归教材、常见错误 PPT 归笔记与复习、作业及图片还原归作业与实验、MATLAB 工具箱与数维杯脚本/数据归代码与项目（保留项目 subdir）、流程图与说明归其他。经检查无应合并的重复副本（md+PDF 为互补版本，同名 2 篇为不同内容），dedupe_key/duplicate_of 均为空。",
+ "course_map": {},
+ "materials": {
+  "m_bbd3b3408e34e259": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "单时间序列工具箱V2",
+   "name": "TSpredict_v2.p",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0beab4d705ee4094": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "单时间序列工具箱V2",
+   "name": "TSpredict_v2_UTF8.p",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c6479a8abda46be5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "单时间序列工具箱V2",
+   "name": "color_list.mat",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b389d942d1261ef0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "单时间序列工具箱V2",
+   "name": "data1.mat",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_adc11bb1fd150aba": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "单时间序列工具箱V2",
+   "name": "data_load.mat",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2df4d04565e5f677": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "单时间序列工具箱V2",
+   "name": "data_zouqi.mat",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5125f4888d48d7b7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "单时间序列工具箱V2",
+   "name": "matlab.mat",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ded4e3aa6bcba0b4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "单时间序列工具箱V2",
+   "name": "时间测试数据.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_635c4eb1fe0df53b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数学建模论文中的常见错误-以课后大作业为例.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b660ce49b155519c": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数学模型与数学建模.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_014b0f82e5e00ed1": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/图片",
+   "name": "作业1_图1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5bc3a66a89e99e89": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/图片",
+   "name": "作业1_图3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dbd4503bcc3bff78": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/图片",
+   "name": "作业1_图5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_94b8012ec8d69592": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/图片",
+   "name": "作业2_Fig1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8a11e847ed8d5f4b": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/图片",
+   "name": "作业2_Fig4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a065fcd770066740": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/图片",
+   "name": "作业3_fig4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_73f7beda7ff8c9ed": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/图片",
+   "name": "模板1_fig1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cbe47cacb9d131d8": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/图片",
+   "name": "模板2_Fig3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_297ea01ac95f733d": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/图片",
+   "name": "模板3_fig3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d0f86125e724d9a7": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/源文件",
+   "name": "作业1_图1.xmind",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3947b477a5577376": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/源文件",
+   "name": "作业1_图3.xmind",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c4b537dcdd5d6bc1": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/源文件",
+   "name": "作业1_图5.drawio",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ae6b7f022bca801f": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/源文件",
+   "name": "作业2_Fig1.eddx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fa2949e3a97c60dc": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/源文件",
+   "name": "作业2_Fig4.eddx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0e86207296732a3d": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/源文件",
+   "name": "作业3_fig4.eddx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_372f86c5f2594f40": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/源文件",
+   "name": "模板1_fig1.eddx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c1f6aa0672325f30": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/源文件",
+   "name": "模板2.Fig.3.eddx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5462e1d30aa92b7f": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日/图片还原/源文件",
+   "name": "模板3_Fig2.eddx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7533336c4a0fee0b": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第一次作业3月16日",
+   "name": "数学建模第一次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3948909737c8ead4": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次作业4月12日",
+   "name": "数学建模第二次作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f3aaaab98b19a0fe": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "美赛杂志",
+   "name": "UMAP412.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dbc8edc7664ac5d9": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "美赛杂志",
+   "name": "UMAP_44-3_SM.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6bf5f3620691ba19": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "美赛杂志",
+   "name": "UMAP_44-4.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5b8afcfb0e0542a9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2024",
+   "subdir": "2024数维杯国际赛",
+   "name": "2024_数维杯_C题_题目_英文.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6dbe3cc9a96274e8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2024",
+   "subdir": "2024数维杯国际赛",
+   "name": "Attachment_1.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_958ac0ebad8e553a": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2024",
+   "subdir": "2024数维杯国际赛",
+   "name": "2024_数维杯_C题_参赛论文_2024111431582.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3fe9ee3306cbc514": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2024数维杯国际赛",
+   "name": "Space-Time_Reference_Systems_Chapter_6.1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b2ffa296a04e613": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2024",
+   "subdir": "2024数维杯国际赛",
+   "name": "2024_数维杯_C题_题目_中文.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_98896b9da2c33c49": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "2024",
+   "subdir": "2024数维杯国际赛",
+   "name": "Our_work.eddx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6ccf257bbdee1b5e": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "2024",
+   "subdir": "2024数维杯国际赛",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0490fb8695d7a64e": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "2024",
+   "subdir": "2024数维杯国际赛",
+   "name": "prompt.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d292c8f469613c68": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2024",
+   "subdir": "2024数维杯国际赛",
+   "name": "q1V2_2.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5feb42f14df40d3a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2024",
+   "subdir": "2024数维杯国际赛",
+   "name": "q2V6_final.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_511d8108d9233bad": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2024",
+   "subdir": "2024数维杯国际赛",
+   "name": "q3V6_final.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a36b43a1e01940b9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "2024",
+   "subdir": "2024数维杯国际赛",
+   "name": "q4V4_3_final.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_adb930dea921acff": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "其他",
+   "year": "2024",
+   "subdir": "",
+   "name": "2024_美赛_B题_参赛论文_2418161.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_087158c0359cfeb9": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2dc30569074f8841": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_99ab0e27d5d54068": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "CNAME",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_44048c1a6624ac14": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years",
+   "name": "17-新闻-张景.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d80f97555a901702": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years",
+   "name": "17-新闻-张景.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6a69ff22a9d73c1f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years",
+   "name": "18-电子-顾成超.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7abdf0b6e35ee2cd": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0e3f6d2f3fca151c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.001.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f5f4e5b3a86b52ad": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.002.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7e03b81ab8f287ae": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.003.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8914878b50250e1b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.004.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cca9d8f76834bbbd": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.005.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e09e9d47867fcc0f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.006.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b50b5398d2a4c27b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.007.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_36bad370142afb2c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.008.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f0999a16fec8bac0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.009.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_956aa55402753193": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.010.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0593d29dfe0bfb55": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.011.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_37e026dc35a726da": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.012.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2634ec9132c7918c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.013.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_80211308877fb7d5": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.014.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_65ebdd4f5bf0a29c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.015.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1aa5913623f451c4": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.016.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6efeefda3d9deac9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.017.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d39cd5bd0e8d815e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.018.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f7ed2f1166b63d22": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.019.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_35474257b1649050": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.020.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ca7eec004d46415b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.021.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b319f7f355c85c12": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.022.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c2494fe45fb8d89f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years/_media",
+   "name": "17-新闻-张景《大学学习生活课干货分享》.023.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_200896cfb6f1ff95": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Golden-years",
+   "name": "新生入学指导-偏物理类-杨思奇-USTC.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_23daeed309af344a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Preface/_media",
+   "name": "1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_26f61fdbebcff236": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Preface/_media",
+   "name": "2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a8ae9c9adadec7e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Preface/_media",
+   "name": "3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_06e391ea40b2bc26": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Preface/_media",
+   "name": "4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_538cf3be65ac7763": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Preface/_media",
+   "name": "5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_062a62cd4716ff70": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Preface/_media",
+   "name": "6.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_57e5aa60bb97bfd2": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Preface/_media",
+   "name": "7.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_24b4eb1d4bd228d3": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Preface",
+   "name": "about.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c49aeb74697721f0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Preface",
+   "name": "fenxiang.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_02ad51775c38aee9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Preface",
+   "name": "future.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd3e797356feb554": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Preface",
+   "name": "zhixie.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f2dc6cc5ce65af76": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README 老版本20211225.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_09997fe5d5288e55": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README 老版本目录.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_78eb15476833e068": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86b511a280685789": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "_coverpage old.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5355de34e11cdb44": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "_coverpage.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ccd4aaec558fb3be": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "_coverpage夏.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3b328290a058ad5f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "_coverpage春.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c8caad1545d047b7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "_coverpage秋.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_570a8b61fa9fe9a8": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "88x31.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7017fbdbc57f5cf6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "AHU-logo-冬.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0a998a8b754fc6c7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "AHU-logo-夏.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_851d981782788895": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "by-nc-nd.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fff430d65f005759": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "cc.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a5a15f7f2f7ac94c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "icon_ahu.ico",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1f2c50ee0bb3e905": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "icon_ahu虚.ico",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0e698b6e4c536ecb": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "八角楼之阶-春.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4a61336425fa1edb": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "手册二维码链接.PNG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b99868d1c8d9d645": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "经验分享步骤1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fc09fb7963ab15b4": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "经验分享步骤2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_08d8f3441d361abe": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "经验分享步骤3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_48a79e8bfcd1ac82": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "经验分享步骤4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c5c1a91c7a652da2": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "经验分享步骤5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dcfb75b2d1a61d1e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "经验分享步骤6.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fbb1f3af30859a48": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "经验分享步骤7.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c85ff24c7b0285a2": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "经验分享步骤8.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e88b116ca307ffab": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "_media",
+   "name": "经验分享步骤9.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eb27434b44ed00bb": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "_sidebar.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1cb282c93a7a78a0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "contents.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_77b897cf898629ba": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "index.html",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_38c277a1556697f7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "more.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1069471d1671ccaf": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "my404.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2ed5f563b11435e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "不大行的黑暗模式index.html",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_07a5f39ac2e610a6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "从0到1创建安徽大学飞跃手册.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5037fa730d6490cc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/互联网学院",
+   "name": "18-物联网-吴昌广.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a3bdbdcad8ed6a90": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/互联网学院",
+   "name": "18-通信-舒灵杰.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ada73650430ed0f1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/互联网学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_04c3fc6cefe879be": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院",
+   "name": "16-化工-方润凯.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8f6040d5fdd1f69e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院",
+   "name": "16-化工-韩笑.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_25703cb28a675388": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院",
+   "name": "17-化学-封闻窨.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d4e460b47eb677de": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院",
+   "name": "17-化院-暗夜.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2b1dab1c512d370b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院",
+   "name": "17-应化-刘洪平.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c2e7cbf9d19ee879": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院",
+   "name": "17-应化-文豪.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1ce243c484e8e50c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院",
+   "name": "17-新能源-陈炳旭.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bab462ca02a2caa2": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院",
+   "name": "17-高分子-翟容秀.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b18dc8f8731df932": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_58a3a0401491e4bb": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "学位网.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_089e9915e0c90891": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "学位网2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_07c1186015421cad": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "时间段.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e6ed0e2913beb1e9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "时间段2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8bb27fdf4b2ddd3d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "时间段3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e6edea2eed2737b8": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "时间段4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ab7cb7acd153a10c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "研招网.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cfa86325063d0c1f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "研究生院.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c28f290a383b9a9b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "研究生院2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_54ee6e041a3dd4cc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "研究生院3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0bd564f47e8e2789": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "艾宾浩斯.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0520ec27ecc70512": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "艾宾浩斯2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d31f16f05c65b512": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "艾宾浩斯3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bb3f13300ec755a0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "附加1.PNG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc6b13660752b031": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "附加2.PNG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_992ab5139ff4b487": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_015c3281d76701d4": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭10.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7875c6a7a5bd110c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭11.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0f860a7f2689b323": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭12.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_08b19149f2bbb59e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭13.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_26b78415a093f45b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭14.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_95a6f17d19bacb42": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭15.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5b12a33a60dd579c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭16.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5da0e8b3f0eb0926": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭17.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cce85094fb2b29fc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭18.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_643d72292c487ac1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭19.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e96e1949c1606e6f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7606e4c9073013b6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭20.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf1249e2283bcd57": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭21.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5470f2591f07c516": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭22.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_28041ab3e0e73814": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭3.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4333d09ee3ddace4": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭4.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_87f8d87e19857370": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭5.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_61790b4604ca9a54": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭6.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_64dae36ac4706d6d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭7.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7cb5f460b31907c6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭8.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c5a8662f84b00821": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/化学化工学院/_media",
+   "name": "陈炳旭9.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9cf8dc44f8661c14": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/升学就业概述",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_915603940c64d92e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/升学就业概述",
+   "name": "飞跃手册(第二版)--北大未名飞跃重洋版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4747f94ad3e7b6f1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/历史学院",
+   "name": "17-历史-J同学.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_705511765a2d0a92": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/历史学院",
+   "name": "17-历史-王雨婷.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b5d9311a51f77630": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/历史学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_83aafe4294b520f1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/历史学院/_media",
+   "name": "时间安排.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c74f86ad082c0ee4": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/商学院",
+   "name": "17-人力-摸鱼罐头.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5f39ac6203d86381": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/商学院",
+   "name": "17-人力-汤远馨.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_909ef093956e991d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/商学院",
+   "name": "17-人力-许小年.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3822958267ee9b05": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/商学院",
+   "name": "18-工商管理-杨玉.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e31d38e762e76788": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/商学院",
+   "name": "18-物流管理-龙婧.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86dbdd635a633818": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/商学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6181dfa81c362ad1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/商学院/_media",
+   "name": "985.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c786c9dac4c276f5": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/商学院/_media",
+   "name": "保研去向.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_95557f4fa10ba4d6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/商学院/_media",
+   "name": "等级.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9762dd1b8303de38": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/商学院/_media",
+   "name": "龙婧1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7e8ac4af0d9cc689": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/国际商学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_66227eb3ac918656": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/外语学院",
+   "name": "17-英语-方圆.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_691345f324cd202e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/外语学院",
+   "name": "17-英语-汤雨晨.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a4ea191d16211b38": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/外语学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f6de5e80502649ee": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院",
+   "name": "16-数学-苏生.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7d79ec5b66ad6eb0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院",
+   "name": "17-应统-李灿.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ee9ab621dd3d729a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院",
+   "name": "17-应统-程实.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e5f9e5969a4c38e2": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院",
+   "name": "17-金数-余志强.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_51213464220fec17": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院",
+   "name": "17-金数-余志强.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aed4f22b30721f31": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院",
+   "name": "18-信计-陆艾静.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_27dc2bc9c00fb51a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_19c0ea76fb8ba28e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.001.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eb91d51fd76933fd": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.002.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c887ce46f7787d22": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.003.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5b7a2b1829712b9c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.004.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_316bf0045b18bc7b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.005.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_05b1f1ed851f3936": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.006.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1ae95f9033515667": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.007.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f0a493a3777d7466": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.008.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_414f947d95f65319": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.009.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b360bad8f4f3c9ad": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.010.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad89c3ac303ad0e1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.011.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1122f8d99e1a8312": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.012.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d6e15a1378722104": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.013.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e96865175ba8f97a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.014.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2c438ffe6e25caa9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.015.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5d803d5238ec51ab": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.016.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5636e8b6d7e18a52": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.017.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0ee197a37ea7e2e9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.018.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3cd55abbca5ff82a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.019.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c7c60a0d0e9127bf": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.020.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f4c74643280df07c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.021.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0d26c05a7b5cdbfe": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "17-金数-余志强-保研经验分享会.022.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_72893ef8dc607b08": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "一堆书.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f4f9647b3daf4244": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "分数.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9fab91d67a07d7cc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "清单.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e01b9345ae658a27": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/数学科学学院/_media",
+   "name": "考研经验.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_59a9c7e714a88626": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/文典学院",
+   "name": "16-文典理科试验班-张仲毅-数学方向推免小结.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7fd9b2a1ecb5aff8": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/文典学院",
+   "name": "16-文典理科试验班-张仲毅.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_73efe10db21fc3c4": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/文典学院",
+   "name": "17-化学-韩战江.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4f6e05c8c2837c0d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/文典学院",
+   "name": "18-文典微电子-张恒.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_966965d67774e4b7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/文典学院",
+   "name": "18-文典理科试验班-钱志鹏.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_946cd3d1f76421b0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/文典学院",
+   "name": "19-文典理科试验班-祝至永.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8292bc2c8cfd3a50": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/文典学院",
+   "name": "19-文典理科试验班-贾海涛.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2c6b2116c96e226d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/文典学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b8fcf32800cec03": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/文典学院/_media",
+   "name": "张恒1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c8c94c83dd4c482a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/文典学院/_media",
+   "name": "张恒2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_718d0369e7a9bdf9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/文学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_070c3f581f6ca3de": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "15-新闻-童碧君.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9e52e1f8e3b38f96": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "16-广告-何柯昊.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e40a38e012661c74": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "16-广告-何柯昊2.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_90b11ebac6ba142a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "16-广电-Yuri.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_63443e4540354afc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "16-广电-徐升.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_db89aa6ffdbc791f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "16-新闻-野马学姐.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ed6d367cd3c2619": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "16-网媒-陈少宏.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a178f615ea9b814d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-广告-吴思娴.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_66db779ffce3dc8e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-广告-章毓婧.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ba6837766d7d7d41": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-广告-龚绎明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7440e2bbeb9e4469": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-广电-夏婉青.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_904f57ab6f75884c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-广电-小宋学长.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_76a47165e1552cf5": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-广电-小宋学长2.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1946560694d178e5": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-广电-徐启珍.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_46c874a31b12eb07": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-广电-李清晨.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7b152e577ffbd61f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-广电-连叶煖.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_328133ebd3308524": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-广电-阿泽.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4f985c9d2cc97052": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-新闻学-L同学.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0665551cfd8ce294": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-新闻学-郭陶亮.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_17810afab002c2d9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-编辑-张诗苑.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ca84fd16aec0ac9a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "17-网媒-曹时雨.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f0729ddde17b6007": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "18-新闻-Panda.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2deea86cf10892c9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b828178720a2eb97": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7a604e7869d1caa7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1057473a80a9e48f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "3.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_95ef94dd3fd387f7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "4.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3187791c9e4b0361": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "5.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b49f0b30ca32d09a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "6.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc9ed74a9b090cda": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "7.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d56b89950ed7912a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "8.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd10db197dae6c90": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "9.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7fe47f6dbd5f7068": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "91.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2196a7f9991f59fc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "910.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b598e6746fa05839": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "911.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f4dabd583be58b32": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "912.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d7d270d9ec976310": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "92.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_04af8a014ba71c7d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "93.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aec9aceb77666aad": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "94.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd9de169e07c3c32": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "95.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f0fb8db9fa5335d9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "96.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f491d61901a76f9d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "97.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1380fae4b214139e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "98.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2bf5c982d11a39c7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "99.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_54023f50254c2e47": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0983.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d93a8495b180fb27": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0984.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6f1b86441080a228": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0985.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_93f14d9f8d1b6f0f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0986.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2742e4e16bd64b60": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0987.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0cb5aacbbfc088f0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0988.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a07035dc22804ed0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0989.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e53a1f0d24ad4677": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0990.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d3d916a04e766f37": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0991.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86d9ea002a0f6268": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0992.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_47f23be656d54661": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0993.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc876b53d9bf7210": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0994.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a777158ead7b647a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0995.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_34cb77ae6e3578a6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0996.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8a17dc2a619f1e69": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0997.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_67be66decdfba100": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0998.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_457dc80967f0bf81": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_0999.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4d4cdf89bae3af87": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_1001.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a0fdb54a6b20a4bd": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_1002.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9bb3aa3d9d5ed2fd": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "IMG_1003.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc0cc2a1e62bfe49": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "list.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_026d71e8e0b6b3d5": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "二维码.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1964dc78b5e9bcd8": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "厉害.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4f6c5229a1f4ae0e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "回复.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1d3bcd0a1f745f53": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "图1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_84d29b6a32a38a75": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "备忘.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ce10231f7d5efd21": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "干饭.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b3167ad3a1e4dc5e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "排名.PNG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_208e4378418047f4": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "文件分类.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a2884cc44d8bebe8": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "时间点.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bb1cda18176917a5": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "松果碎碎念.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_96ddb72aeebb6f9b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "湖大.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e7d8f66296df7763": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/新闻传播学院/_media",
+   "name": "签证.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af6996a144046467": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/法学院",
+   "name": "17-知产-李海青.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_50fde5004b503e10": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/法学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0c995ca30e87af3b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/物理与光电工程学院",
+   "name": "17-应物-杨洋.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e4d9eeec6c91703": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/物理与光电工程学院",
+   "name": "20-应物-胡未名.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_90730be5ceb7c145": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/物理与光电工程学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_11745032bb58491a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/生命科学学院",
+   "name": "17-生科-何诗曼.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_030b7758e1cef3ca": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/生命科学学院",
+   "name": "17-生科-陈冉.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7c9edf317cca49c6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/生命科学学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6ae003fefbf0a2a6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "15-电子信息工程-马子熠.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8d726c4863bf9509": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "16-电子信息工程-韩凯.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4b14fc3af67c7cff": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-微电子科学与工程-张小凡.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a2afd9dcd54433cd": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-微电子科学与工程-蔡翊健.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1161e7f671f56a22": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-微电子科学与工程-黄安吉.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6c489833bf650b01": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-电子信息工程-余海跃.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1fb5e494c93901ae": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-电子信息工程-刘宇桐.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cb8ed2fa10f471d4": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-电子信息工程-杜晓宇.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_45465140ff1fdf7f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-电子信息工程-江浩林.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9acfa301c94caac": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-电子信息工程-胡佳杰.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_041ae7e7cf4b0d95": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-电子信息工程-莫笑海-电院保研.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0014a56af161b8c7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-电子信息工程-莫笑海.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a10859eade9ad01": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-电子信息工程-莫笑海2.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1f1a8364ed187292": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-电子信息工程-韩金陵.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cb18a87d3f88e609": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-通信工程-张荣广.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ade3d902295f2e10": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "17-通信工程-陈锦莎.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f8148d7d297f7df8": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "18-电子-吴仪.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5735b77b9e4e45ef": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "18-电子-尤栖冲.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1705f899674ec80b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "18-电子-张旭政.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d294f539f3faae42": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "18-电子-张龙恩.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_593e202e1795f428": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "18-电子-曾欣.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9d283e04e1e1e16d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "18-电子-李子琛.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aa14b1dea1b6eeb1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "18-电子-燕淼.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3fc590a52d8f6b59": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "18-电子-韩旭.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_74d049fb5b14597d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "18-电子-顾成超.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1176a719fcfcea36": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "18-通信-吴康.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_72ab7d192266427d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "18-通信-赵文涛.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7d291b5f25a74e7b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "18-通信-陆梦雅.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0049d81f166d0168": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "19-电子-宋佳星.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a138677b38110950": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "19-电子-徐萍.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_149b8ee453acc70d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "19-电子-朱高翔.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2a121e1b07f651f7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "19-电子-田正光.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_09b1369cbb8958fc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "19-电子-罗红林.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_144a41241fa19a87": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "19-电子-陈超旭.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fb9a6f7e80bdc36b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "19-通信-吕聚良.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_69c92fb01342921b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "19-通信-孙陶然.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e2f72ce68f573ae7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "20-电子-李尉.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_63b77eae246ded06": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "21-电子-孙庭伟.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_35987c89ade324ca": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "21-电子-潘文瑞.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_153e96d2bfde184f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "21-电子-苏国泰.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_14cd172e4a00b455": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9bcc9b8e44980dca": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "clip_image002.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c317a3b665b0d0ed": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "clip_image004.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_be79fc79d925aaec": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "image-20210127154032166.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_79750999e883da79": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "image-20210127154922817.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4920606b8475b72f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "image-20210127154938430.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ef25130517124e57": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "书1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a64a50e308488d9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "书2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f8f2cfcb16f09199": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "华南理工.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_786e391c9d02eb34": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "安详.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e2b9ee1c23db0e10": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "录取结果.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_97913832c73a7c75": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "李子琛1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_39de3f6487f12147": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "菜.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b5c6b1a29817453e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "陆梦雅1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_980363ef7560552c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "陆梦雅2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_635043a9abdf44c0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院/_media",
+   "name": "面试题.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2bcac9db85d2a870": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电子信息工程学院",
+   "name": "中国科学技术大学信息科学技术学院实验室介绍和招生要求.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9f0b9ea98f4e65af": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电气工程与自动化学院",
+   "name": "16-自动化-王冀.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d3fb599338d9b006": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电气工程与自动化学院",
+   "name": "17-机械-姜伟.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_01f127731a33003e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电气工程与自动化学院",
+   "name": "17-机械-荣华锐.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0d565d0a53c653a1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电气工程与自动化学院",
+   "name": "17-机械-钱程辉.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1a0cd9c858bff890": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电气工程与自动化学院",
+   "name": "17-电气-段世杰.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8c8373dc69822dbc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电气工程与自动化学院",
+   "name": "18-机械-陈宇.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_28beaab94e898284": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电气工程与自动化学院",
+   "name": "18-电气工程及其自动化-尚永辉.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7532923394f7b975": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电气工程与自动化学院",
+   "name": "18-自动化-朱星辰.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ebd8a3d24f798553": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/电气工程与自动化学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_612227fb825110b0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/社会与政治学院",
+   "name": "17-国关-何蜜.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6e9caf68ff576a7b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/社会与政治学院",
+   "name": "17-国关-刘菁菁.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_811e38126d8f64dd": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/社会与政治学院",
+   "name": "17-社工-梁裕珠.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6fd0a1392808aa34": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/社会与政治学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ef675b182bea9496": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/经济学院",
+   "name": "17-国贸-张思敏.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_18df273aa22c4af8": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/经济学院",
+   "name": "17-经济-谷梦雨.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d09dad406160c68c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/经济学院",
+   "name": "17-经院-G同学.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c91fc00265fa704b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/经济学院",
+   "name": "22-经济-刘亚鹏.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e07162cb0ca557fd": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/经济学院",
+   "name": "IMG_7200.JPG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d98af6d18df2afff": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/经济学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6d6e9ca838751081": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业",
+   "name": "经验分享模板-保研.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8df8295c7ecd2596": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业",
+   "name": "经验分享模板-其他.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a940d515163b49ca": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业",
+   "name": "经验分享模板-就业.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6b28bb951e5c816b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业",
+   "name": "经验分享模板-留学.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_419f941d8191a953": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业",
+   "name": "经验分享模板-考研.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_828f90079cd1e36d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/艺术学院",
+   "name": "16-艺院-王欣.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e7bf0537ac4efc75": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/艺术学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e7d46ac10b810414": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/计算机科学与技术学院",
+   "name": "16-软工-徐奕.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3e770e1e0f9da303": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/计算机科学与技术学院",
+   "name": "17-计科-郭云.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ff99a106a46da5a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/计算机科学与技术学院",
+   "name": "17-软工-杨子坤.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_38059eea82b1c051": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/计算机科学与技术学院",
+   "name": "17-软工-罗先林.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1e0d4016dffc14e9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/计算机科学与技术学院",
+   "name": "17-软工-魏凡漪.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8fe6b0d8b4ec1ca3": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/计算机科学与技术学院",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cea066b35ae597a6": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/计算机科学与技术学院/_media",
+   "name": "录取.PNG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2bf9baf0409576d0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/计算机科学与技术学院/_media",
+   "name": "数学辅导书.PNG",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_76b5b40778997301": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "升学就业/计算机科学与技术学院",
+   "name": "zhihei2000.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_450b23b9b06d50e8": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/其他",
+   "name": "16-文典理科试验班-张仲毅.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2fd2cc71b6fc7c1": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/其他",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac5cbf0067cf5740": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/日常学习",
+   "name": "17-电子-余海跃.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f691f014be05cd67": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/日常学习",
+   "name": "17-电子-胡佳杰.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b1a92d5e8b5a44b3": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/日常学习",
+   "name": "18-新闻-涂馨雨.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_54b03eb5a2281746": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/日常学习",
+   "name": "18-新闻-谢婉琳.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6111dfeebb5d22d7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/日常学习",
+   "name": "18-网媒-疏童.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0783ac63d6ee507d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/日常学习",
+   "name": "19-新闻-王学勤.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0960489ee9ea3218": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/日常学习",
+   "name": "19-网媒-尹升志.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_300d46094cf52e7d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/日常学习",
+   "name": "19-网媒-祝旭冉.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0bc8e449c47c5519": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/日常学习",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2769ee03ccfe6858": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/日常学习/_media",
+   "name": "高数学习.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_13658111ab9a56fd": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛",
+   "name": "17-新能源-陈炳旭.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f302f78bd231b128": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛",
+   "name": "18-广告-吴亚颖.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8661c08cad3b7fb0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2c1d0af0a49dce8f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "二等奖.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c467b8a79966074f": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "图片1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6fc38a52c4f5f25d": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "图片10.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d8fdb296396cf906": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "图片11.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8b6884051b8d4f81": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "图片12.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b8b5fccf15a04565": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "图片13.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_679994c27a068261": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "图片2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2141f91815711e69": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "图片3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1edda5e463890a24": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "图片4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d0f341e372da46cf": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "图片6.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_78ab383372b38662": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "图片7.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c58a4c26f5c0c2a9": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "图片8.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_49bb6ffaae8e3f35": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "图片9.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_639986b1efe70135": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/比赛/_media",
+   "name": "特等奖.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_732a69949e8fbe4e": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大学学习/科研",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_696b6ee73c55f8aa": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "如何使用GitHub进行经验分享.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b8b21562cc12713c": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "安大校友谈",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0baa4ca7e89437bc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "安大飞跃手册.webloc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3151109895371865": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "本Wiki创建者的一点故事.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_887551ee8e56fc0b": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "上海交通大学学生生存手册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  }
+ }
+}

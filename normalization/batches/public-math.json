@@ -1,0 +1,7070 @@
+{
+ "batch": "public-math",
+ "notes": "公共课数学批次：高等数学A 并入高等数学、概率论A 并入概率论与数理统计；高数(一)/(二)、高数A1/A2、上/下册统一映射至 volume；同一考试不同副本用 dedupe_key 分组，高度确定重复副本标 duplicate_of。",
+ "course_map": {
+  "公共课/高等数学|高等数学A": "高等数学",
+  "公共课/概率论与数理统计|概率论A": "概率论与数理统计"
+ },
+ "materials": {
+  "m_29d94b5adcd32927": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "线代A_2023-2024-1_考核范围.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9ac6d286ee183ceb": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6a63db5eb9f9a80b": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "一个不错的GitHub线代仓库.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e55da6530c570473": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "二次型和矩阵合同_博客园.html",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fe658a8b14444f92": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "如何形象地理解矩阵的相似与合同_知乎.html",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1a6ad50e79494054": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "线代练习册_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2dbad01d295dbae": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "线性代数的几何意义.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c02b118c5d0ecdaa": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_97f96908b13b0a48": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_00c1360ab19f29a5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_线代A_B卷_试卷.pdf",
+   "dedupe_key": "线代A|2020-2021|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_399bfa747678add0": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_线代A_B卷_答案.pdf",
+   "dedupe_key": "线代A|2020-2021|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0c2ed1380dde4cff": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_线代B_A卷_试卷.pdf",
+   "dedupe_key": "线代B|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1cd9597587926326": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_线代B_A卷_答案.pdf",
+   "dedupe_key": "线代B|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_76e6dfbadce870a1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_线代B_A卷_试卷.pdf",
+   "dedupe_key": "线代B|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3e30abc1805b5196": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_线代B_A卷_答案.pdf",
+   "dedupe_key": "线代B|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_168d815b60be9e5e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_线代A_A卷_试卷.docx",
+   "dedupe_key": "线代A|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fd177fd7b6de5fc5": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_线代A_A卷_答案.docx",
+   "dedupe_key": "线代A|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_23e1215216f3f61a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_线代A_A卷_试卷.docx",
+   "dedupe_key": "线代A|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_62f1efb1434e70b8": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_线代A_A卷_答案.docx",
+   "dedupe_key": "线代A|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a182f3da2e7fde2c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_线代A_A卷_试卷.docx",
+   "dedupe_key": "线代A|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7e5b3716bb643808": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_线代A_A卷_答案.docx",
+   "dedupe_key": "线代A|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5bd08a8565c82991": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_线代A_试卷及答案.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af405f14d2bc34cb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期末_线代A_试卷及答案.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1c9d5208a52195d2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_期末_线代A_试卷及答案.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c491ff60ae21d288": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_线代A_试卷.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5eacd3d9819711dc": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "线代A_期中试卷及答案_2020-2022.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fd43ff63ad0f5261": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "线代A_期末试卷及答案_2020-2022.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86ab3d38bb8af7c9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期中_线代A_试卷.pdf",
+   "dedupe_key": "线代A|2017-2018|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_3982c4ad2b3630b3": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期中_线代A_答案.pdf",
+   "dedupe_key": "线代A|2017-2018|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_7dce76972d7a0eba": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_线代A_试卷.pdf",
+   "dedupe_key": "线代A|2019-2020|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_f267399b30e0329b": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_线代A_答案.pdf",
+   "dedupe_key": "线代A|2019-2020|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_e14e48a555703077": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_线代A_答案.pdf",
+   "dedupe_key": "线代A|2019-2020|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_93a227baaefe9c5a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期中_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2020-2021|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_4d02dbbb90a148e9": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期中_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2020-2021|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_8ba08bf2546f0eb8": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2021-2022|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_9725ab7803f00c85": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2021-2022|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_12e68d1673144f45": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_线代A_试卷.pdf",
+   "dedupe_key": "线代A|2021-2022|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_492d8f51d718c1ce": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_线代A_答案.pdf",
+   "dedupe_key": "线代A|2021-2022|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_177efb676441cd00": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_线代A_试卷.pdf",
+   "dedupe_key": "线代A|2022-2023|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_fd4e575f944ff466": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_线代A_答案.pdf",
+   "dedupe_key": "线代A|2022-2023|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_88f0185fecf337e8": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期中_线代A_试卷.pdf",
+   "dedupe_key": "线代A|2022-2023|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_26bb6ad9ec8cc3e5": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期中_线代A_答案.pdf",
+   "dedupe_key": "线代A|2022-2023|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_967eef3d52908191": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_线代A_试卷.pdf",
+   "dedupe_key": "线代A|2023-2024|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_e4cf1fcb9ee03210": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_线代A_答案.pdf",
+   "dedupe_key": "线代A|2023-2024|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_1eeb12dc394b2ebf": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期中_线代A_试卷.pdf",
+   "dedupe_key": "线代A|2023-2024|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_b98b3f5e55294ef9": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期中_线代A_答案.pdf",
+   "dedupe_key": "线代A|2023-2024|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_470421182af67bba": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期中_线代A_答案.pdf",
+   "dedupe_key": "线代A|2023-2024|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_47ac3d29d2fc5713": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_线代A_试卷.pdf",
+   "dedupe_key": "线代A|2024-2025|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_2cb2ee940bc64675": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_线代A_答案.pdf",
+   "dedupe_key": "线代A|2024-2025|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_c903fd918b7ad2b2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第一学期_期末_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_825ff2478613ed2c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第一学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f347bb7d5318a48e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期末_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2016-2017|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5241dadc1021a031": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2016-2017|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_01fbc2e886c07550": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7a9d50af7dab413d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_55c8cc30df02d590": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c8ba922a0fc186f6": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_线代A_B卷_答案.pdf",
+   "dedupe_key": "线代A|2019-2020|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_5b170b72b5dbc576": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d75a52994d032350": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b5f884038b425b78": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_模拟_线代B_卷一_试卷.pdf",
+   "dedupe_key": "线代B|2019-2020|第二学期|模拟|卷一",
+   "duplicate_of": ""
+  },
+  "m_2afcb0bcd82c16e9": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_模拟_线代B_卷一_答案.pdf",
+   "dedupe_key": "线代B|2019-2020|第二学期|模拟|卷一",
+   "duplicate_of": ""
+  },
+  "m_672fce863c4e0045": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_模拟_线代B_卷二_试卷.pdf",
+   "dedupe_key": "线代B|2019-2020|第二学期|模拟|卷二",
+   "duplicate_of": ""
+  },
+  "m_642b1d6be88fc48d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_模拟_线代B_卷二_答案.pdf",
+   "dedupe_key": "线代B|2019-2020|第二学期|模拟|卷二",
+   "duplicate_of": ""
+  },
+  "m_66881823f9c59cb5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4c9ff35c2757a934": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5bb698794ea71332": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f163c55cbb666320": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_987d52600acba947": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e7740ce96a903d61": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5ecaa2f0b76759d2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3d549b30d592210c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_aed6726968e61d29": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_04f2d87933f1b143": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b786120ad01c1028": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_线代A_B卷_试卷及答案.pdf",
+   "dedupe_key": "线代A|2022-2023|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_a4ee1dbda96ddb28": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_线代A_C卷_试卷及答案.pdf",
+   "dedupe_key": "线代A|2022-2023|第二学期|期末|C卷",
+   "duplicate_of": ""
+  },
+  "m_c9c64bab989b0e44": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7ab87bd0ab7a5a92": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_32532345a2ef7074": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_线代A_模拟题一_试卷.pdf",
+   "dedupe_key": "线代A|2023-2024|第一学期|模拟|模拟题一",
+   "duplicate_of": ""
+  },
+  "m_1b2d60ee10138a10": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_线代A_模拟题一_答案.pdf",
+   "dedupe_key": "线代A|2023-2024|第一学期|模拟|模拟题一",
+   "duplicate_of": ""
+  },
+  "m_aa3dd5d319cecf80": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_线代A_模拟题二_试卷.pdf",
+   "dedupe_key": "线代A|2023-2024|第一学期|模拟|模拟题二",
+   "duplicate_of": ""
+  },
+  "m_f4e5a434e1caad81": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_线代A_模拟题二_答案.pdf",
+   "dedupe_key": "线代A|2023-2024|第一学期|模拟|模拟题二",
+   "duplicate_of": ""
+  },
+  "m_a9d0574ee3d9e952": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_线代A_A卷_试卷.pdf",
+   "dedupe_key": "线代A|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_def898a3122cd809": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_线代A_A卷_答案.pdf",
+   "dedupe_key": "线代A|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_457b1e9b4e0108ae": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "期末_线代A_互联网学院_试卷.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_746fb977ce7f7856": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论资料说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_442042fdd13d91e2": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README_1.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a4efea4fd7d1433a": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README_2.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c3fd4fddca0cf560": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论与数理统计A_作业题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e7d2042a47c50eb": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率统计习题解答_安大版理科教材.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b35b2fbcbf25d7db": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论习题册答案_第1-3章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_438f4c2f8c3f3e18": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论习题册答案_第4-6章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_54f57999d4e15ceb": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论与数理统计A_期中考试范围.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e641e8671e8865cd": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论与数理统计A_知识点.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6c8d27f2ab56c23c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "简明概率论讲义_安徽大学_2022.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_30367ed5d157333b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习01.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b8f060e454a8b144": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习10.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eaac310627b60682": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习11.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12f4e17ab1c67c35": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习12.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_913682aa758707a5": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习13.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ffdcdec59876aa9a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习14.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0e0389c76cc2102a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习15.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad1db0c40b33759e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习16.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d147ebddc000b342": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习17.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_275cf7c206eea8e0": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习18.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d177e707f6cde1dc": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习19.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5fc64f13470a1a17": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习02.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_984e0679ef26e1cb": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习20.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3fa0ed5694005b4d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习21.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2b8cd471ed78890": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习22.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_94db492a4768cedf": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习23.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f22affc75827a105": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习24.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6c2cbaa699b64c6a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习25.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8237f534a61a6c15": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习26.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c5f7cc1e8aa41899": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习03.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_14c01f17cf8867e6": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习04.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b75609786ba4440f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习05.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bea27f47e4633e95": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习06.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ca9e4e5b956f6ea2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习07.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd43f96af3916d6d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习08.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b323f1b5ea6f0e2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概A复习09.heic",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c85bfca428086524": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "关于显著性检验_基础篇_博客园.html",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5f9e66cdd7fdc416": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "如何理解95%置信区间_知乎.html",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc1e03b3cb28907a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "统计学基础_点估计和区间估计_知乎.html",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6292245b5f050509": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "统计学里频率学派与贝叶斯学派的区别和在机器学习中的应用_知乎.html",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fa998b4db73d857d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "贝叶斯学派与频率学派有何不同_知乎.html",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_281bc087ff6f28b9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "频率学派与贝叶斯学派_先验分布与后验分布_MLE和MAP_博客园.html",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5ecebff76082db88": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第6章_数理统计的基本概念_第1节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a0ceb60cff3aa8cd": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第6章_数理统计的基本概念_第2节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_59effa8c04c22a84": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第6章_数理统计的基本概念_第3节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_403eeb50a2cbd776": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第7章_参数估计_第1节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fdd818f945711986": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第7章_参数估计_第2节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e68a9a7c5af57ba5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第7章_参数估计_第3节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eac428dbfe31b18b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第5章_大数定律与中心极限定理_第1节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4f0463f15c972f35": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第5章_大数定律与中心极限定理_第2节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e59c4dcf65a6e311": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第3章_多维随机变量及其分布_第2节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_46b9a476a1fed71c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第3章_多维随机变量及其分布_第3节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6f05408ba8130be8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第3章_多维随机变量及其分布_第4节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fe8609785c6912c7": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第4章_随机变量的数字特征_第1节_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6bfa25d52ef2daff": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第4章_随机变量的数字特征_第2节1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5bfe3f80d69bdb8a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第4章_随机变量的数字特征_第2节2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4785b257e6380b68": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter1_Describing_Data_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4e00b64959a7fdf1": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter2_Probability_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8223431fad5aa435": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter3_Discrete_Distributions_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2d5c03a14b0280d5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter4_Continuous_Distributions_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a4a9c87a73866940": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter5_Multiple_Random_Variables_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8074420c01b373c4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter6_Sampling_Distributions_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_792287b79b7ca330": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter7_Point_Estimation_and_Testing_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cff0cb91e689cdd9": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter8_Inferences_Based_on_One_Sample_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_284f66e573a37023": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter9_Inferences_Based_on_Two_Samples-revised_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_71c98da3cc770db5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第0章_课程介绍_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2bd5629f3b88011": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第1章_随机事件及其概率_1.1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0ffb4e0c1aef3768": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第1章_随机事件及其概率_1.2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_572f90b3c8874a45": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第1章_随机事件及其概率_1.3_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_794a54a8345bc910": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第1章_随机事件及其概率_1.4_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_24c5c1c9eecf67a2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_随机变量及其分布_2.1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_91ff922416307f2a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_随机变量及其分布_2.2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f11ec0b87813be30": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_随机变量及其分布_2.3_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6672711a9f787d3b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_随机变量及其分布_2.4_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e8ff83d980d1c035": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_随机变量及其分布_2.5_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ea329210ab2ac070": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_随机变量及其分布_2.6_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_711deb4a527ec28a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_随机变量及其分布_2.7_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3929686ee14573d8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_随机变量及其分布_2.8_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8f42017103b3acf6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第2章_随机变量及其分布_2.9_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8505529da6f96ee6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter3_NumericalCharacteristicsOfRandomVariables_section1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7dc30b8f60530ecb": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter3_NumericalCharacteristicsOfRandomVariables_section2-1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5d683df24aaa3a1d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter3_NumericalCharacteristicsOfRandomVariables_section2-2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5aa0abada3630319": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter3_NumericalCharacteristicsOfRandomVariables_section3_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b8f1020e86f9f4c2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter3_NumericalCharacteristicsOfRandomVariables_section4_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_750e39a9f3c20656": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter5_Basic_Concepts_of_Statistics_section1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_31022bf5ca17bb51": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter5_Basic_Concepts_of_Statistics_section2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4fd73d985c96b274": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter5_Basic_Concepts_of_Statistics_section3_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f72ec0bcf20da26e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter6_Parameter_estimation_section1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9dbf941a8b0eb82f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter6_Parameter_estimation_section2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dbd4f256adfc3fd6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter6_Parameter_estimation_section3_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8f6a630bc8753d76": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter4_Large_Number_Law_and_Central_Limit_Theorem_section1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_543d282199af5c0e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter4_Large_Number_Law_and_Central_Limit_Theorem_section2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_68022bf37b2e5e3b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter3_Expectation_of_Random_Variables_1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_22931a7fc7eb59c6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter3_Expectation_of_Random_Variables_2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ae407646e8edace0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter3_Expectation_of_Random_Variables_3_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8299a49cf1997b55": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "AMS310_Chapter3_Expectation_of_Random_Variables_incomp_3_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8a29087f2c1528da": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Unit01-9.20.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6a6134f570d249ee": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Unit03_10.20.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_21739a44723f28b5": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Unit05_11.04.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c46c90f6d1cdb0dd": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Unit08_12.08.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_64e91ac0f6d82e26": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter7_Hypothesis_test_section0_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cb1db2ae86463b0b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter7_Hypothesis_test_section1_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_80fb0c5aca5b6aa0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Chapter7_Hypothesis_test_section2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6e07f6ec23f9df95": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_AMS作业1.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4cb7e0abf7ffcdf3": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_AMS作业2_答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ea2658b5e96b72c9": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_AMS作业3.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5b7c5cec23e38d15": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_AMS作业4.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1807eb5f1469c3b6": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_AMS作业5.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_96b26c6ca502e43c": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_AMS作业6.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0f99a2a6dac58c52": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_AMS作业7.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0b17ac4649163c5a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_AMS作业8.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d15e23a64b30512a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_AMS作业9.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2fe6790229a99664": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "8a277f24-ede7-4a7a-abd0-c231207d35bf.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fff982103049e9cc": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_练习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ee39eeabdda9e54a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_作业1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_47ea71bf5ca6b827": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_作业2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9437b62867705d3e": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_作业3.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_273c305a4ce5c9de": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_作业4.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_14c028dffaa4aab4": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_作业5.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_35a765fe676f8ffa": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_作业6.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9e4f53a860e11def": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_作业7.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad57e0d0858fd6da": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_作业8.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d2ecd4b4dd8c797b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第一学期_期末_概A_A卷_试卷.pdf",
+   "dedupe_key": "概A|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a5e209bbacb8a0b2": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第一学期_期末_概A_A卷_答案.pdf",
+   "dedupe_key": "概A|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d284a1f5cbd46256": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第一学期_期末_概B_A卷_试卷.pdf",
+   "dedupe_key": "概B|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0b2e656b1ab5ae56": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第一学期_期末_概B_A卷_答案.pdf",
+   "dedupe_key": "概B|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_01d6b4d88489b797": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期末_概A_A卷_试卷.pdf",
+   "dedupe_key": "概A|2016-2017|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7405ddbc97d014a6": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期末_概A_A卷_答案.pdf",
+   "dedupe_key": "概A|2016-2017|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3965208986f4c632": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期末_概B_A卷_试卷.pdf",
+   "dedupe_key": "概B|2016-2017|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_36f3211842b8e619": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期末_概B_A卷_答案.pdf",
+   "dedupe_key": "概B|2016-2017|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_82d9eb8c665f192b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_概A_A卷_试卷.pdf",
+   "dedupe_key": "概A|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_92f5280b5b7376c1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_概A_A卷_试卷_版本2.pdf",
+   "dedupe_key": "概A|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_13fed3c4c9baa6be": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_概A_A卷_试卷_版本3.pdf",
+   "dedupe_key": "概A|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7eb70257593da06f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_概A_A卷_试卷_空文件.pdf",
+   "dedupe_key": "概A|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_037a0756bfa2d86b": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_概A_A卷_答案.pdf",
+   "dedupe_key": "概A|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0f60673c6a60e403": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_概A_A卷_试卷及答案.pdf",
+   "dedupe_key": "概A|2019-2020|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_7057c13122a26fb3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_概A_A卷_试卷.pdf",
+   "dedupe_key": "概A|2019-2020|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_c00dda64b6fd8c3e": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_概A_A卷_答案.pdf",
+   "dedupe_key": "概A|2019-2020|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_ad4d96024438ddb1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_概A_A卷_试卷_版本2.pdf",
+   "dedupe_key": "概A|2019-2020|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_32cb1b965691cf51": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_概A_A卷_答案_版本2.pdf",
+   "dedupe_key": "概A|2019-2020|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_872318d914ab97a9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_概A_A卷_试卷.pdf",
+   "dedupe_key": "概A|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_759d344c2cc1fd96": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_概A_A卷_答案.pdf",
+   "dedupe_key": "概A|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_cdda15ac26f0786b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_概A_A卷_试卷及答案.pdf",
+   "dedupe_key": "概A|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6579856331273483": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期中_概A_试卷.pdf",
+   "dedupe_key": "概A|2020-2021|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_84be8304e6411d51": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期中_概A_答案.pdf",
+   "dedupe_key": "概A|2020-2021|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_20eedeb8f1d8b589": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_概A_A卷_试卷.pdf",
+   "dedupe_key": "概A|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_505491df68f3f9d9": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_概A_A卷_答案.pdf",
+   "dedupe_key": "概A|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_89aec85ee9baed11": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_概A_A卷_试卷_版本2.pdf",
+   "dedupe_key": "概A|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e0e377d8c5453723": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_概A_试卷.pdf",
+   "dedupe_key": "概A|2021-2022|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_3dc5dd50beb0b243": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_概A_答案.pdf",
+   "dedupe_key": "概A|2021-2022|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_064088ae35ff5a2e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_概A_A卷_试卷.pdf",
+   "dedupe_key": "概A|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8ec36cb374286cf7": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_概A_A卷_答案.pdf",
+   "dedupe_key": "概A|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_42c25e183b0aeba5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_概A_A卷_试卷_版本2.pdf",
+   "dedupe_key": "概A|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f200e158b43d3a64": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_概A_A卷_答案_版本2.pdf",
+   "dedupe_key": "概A|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_61f4791df2f044a0": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_概A_A卷_答案.pdf",
+   "dedupe_key": "概A|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": "m_8ec36cb374286cf7"
+  },
+  "m_296694c9c9fee4cf": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_概A_B卷_试卷.pdf",
+   "dedupe_key": "概A|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_3163fb4004918968": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_概A_B卷_答案.pdf",
+   "dedupe_key": "概A|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_8b6c6b31ed7696ea": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_概A_B卷_试卷_版本2.pdf",
+   "dedupe_key": "概A|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_afe3675093374c07": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_概A_试卷.pdf",
+   "dedupe_key": "概A|2022-2023|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_565a935e91b8b2c2": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_概A_答案.pdf",
+   "dedupe_key": "概A|2022-2023|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_3e10b1724fe7dfa2": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_概A_答案.pdf",
+   "dedupe_key": "概A|2022-2023|第一学期|期中|",
+   "duplicate_of": "m_565a935e91b8b2c2"
+  },
+  "m_57a19a1cf06d40f8": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_概A_A卷_试卷.pdf",
+   "dedupe_key": "概A|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3c6466cee3127422": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_概A_A卷_答案.pdf",
+   "dedupe_key": "概A|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d017e57001ea844c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_概A_A卷_答案.pdf",
+   "dedupe_key": "概A|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": "m_3c6466cee3127422"
+  },
+  "m_c58a38625ef392f4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_概A_B卷_试卷.pdf",
+   "dedupe_key": "概A|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_d0baee78bcbf2251": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_概A_B卷_答案.pdf",
+   "dedupe_key": "概A|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_925e257d6faf10b9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_概A_模拟题一_试卷.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|模拟|模拟题一",
+   "duplicate_of": ""
+  },
+  "m_eb7438ec4e8ad58e": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_概A_模拟题一_答案.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|模拟|模拟题一",
+   "duplicate_of": ""
+  },
+  "m_bd8228215fb8a23b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_概A_模拟题一_试卷.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|模拟|模拟题一",
+   "duplicate_of": "m_925e257d6faf10b9"
+  },
+  "m_4280958869ce9fe4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_概A_模拟题二_试卷.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|模拟|模拟题二",
+   "duplicate_of": ""
+  },
+  "m_ca99e89f82b52bd8": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_概A_模拟题二_答案.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|模拟|模拟题二",
+   "duplicate_of": ""
+  },
+  "m_8e895ce5c9afbd30": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_概A_模拟题二_试卷.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|模拟|模拟题二",
+   "duplicate_of": "m_4280958869ce9fe4"
+  },
+  "m_9a4b2b2753202338": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_概A_模拟题二_试卷.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|模拟|模拟题二",
+   "duplicate_of": "m_4280958869ce9fe4"
+  },
+  "m_766a56c13a2c69d1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_概A_试卷.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_eff125ebd3dd1781": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_概A_答案.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_4bffe2bc29520baf": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_概A_A卷_试卷.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_99b44edca37fe0ba": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_概A_A卷_答案.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_01984b24b467c22e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_概A_B卷_试卷.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_328ebfa04c5ace49": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_概A_B卷_试卷_版本2.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_c5b034e5b254e029": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_概A_B卷_答案.pdf",
+   "dedupe_key": "概A|2023-2024|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f5daa8ea6af3bfce": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_概A_试卷.pdf",
+   "dedupe_key": "概A|2024-2025|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_015e76f8d8ff3e5d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_概A_答案.pdf",
+   "dedupe_key": "概A|2024-2025|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_3c4a7e73ab0d60c4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_概A_A卷_试卷.pdf",
+   "dedupe_key": "概A|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f79b13300f307faf": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_概A_A卷_答案.pdf",
+   "dedupe_key": "概A|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_483c69b0200f01e0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_概统_试卷及答案.pdf",
+   "dedupe_key": "概统|2021-2022|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_1d6fa19f1e11b0a2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_概统_试卷.pdf",
+   "dedupe_key": "概统|2022-2023|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_dfcd2edb244233c3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_概统_试卷.pdf",
+   "dedupe_key": "概统|2023-2024|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_639aa09084aae2a0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024",
+   "subdir": "",
+   "name": "2024_期末_AMS310_试卷.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_da5b2c1a82399ae7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "2019-2023_概A_期末_试卷合集.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_be37a9e2678a1ace": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "2020-2023_概A_期中_试卷及答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0ee38e00613a8e41": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "2022-2025_概A_期中_试卷及答案.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d162709367fdc759": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "2022-2025_概A_期末_试卷及答案.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0dffa931455c4792": {
+   "type": "其他",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9efc29e38d4bf6f6": {
+   "type": "其他",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_22be89d8e5dbf0f4": {
+   "type": "笔记与复习",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学_常用公式.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_37010b2a1cf2e8e3": {
+   "type": "笔记与复习",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "韩先君高等数学笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bc8c106bedb424f8": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A1期末真题解析_刘老师手写.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6678bda0a09b9be8": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学_真题汇总.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a50315babbe01db": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2015-2021_高等数学_期末试卷汇编.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_88df5c8098fdb774": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学_习题册题目及答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8dac071aafd90117": {
+   "type": "教材",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数学分析教程_常庚哲_史济怀_下册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86056f894db0aa95": {
+   "type": "教材",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "普林斯顿微积分读本_修订版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3cc2974074a6124c": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "吉米多维奇高等数学习题精选.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5476e0c2db2c3089": {
+   "type": "课件",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_映射与函数_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_50bc6b33e17065d3": {
+   "type": "习题与答案",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学习题册_上册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bd032f14ae25dfa8": {
+   "type": "课件",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_常微分方程_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c73a47780b4b588e": {
+   "type": "教材",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学_同济大学第七版_上册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cdefc8bc5054cc86": {
+   "type": "教材",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学_安徽大学出版社第三版_上册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1db58bff14685ad6": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "微分中值定理_怎样构造辅助函数.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_21b9e66a2b4923ab": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "求数列极限的十五种解法.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9cfd8ee45f0a94df": {
+   "type": "习题与答案",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A1期末复习资料1_参考解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1ef865bd607a3e28": {
+   "type": "习题与答案",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A1期末复习资料1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_19a847410038c5d8": {
+   "type": "习题与答案",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A1期末复习资料2_参考解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ef6787c55c7d6fae": {
+   "type": "习题与答案",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A1期末复习资料2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_64c2f47e482e4b04": {
+   "type": "习题与答案",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A1期末复习资料3_参考解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac4366f529815220": {
+   "type": "习题与答案",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A1期末复习资料3.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d7ca830ffc388c8b": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A1公式大全.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ab54bf339d630102": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A1期末考查范围2022.bmp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_30c6dd3581946a49": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A1考点精简.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5c9c3e94020d098d": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A1期末考查范围2022.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_61851459ee127070": {
+   "type": "习题与答案",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学(上)_数学课本答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cf0afc6c54913b9e": {
+   "type": "经验与攻略",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学_期末注意事项.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_73543e82d64b5aad": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.11.15.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_16e84ed47c182a90": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.11.17_习题.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0b2cee837afb23a3": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.11.17.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7da7ea116f338117": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.11.19.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5d5da7bba2f3f349": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.11.22.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e2606a54caa982b3": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.11.24.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5750d283eafb6d6e": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.11.26.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e4646659d362bbe2": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.11.29_仅题面.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7b28ec7a26bc4972": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.11.3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f08ded0f5041c140": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.11.5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_75b2774b0cbe8908": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.12.1_仅题面.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d56dc1b42a0adc1d": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.12.13.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e78d0cc94c1cd86": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.12.17&12.19.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad55fa9a0a1754b9": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.12.22.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_00898ade805ac147": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.12.7_定积分.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_226b9de093ce68a7": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021.12.8.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f26bfdac2a878767": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_10.1_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_efe0e506c0e12c23": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_10.2_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_949d7cbadb517efa": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_10.3_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a7e1eaa5a2188002": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_10.4_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5087e150d3d339ba": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_10.5_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bd7d0c5b74052a1d": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_10.7_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_48e40e62f66a8107": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_11.1_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_05b0092b47b42660": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_11.2_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dfb144d85b9e6f96": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_11.3_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b630a90b551c26c9": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_11.4_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d426f2803fc97c79": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_12.1_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_75216759dae5acc8": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_12.2_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d71ce65ac43fa768": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_12.3_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e1eb3bfeac7eb925": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_12.4_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d0eaf32126827097": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_12.5_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_08fca8d5018db64b": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_12.6_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_394929b2ce633bfa": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_12.7_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cdd0a519e4182511": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_12.8_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_962d8eab1acffbf8": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_13.1_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1ee3c4da71810952": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_13.2_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_72af448551cd5262": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_13.3_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f05bb50d6506a774": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_13.4_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_02cfdc25a762099e": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_第13章自测题_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a39cb6c718caf706": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_9.2_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9a2958ad3566c375": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_9.3_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e592e5887e60b3d8": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_9.4_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e0b25a38ce256c15": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_第12章自测题_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1a8d6c9270665d8f": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_第9章自测题_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_25e4549d1999e278": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_第11章自测题_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_998d3e62bd0d0ef2": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2练习册_第10章自测题_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_20a73bbc363ef751": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学理工类_下册练习册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d2ecf7427795e10f": {
+   "type": "笔记与复习",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2_复习资料1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a2a01b997c1fd4ed": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2023汤家凤接力经典1800题_解析分册_数学一.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_122c0ae7ad6c695d": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "不定积分不存在的情况.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_03dcb5ced6fc8fc4": {
+   "type": "教材",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "同济版高等数学_附录.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b3c4a04ad3f53f93": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "微分中值定理_怎样构造辅助函数.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c44cf9e5a96a3037": {
+   "type": "习题与答案",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "汤家凤1800题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f77819deaa71ac69": {
+   "type": "习题与答案",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学A一上_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3c1c733d21051640": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2016-2017|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_872cd03e7af97df3": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_5b0afea62969b846": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_00458e1ee58725a9": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2019-2020|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_4a16a35c74b9ae0d": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期中_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_002361b62f4edc49": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_8beefb1486626bed": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_B卷_互联网学院_试卷.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_48b6e6ef9d21768d": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e958c927a62faf19": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高数A1_B卷_试卷.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_20658dd82d4d0acd": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "往年试卷及答案_东华大学_一元微积分A下月考.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2dcafd325a00c591": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_咸鱼班学业水平检测_试卷.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|",
+   "duplicate_of": ""
+  },
+  "m_78767a8e35c2ba1f": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_咸鱼班学业水平检测_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|",
+   "duplicate_of": ""
+  },
+  "m_9b25954ddcaaa02b": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "高数A_期末试卷合集.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d0b107fccfa69298": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期中_高数A2_A卷_填空选择_答案.pdf",
+   "dedupe_key": "高数A2|2017-2018|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_34b152fb66165caa": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期中_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_eb34e52f63db17e7": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期中_高数A2_A卷_填空选择_答案.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_b598637f8e0e6f86": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期中_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2020-2021|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_5d1944263499a5c9": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_f86cf4f0f7d0cc84": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "无穷级数_历年考题节选.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53228f79fd78b416": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_高数A2_A卷_填空选择_试卷.pdf",
+   "dedupe_key": "高数A2|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7d9d95853509a60c": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期末_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2017-2018|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_879248d4eb723166": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_000dd1fd749cc055": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_高数A2B2_A卷_答案.pdf",
+   "dedupe_key": "高数A2B2|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9393c0f286a2ac79": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4935fed0a097f3b9": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d655589367e0be0b": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_eb267e8a9d45e256": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2_2021-2022_期末_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f1591bbfecced397": {
+   "type": "教材",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学_同济大学第七版_上册_习题全解指南.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fecdc2877cbf7084": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期中_高数A2_试卷.pdf",
+   "dedupe_key": "高数A2|2024-2025|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_145f3c6004d52b65": {
+   "type": "教材",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "同济大学高等数学习题全解指南_下册_1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6414b5056e580198": {
+   "type": "教材",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "同济大学高等数学习题全解指南_下册_2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_252e2bc4384a43e5": {
+   "type": "教材",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学_安徽大学出版社第三版_下册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12c15ff98ba8bd95": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "2008-2015_高数A2_期末_试卷及答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4cf8ae54ffd12142": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_高数A2B2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2B2|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_47ba50777cdec276": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期末_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2017-2018|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6cf80903151a38df": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_高数A2_A卷_答案_版本2.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_757d15907e2d9fa8": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高数A2_卷一_答案.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|卷一",
+   "duplicate_of": ""
+  },
+  "m_7bcc34c60f8d018c": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高数A2_卷二_答案.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|卷二",
+   "duplicate_of": ""
+  },
+  "m_8a123d672e115605": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学下册_考试题库.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_27a26e916f180f8a": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "其他",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018年考研数学一真题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_025480578f8d5a88": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "其他",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018年考研数学三真题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d67e5d0b066f70b8": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "其他",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018年考研数学二真题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2074970eea138d59": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "二重积分典型习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ceb0dd758bd8982e": {
+   "type": "笔记与复习",
+   "volume": "通用",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "探析夹逼准则在求极限中的应用.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fc0332c2d5f51163": {
+   "type": "教材",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学解题方法技巧归纳_上册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c47666811daf5d7f": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_14edd9670a379cf3": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d9caa54272fa0627": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_964a7e888222a744": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f31e6b36c1fc746e": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_afb74cb70841d797": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7eda26ec74368a34": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9ba292c2b6bb4bcd": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高数A1_B卷_试卷.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期末|B卷",
+   "duplicate_of": "m_d683753e6c214f04"
+  },
+  "m_d2d33dd1737b51f9": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高数A1_B卷_答案.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期末|B卷",
+   "duplicate_of": "m_f4795ed444217ae6"
+  },
+  "m_db3c97fe911d2e22": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": "m_04f1a394d81b9f87"
+  },
+  "m_37cd0f6184d0cb35": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_353baa489d0379fd": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高数A2_B卷_答案.pdf",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_bdf0327aabac7ba0": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_89344196895c6080": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高数A2_B卷_答案.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_618c7962a57de5e5": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高数A2_A卷_答案_版本2.docx",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c17417bf2adf38be": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高数A2_A卷_试卷_版本2.docx",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_21ad8040b3d8dafc": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_高数A1_A卷_答案.docx",
+   "dedupe_key": "高数A1|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8bdcf93a66670be7": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_高数A1_A卷_试卷.docx",
+   "dedupe_key": "高数A1|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d4623337e72e79f3": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_高数A1_A卷_试卷_版本2.docx",
+   "dedupe_key": "高数A1|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ce7bb032dbf02d2b": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_高数A1_A卷_答案_版本2.docx",
+   "dedupe_key": "高数A1|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7cd19f0ae01924b4": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_高数A2_A卷_试卷_版本2.docx",
+   "dedupe_key": "高数A2|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_bb4319520682b320": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_高数A2_A卷_答案_版本2.doc",
+   "dedupe_key": "高数A2|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_da537f18ffb56b31": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2023-2024|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b1cc3302a4ac8147": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_高数A2_B卷_答案.pdf",
+   "dedupe_key": "高数A2|2023-2024|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_dc56ce1b190f7dd8": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_高数A1_A卷_试卷_版本2.docx",
+   "dedupe_key": "高数A1|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_16246f9e0df20666": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_高数A1_A卷_答案_版本2.docx",
+   "dedupe_key": "高数A1|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_30dd15e82ecad9c1": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b5133e4c5420baef": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_bb6df9cc6e01c1e1": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_eb6e9f82407ab4d7": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_239e2f084d9e9e9d": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5afacaee6fdaa945": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_75b3b71318c93a93": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_94483782bdce1e75": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期中_高数A2_试卷.pdf",
+   "dedupe_key": "高数A2|2023-2024|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_68c02e0cb359f569": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期中_高数A2_试卷.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_4569ea4b0a33f879": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高数A2_A卷_试卷.docx",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8e642fd0d70e92f6": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高数A2_A卷_答案.docx",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_18e0c7b33a45fa96": {
+   "type": "笔记与复习",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "论数学归纳法的严谨性和许多同学对数学归纳法的误解.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b4ec0191bfd5c0e8": {
+   "type": "其他",
+   "volume": "上册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学理工类_上册_勘误.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_222d85cb1716e563": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "安徽大学高等数学理工类下册练习册_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_69081723ccf7b64f": {
+   "type": "笔记与复习",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "王晗宇重积分笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2e76dfdb6b2b1d16": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A2习题册_答案_老版有水印.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3002c0d4620e5f24": {
+   "type": "习题与答案",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等数学理工类_下册练习册_老版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7728d522c058e5ff": {
+   "type": "其他",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高数A二_期中资料说明.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c64e538388d81e4b": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_f4183f1311779948": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_fcef04377e8ef023": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期中_高数A1_答案.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_d913b8ca45b14346": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d2cb70c4e67762a9": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_高数A1B1_A卷_答案.pdf",
+   "dedupe_key": "高数A1B1|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_36c640f6a4ae1a1d": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_高数A1B1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1B1|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_678f1be754a2e0c9": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_高数A1B1_A卷_答案.pdf",
+   "dedupe_key": "高数A1B1|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c0062c4359ed664b": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_高数A1B1_B卷_试卷.pdf",
+   "dedupe_key": "高数A1B1|2016-2017|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_38941ec4af510c19": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_高数A1B1_B卷_答案.pdf",
+   "dedupe_key": "高数A1B1|2016-2017|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_dd4a51dfefadf286": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2c85cdbb0cf3d7f9": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_A卷_试卷.docx",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0716a56381972dea": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_高数A3_A卷_试卷.pdf",
+   "dedupe_key": "高数A3|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8d448555f28d79c2": {
+   "type": "答案与解析",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_高数A3_A卷_答案.pdf",
+   "dedupe_key": "高数A3|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_101e844b981ccd14": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_高数A3_A卷_试卷.pdf",
+   "dedupe_key": "高数A3|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_04d88eca03991f23": {
+   "type": "答案与解析",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_高数A3_A卷_答案.pdf",
+   "dedupe_key": "高数A3|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_60c87cef7afcedbd": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_高数A3_B卷_试卷.pdf",
+   "dedupe_key": "高数A3|2010-2011|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_59349336cdb26fa0": {
+   "type": "答案与解析",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_高数A3_B卷_答案.pdf",
+   "dedupe_key": "高数A3|2010-2011|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_bfa68f57c70e0f8c": {
+   "type": "答案与解析",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高数A3_B卷_答案.docx",
+   "dedupe_key": "高数A3|2017-2018|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b0124e4d368eef8b": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高数A3B3_B卷_试卷.doc",
+   "dedupe_key": "高数A3B3|2017-2018|第一学期|期末|A3B3|B卷",
+   "duplicate_of": ""
+  },
+  "m_6c6107b56923ab92": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_高数B3_A卷_试卷.pdf",
+   "dedupe_key": "高数B3|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9b77f619c22597ac": {
+   "type": "答案与解析",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_高数B3_A卷_答案.pdf",
+   "dedupe_key": "高数B3|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_09373ea13b6de1c8": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_高数B3_A卷_试卷.pdf",
+   "dedupe_key": "高数B3|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a4b5c0c97496c677": {
+   "type": "答案与解析",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_高数B3_A卷_答案.pdf",
+   "dedupe_key": "高数B3|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_51eb83dc10ffb477": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_高数B3_B卷_试卷.pdf",
+   "dedupe_key": "高数B3|2010-2011|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_8abd53c4e2454e2f": {
+   "type": "答案与解析",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_高数B3_B卷_答案.pdf",
+   "dedupe_key": "高数B3|2010-2011|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b2a7b3f6dec6a2eb": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_高数C1_A卷_试卷.pdf",
+   "dedupe_key": "高数C1|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5dda545f3f01ca8b": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_高数C1_A卷_答案.pdf",
+   "dedupe_key": "高数C1|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_47f13f3c2b5ae9e2": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_高数C1_A卷_试卷.pdf",
+   "dedupe_key": "高数C1|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_74f9effd15ccc8c9": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_高数C1_A卷_答案.pdf",
+   "dedupe_key": "高数C1|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e78a9917310e5d7d": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_高数C1_B卷_试卷.pdf",
+   "dedupe_key": "高数C1|2010-2011|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_65666fc85d3ebcc8": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_高数C1_B卷_答案.pdf",
+   "dedupe_key": "高数C1|2010-2011|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0ecb64a9f91bf5d0": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_高数C3_A卷_试卷.pdf",
+   "dedupe_key": "高数C3|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1420d70e629eb435": {
+   "type": "答案与解析",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_高数C3_A卷_答案.pdf",
+   "dedupe_key": "高数C3|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d4a26332b394542e": {
+   "type": "答案与解析",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_高数C3_A卷_答案.pdf",
+   "dedupe_key": "高数C3|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_21ecf88e4737d07b": {
+   "type": "试卷",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_高数C3_B卷_试卷.pdf",
+   "dedupe_key": "高数C3|2010-2011|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_a87d20738dec3552": {
+   "type": "答案与解析",
+   "volume": "通用",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_高数C3_B卷_答案.pdf",
+   "dedupe_key": "高数C3|2010-2011|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_e9caa84dd8c63217": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第二学期_期末_高数C2_A卷_试卷.pdf",
+   "dedupe_key": "高数C2|2008-2009|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f5d84255ac4ed1b9": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第二学期_期末_高数C2_A卷_答案.pdf",
+   "dedupe_key": "高数C2|2008-2009|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e719c37d7b2ef139": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第二学期_期末_高数C2_A卷_试卷.pdf",
+   "dedupe_key": "高数C2|2009-2010|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ab8d238159f28178": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第二学期_期末_高数C2_A卷_答案.pdf",
+   "dedupe_key": "高数C2|2009-2010|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d5dd5677f4ec88d0": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_高数C2_A卷_试卷.pdf",
+   "dedupe_key": "高数C2|2010-2011|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7837a5252bab9d27": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_高数C2_A卷_答案.pdf",
+   "dedupe_key": "高数C2|2010-2011|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b8a3c73f6dbd1b3c": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期中_高数A1_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2016-2017|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_56c399fffb7e693d": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期中_高数A1_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_7600661fd2d8616d": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期中_高数A1_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_4f8ab445c36dd961": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_高数A1_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2019-2020|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_fdacf1a26cd7cb66": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期中_高数A1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_35d63fbe9f05f2f8": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_高数A1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_54a1f5b0405a99ed": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_高数A1_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_64b9261ea737bb0b": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_高数A1_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_f865182a2bdbd9d1": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_高数A1_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2024-2025|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_0cdf056a98761dd9": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_第一学期_期中_高数A1_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2025-2026|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_b3981e83858d18dc": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_高数A1B1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1B1|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3a8fbcd7bf097c9c": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_高数A1B1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1B1|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5cdcb21b3e533d06": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_高数A1B1_B卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1B1|2010-2011|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_1595dbbc02992a25": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_高数A1B1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1B1|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fc04a76675c8e6ad": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第一学期_期末_高数A1B1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1B1|2012-2013|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e3789b75d4ed387d": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第一学期_期末_高数A1B1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1B1|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_11a2d91ced818dd6": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期末_高数A1B1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1B1|2016-2017|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b50328cb795cd4ae": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_高数A1B1_B卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1B1|2016-2017|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_ed1662151cd59d62": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高数A1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2ea96e809975cd5a": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高数A1_B卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_defb7b06dfb95510": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f206e7029f822f21": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_B卷_互联网学院备用_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|B卷互联网学院",
+   "duplicate_of": ""
+  },
+  "m_cfc08be14fb2841a": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_B卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_38dcd0f40b953287": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_高数A1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_484d26ee674f20cc": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高数A1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6bb76802c916a21d": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高数A1_B卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0b37e4d2bcf54277": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高数A1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b8f554fb14ff89f4": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_高数A1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b1a02d15b53fb79c": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_高数A1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4ea7a02a4d9720a1": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_高数A1_卷一_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|模拟|卷一",
+   "duplicate_of": ""
+  },
+  "m_2aee2312d87ef253": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_高数A1_卷二_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|模拟|卷二",
+   "duplicate_of": ""
+  },
+  "m_143468cb117d74cf": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_高数A1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fdf005c50e206d6e": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_高数A1_B卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2024-2025|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_bb61ba6d23401679": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期中_高数A2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2017-2018|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_9a9dea8c00165c1f": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期中_高数A2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_918f98356c1df52d": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期中_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2020-2021|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_e8987bd54a379921": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_高数A2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_5dc2e49c4092619c": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期中_高数A2_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_f95e3609b515e982": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期中_高数A2_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2023-2024|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_60529898bbbc1920": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期中_高数A2_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2024-2025|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_07a9bcbf3b9b048d": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_第二学期_期中_高数A2_试卷.pdf",
+   "dedupe_key": "高数A2|2025-2026|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_dc022e149783f623": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第二学期_期末_高数A2B2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2B2|2008-2009|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0243da1aa3270287": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第二学期_期末_高数A2B2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2B2|2009-2010|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9a553408c7fc980a": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_高数A2B2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2B2|2010-2011|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5f712edc610a179f": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_高数A2B2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2B2|2011-2012|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_681f51ed763c7f24": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第二学期_期末_高数A2B2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2B2|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_64dc9a5f92b62f16": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第二学期_期末_高数A2B2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2B2|2013-2014|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8df9597e15c9f7b5": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第二学期_期末_高数A2B2_B卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2B2|2013-2014|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_bd2d626dd18c77cd": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第二学期_期末_高数A2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2014-2015|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1086ee20c16b70ff": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第二学期_期末_高数A2B2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2B2|2015-2016|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_09bb9c4a7ca6f3a2": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_高数A2B2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2B2|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4903cd0e53ce2445": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_高数A2B2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2B2|2016-2017|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_7fe7b4e674185037": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2017-2018|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_edd0b2f215e7be98": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2017-2018|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_25491a3cb6ac6896": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_高数A2_A卷_互联网学院_试卷.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期末|A卷互联网学院",
+   "duplicate_of": ""
+  },
+  "m_ab1251e36c02e123": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_128f04d163ee355a": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_fcb27dd9988b9b60": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_69fd661294d2b292": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高数A2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_33a97e3f637d93b0": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_07db2eeb086d7d04": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高数A2_B卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0e09aa4384891c3c": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_高数A2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ddc051734ac30ab4": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_550db141ad2f6485": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高数A2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_641887d418da1e00": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高数A2_C卷_试卷.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期末|C卷",
+   "duplicate_of": ""
+  },
+  "m_2326e2fa0a2a341a": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_38862b8dbafc5bfe": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "模拟",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_模拟_高数A2_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|模拟|",
+   "duplicate_of": ""
+  },
+  "m_5a2470a0980506f9": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_高数A2_B卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2023-2024|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_083f1752b928ffca": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末_高数A2_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2024-2025|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fdc1d0dd3a3540c0": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末_高数A2_B卷_试卷及答案.pdf",
+   "dedupe_key": "高数A2|2024-2025|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_fb88f6726ee1660c": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_模拟_高数A1_前3章模拟测验_答案.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|模拟|前3章模拟测验",
+   "duplicate_of": ""
+  },
+  "m_51c964f04ee7f58b": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_模拟_高数A1_期中模拟_答案.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|模拟|期中模拟",
+   "duplicate_of": ""
+  },
+  "m_e5fddbcffe54a404": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_模拟_高数A1_前3章模拟测验_试卷.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|模拟|前3章模拟测验",
+   "duplicate_of": ""
+  },
+  "m_ae5e394493942ea5": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_模拟_高数A1_期中模拟_试卷.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|模拟|期中模拟",
+   "duplicate_of": ""
+  },
+  "m_67b490b04cee5d94": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2016",
+   "subdir": "",
+   "name": "2016学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2016-2017|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_92e806081a33fc85": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2017",
+   "subdir": "",
+   "name": "2017学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_7bf6646c843cd570": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_2e6e902f4ae62cf4": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2019-2020|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_f1d270cad990bc31": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2020",
+   "subdir": "",
+   "name": "2020学年_第一学期_期中_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_de00e60a67672574": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2021",
+   "subdir": "",
+   "name": "2021学年_第一学期_期中_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_0333731c0b0b21cf": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2022",
+   "subdir": "",
+   "name": "2022学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_4327ecfefb595f57": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017",
+   "subdir": "",
+   "name": "2017学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9be8577387490bbf": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017",
+   "subdir": "",
+   "name": "2017学年_第一学期_期末_高数A1_B卷_试卷.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_de351975e8fbc869": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1d9e605428147d99": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018学年_第一学期_期末_高数A1_B卷_试卷.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_e908fbc31ea3a4b0": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019学年_第一学期_期末_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2019-2020|第一学期|期末|",
+   "duplicate_of": ""
+  },
+  "m_8e234d50400b1cdf": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019学年_第一学期_期末_高数A1_训练_试卷.pdf",
+   "dedupe_key": "高数A1|2019-2020|第一学期|期末|训练",
+   "duplicate_of": ""
+  },
+  "m_840ce73dd5b6440e": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020",
+   "subdir": "",
+   "name": "2020学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d6e82ad641350fce": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020",
+   "subdir": "",
+   "name": "2020学年_第一学期_期末_高数A1_B卷_试卷.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_2b5cb2a25f55654e": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021",
+   "subdir": "",
+   "name": "2021学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7e96899ca7f63561": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021",
+   "subdir": "",
+   "name": "2021学年_第一学期_期末_高数A1_B卷_试卷.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f2dafd814a61f5ef": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021",
+   "subdir": "",
+   "name": "2021学年_第一学期_期末_高数A1_C卷_试卷.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期末|C卷",
+   "duplicate_of": ""
+  },
+  "m_8530ff681bea3ef0": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高数A1_A卷_重修班_试卷.pdf",
+   "dedupe_key": "高数A1|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d53a8d90d7169a0f": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022",
+   "subdir": "",
+   "name": "2022学年_第一学期_期末_高数A1_B卷_试卷.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_086328046e3c28bc": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "",
+   "subdir": "",
+   "name": "第一学期_模拟_高数A1_同济模拟题_试卷.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1e0d9b19952bf0d9": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_模拟_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|模拟|",
+   "duplicate_of": ""
+  },
+  "m_1705566d8447b24a": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2017",
+   "subdir": "",
+   "name": "2017学年_第二学期_期中_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2017-2018|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_93fd22066d584a1e": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018学年_第二学期_期中_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_5f6c2d98c89f865c": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2020",
+   "subdir": "",
+   "name": "2020学年_第二学期_期中_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2020-2021|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_e6b59fc3d5686495": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2021",
+   "subdir": "",
+   "name": "2021学年_第二学期_期中_高数A2_试卷.pdf",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_717d7c4e8a27e0fc": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2008",
+   "subdir": "",
+   "name": "2008学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2008-2009|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5785eafd666e3337": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2009",
+   "subdir": "",
+   "name": "2009学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2009-2010|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7337ee0643f45d9b": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2010",
+   "subdir": "",
+   "name": "2010学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2010-2011|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7fa02e303830477f": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2011",
+   "subdir": "",
+   "name": "2011学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2011-2012|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3422cd2257c5fa19": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2012",
+   "subdir": "",
+   "name": "2012学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_80bce483a7a5d30f": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2013",
+   "subdir": "",
+   "name": "2013学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2013-2014|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5562d63a3fb2cff1": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2013",
+   "subdir": "",
+   "name": "2013学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2013-2014|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_47092b549f5e24c6": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2014",
+   "subdir": "",
+   "name": "2014学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2014-2015|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8ee3b63be4f0ae6a": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2015",
+   "subdir": "",
+   "name": "2015学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2015-2016|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_230ce06095b411ff": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2016",
+   "subdir": "",
+   "name": "2016学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6a6f71478caa3051": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2016",
+   "subdir": "",
+   "name": "2016学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2016-2017|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_406b6f1996e4a142": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2017",
+   "subdir": "",
+   "name": "2017学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2017-2018|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c995c8bb685bbdfa": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2017",
+   "subdir": "",
+   "name": "2017学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2017-2018|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_65436b7a9cbf7c5e": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_72b42fbaab358ac1": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_dc93141db587ada7": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_07ff45e787ac4556": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_6d1fcc4a3c588648": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2020",
+   "subdir": "",
+   "name": "2020学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0db43276cf108e34": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2020",
+   "subdir": "",
+   "name": "2020学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2020-2021|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_9ba33705fae32e81": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021",
+   "subdir": "",
+   "name": "2021学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b524ca31efd17963": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021",
+   "subdir": "",
+   "name": "2021学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0769990e2bc3cc1c": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022",
+   "subdir": "",
+   "name": "2022学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_46e5ea4b03d21d47": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022",
+   "subdir": "",
+   "name": "2022学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c60378396864793e": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2016-2017|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_f4578d6d3fbfb835": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期中_高数A1_答案.pdf",
+   "dedupe_key": "高数A1|2016-2017|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_60580ec165513f21": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_106b77b251affd38": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期中_高数A1_答案.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_96ef242fb6e3cf5c": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_2e2699fd43864fca": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期中_高数A1_答案.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_9c19ef6ea07a460e": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2019-2020|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_d3d1e0998e844500": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期中_高数A1_答案.pdf",
+   "dedupe_key": "高数A1|2019-2020|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_a58ce256432dd87f": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期中_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_ffa1cf1743b46753": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期中_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_06322e9fe5d76156": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_d104c25f76c66818": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_af6c69d84c841455": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_232204a4d0c4ec3d": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_高数A1_答案.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_aeb95e9ffd25a543": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_高数A1_试卷.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_d48fece55bf81835": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_高数A1_答案.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_bd1a82424e48ad88": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_高数A1B1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1B1|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8415c6321ea2586d": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_高数A1B1_A卷_答案.pdf",
+   "dedupe_key": "高数A1B1|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_18de2f258225d2d5": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_高数A1B1_A卷_答案.pdf",
+   "dedupe_key": "高数A1B1|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8f747aedd04ad9c9": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_高数A1B1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1B1|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_77e4c32e59cd8352": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_高数A1B1_A卷_答案.pdf",
+   "dedupe_key": "高数A1B1|2010-2011|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_18e817987a348b3c": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_高数A1B1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1B1|2010-2011|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ce10a01f85b1fb76": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_高数A1B1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1B1|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c403d0bdab515ea6": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_高数A1B1_A卷_答案.pdf",
+   "dedupe_key": "高数A1B1|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7eaeb547ba95b492": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第一学期_期末_高数A1B1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1B1|2012-2013|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_994c51e1a96731be": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第一学期_期末_高数A1B1_A卷_答案.pdf",
+   "dedupe_key": "高数A1B1|2012-2013|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e3d0587cafc9f17b": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_高数A1B1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1B1|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1e0335b58d373e42": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_高数A1B1_A卷_答案.pdf",
+   "dedupe_key": "高数A1B1|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b01ca8f70b05f091": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第一学期_期末_高数A1B1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1B1|2014-2015|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9aae85357776f98b": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第一学期_期末_高数A1B1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1B1|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6e569fd996181661": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第一学期_期末_高数A1B1_A卷_答案.pdf",
+   "dedupe_key": "高数A1B1|2015-2016|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_cb44f852fe7f9ec6": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期末_高数A1B1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1B1|2016-2017|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_53dfc3635f9921a4": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第一学期_期末_高数A1B1_A卷_答案.pdf",
+   "dedupe_key": "高数A1B1|2016-2017|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_07e2e93c8cfd88ef": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_237523bc831c045f": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5f2c58b7dc6be9b8": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高数A1_B卷_试卷.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_28bdb26ce5568391": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高数A1_B卷_答案.pdf",
+   "dedupe_key": "高数A1|2017-2018|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_7231118479d36c3f": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_beaadf808d1fa160": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_31e8ad389335050e": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_B卷_试卷.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_bc8a5892bb39a753": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高数A1_B卷_答案.pdf",
+   "dedupe_key": "高数A1|2018-2019|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b2a4ec02a0dda72d": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a6c67cf177c4e703": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e88eec954f254e50": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_04f1a394d81b9f87": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d683753e6c214f04": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高数A1_B卷_试卷.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f4795ed444217ae6": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高数A1_B卷_答案.pdf",
+   "dedupe_key": "高数A1|2020-2021|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_94dcc7723f4836d1": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高数A1_A卷_试卷.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_579d2015415f1254": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高数A1_A卷_答案.pdf",
+   "dedupe_key": "高数A1|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d54d214c0116f847": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_高数A1_A卷_试卷及答案.pdf",
+   "dedupe_key": "高数A1|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_07096dac9eaa6f76": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_高数A1_卷一_试卷.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|模拟|卷一",
+   "duplicate_of": ""
+  },
+  "m_d2bae51109f711a7": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_高数A1_卷一_答案.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|模拟|卷一",
+   "duplicate_of": ""
+  },
+  "m_1bcf74f175279802": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_高数A1_卷二_试卷.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|模拟|卷二",
+   "duplicate_of": ""
+  },
+  "m_2b8c4e2ae7c31555": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_高数A1_卷二_答案.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|模拟|卷二",
+   "duplicate_of": ""
+  },
+  "m_51ce8e8177738caf": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_高数A1_卷一_答案.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|模拟|卷一",
+   "duplicate_of": ""
+  },
+  "m_f1dbe693fe4f476e": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_模拟_高数A1_卷二_答案.pdf",
+   "dedupe_key": "高数A1|2023-2024|第一学期|模拟|卷二",
+   "duplicate_of": ""
+  },
+  "m_d8050da76a385933": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期中_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2017-2018|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_1a74ef6a8ef839b6": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期中_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2017-2018|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_00cb232aa51b0496": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期中_高数A2_A卷_磬苑校区_试卷.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期中|A卷磬苑校区",
+   "duplicate_of": ""
+  },
+  "m_4347b2fdc301628c": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期中_高数A2_A卷_磬苑校区_答案.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期中|A卷磬苑校区",
+   "duplicate_of": ""
+  },
+  "m_5f1c7d90929a6517": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第二学期_期末_高数A2B2_A卷_答案.pdf",
+   "dedupe_key": "高数A2B2|2008-2009|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7f86210f0801ee89": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第二学期_期末_高数A2B2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2B2|2008-2009|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ba40f12db0ebbcee": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第二学期_期末_高数A2B2_A卷_答案.pdf",
+   "dedupe_key": "高数A2B2|2009-2010|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_29ba1a5d4ea2d581": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第二学期_期末_高数A2B2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2B2|2009-2010|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3c397912e6ec21ba": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_高数A2B2_A卷_答案.pdf",
+   "dedupe_key": "高数A2B2|2010-2011|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5f405b42d155c561": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_高数A2B2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2B2|2010-2011|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8fa9d261b38c57b4": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_高数A2B2_A卷_答案.doc",
+   "dedupe_key": "高数A2B2|2011-2012|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a18111c9bdb641ba": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_高数A2B2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2B2|2011-2012|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_891794c003ab4614": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第二学期_期末_高数A2B2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2B2|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d9906bebf26afc30": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第二学期_期末_高数A2B2_A卷_答案.pdf",
+   "dedupe_key": "高数A2B2|2012-2013|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ddfc3ad6d289563f": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第二学期_期末_高数A2B2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2B2|2013-2014|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_96a09a97524b8be8": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第二学期_期末_高数A2B2_A卷_答案.pdf",
+   "dedupe_key": "高数A2B2|2013-2014|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_26272da72539265a": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第二学期_期末_高数A2_A卷_试卷及答案.docx",
+   "dedupe_key": "高数A2|2014-2015|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_23fe652e100ac09f": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期末_高数A2_B卷_答案.pdf",
+   "dedupe_key": "高数A2|2017-2018|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_d3873d8abd492c4f": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_高数A2_A卷_试卷及答案.docx",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9ab56fd1cb815ac9": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e290601760d2e5a5": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ac22fdf12862c484": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ce2d8b4a7b7a857d": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_e4f444bfc25f156c": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高数A2_B卷_答案.pdf",
+   "dedupe_key": "高数A2|2019-2020|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_ab662c237f461a8b": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3f97111edb46f0f8": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1c843ff4cd92b70a": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_高数A2_B卷_试卷.pdf",
+   "dedupe_key": "高数A2|2020-2021|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_85c026de81f6baad": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_高数A2_B卷_答案.pdf",
+   "dedupe_key": "高数A2|2020-2021|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_3212cd4fb77557fd": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期中_高数A2_答案.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_fb894876c15e500a": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期中_高数A2_答案.pdf",
+   "dedupe_key": "高数A2|2023-2024|第二学期|期中|",
+   "duplicate_of": ""
+  },
+  "m_712f5178dc637d11": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "2008-2015_高数A2_期末_试卷及答案_版本2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8172e10cfa82c806": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_19c3d92db37ee105": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_23670b91847ee61a": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高数A2_A卷_答案.pdf",
+   "dedupe_key": "高数A2|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_96f16fbe0bfc1cf7": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_高数A2_A卷_试卷.pdf",
+   "dedupe_key": "高数A2|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7d2792216183881e": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_高数A2_A卷_答案.doc",
+   "dedupe_key": "高数A2|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  }
+ }
+}

@@ -1,0 +1,4402 @@
+{
+ "count": 732,
+ "bytes": 129838840,
+ "by_reason": {
+  "non_material_or_repo_meta": 702,
+  "zero_size": 30
+ },
+ "files": [
+  {
+   "repo": "leap",
+   "path": ".gitignore",
+   "size": 26,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "leap",
+   "path": "CONTRIBUTING.md",
+   "size": 81,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "leap",
+   "path": "README.md",
+   "size": 4395,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "leap",
+   "path": "docs/.nojekyll",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "README.md",
+   "size": 33,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/.qmake.stash",
+   "size": 1422,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile",
+   "size": 29490,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile.Debug",
+   "size": 53326,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile.Release",
+   "size": 53365,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/ui_mainwindow.h",
+   "size": 1885,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/drawingwidget.obj",
+   "size": 198968,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/main.obj",
+   "size": 94496,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/mainwindow.obj",
+   "size": 324016,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_drawingwidget.cpp",
+   "size": 2750,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_drawingwidget.obj",
+   "size": 86054,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_mainwindow.cpp",
+   "size": 4228,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_mainwindow.obj",
+   "size": 90224,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_predefs.h",
+   "size": 233,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/XITONG_3.exe",
+   "size": 148480,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/XITONG_3.ilk",
+   "size": 1918508,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/XITONG_3.pdb",
+   "size": 14340096,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第三次实验/XITONG_3/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/XITONG_3.vc.pdb",
+   "size": 1593344,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/.qmake.stash",
+   "size": 1422,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile",
+   "size": 29535,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile.Debug",
+   "size": 41590,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile.Release",
+   "size": 41611,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/ui_widget.h",
+   "size": 21726,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/main.obj",
+   "size": 97916,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_predefs.h",
+   "size": 233,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_widget.cpp",
+   "size": 4253,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_widget.obj",
+   "size": 98277,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/qrc_res.cpp",
+   "size": 40102,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/qrc_res.obj",
+   "size": 14396,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/untitled2.exe",
+   "size": 231424,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/untitled2.ilk",
+   "size": 1843912,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/untitled2.pdb",
+   "size": 25645056,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/untitled2.vc.pdb",
+   "size": 1839104,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/widget.obj",
+   "size": 634180,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/.qmake.stash",
+   "size": 1422,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/Makefile",
+   "size": 29422,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/Makefile.Debug",
+   "size": 40731,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/Makefile.Release",
+   "size": 40752,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/ui_widget.h",
+   "size": 22004,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/release/main.obj",
+   "size": 4786,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/release/moc_predefs.h",
+   "size": 217,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/release/moc_widget.cpp",
+   "size": 4253,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/release/moc_widget.obj",
+   "size": 4128,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/release/qrc_res.cpp",
+   "size": 40102,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/release/qrc_res.obj",
+   "size": 11476,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/release/untitled2.exe",
+   "size": 92672,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/2-1/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Release/release/widget.obj",
+   "size": 255896,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/.qmake.stash",
+   "size": 1422,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile",
+   "size": 29535,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile.Debug",
+   "size": 40428,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile.Release",
+   "size": 40449,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/ui_mainwindow.h",
+   "size": 8720,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/main.obj",
+   "size": 97593,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/mainwindow.obj",
+   "size": 470691,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_mainwindow.cpp",
+   "size": 2708,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_mainwindow.obj",
+   "size": 87604,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_predefs.h",
+   "size": 233,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/qrc_rsc.cpp",
+   "size": 64094,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/qrc_rsc.obj",
+   "size": 19171,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/XITONG2-2.exe",
+   "size": 177152,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/XITONG2-2.ilk",
+   "size": 2553064,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/XITONG2-2.pdb",
+   "size": 9711616,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第二次实验/XITONG2-2/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/XITONG2-2.vc.pdb",
+   "size": 1486848,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/.qmake.stash",
+   "size": 1422,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile",
+   "size": 30090,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile.Debug",
+   "size": 48597,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile.Release",
+   "size": 48589,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/ui_widget.h",
+   "size": 11501,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/main.obj",
+   "size": 120920,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_predefs.h",
+   "size": 233,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_widget.cpp",
+   "size": 3588,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_widget.obj",
+   "size": 125758,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/Painter-C.exe",
+   "size": 158208,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/Painter-C.ilk",
+   "size": 1431920,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/Painter-C.pdb",
+   "size": 6852608,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/Painter-C.vc.pdb",
+   "size": 1724416,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-C/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/widget.obj",
+   "size": 451412,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/.qmake.stash",
+   "size": 1422,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile",
+   "size": 30090,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile.Debug",
+   "size": 79409,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/Makefile.Release",
+   "size": 79465,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/ui_widget.h",
+   "size": 3047,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/drawingwidget.obj",
+   "size": 163949,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/main.obj",
+   "size": 127612,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_drawingwidget.cpp",
+   "size": 3077,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_drawingwidget.obj",
+   "size": 86198,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_MsgHandle.cpp",
+   "size": 4027,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_MsgHandle.obj",
+   "size": 113795,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_predefs.h",
+   "size": 233,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_widget.cpp",
+   "size": 3564,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/moc_widget.obj",
+   "size": 132450,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/MsgHandle.obj",
+   "size": 144583,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/Painter-S.exe",
+   "size": 164864,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/Painter-S.ilk",
+   "size": 1510192,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/Painter-S.pdb",
+   "size": 6385664,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/Painter-S.vc.pdb",
+   "size": 2027520,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "系统环境编程/第五次实验/Painter-S/build/Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/debug/widget.obj",
+   "size": 383295,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/account.obj",
+   "size": 359731,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/date.obj",
+   "size": 83155,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/main.obj",
+   "size": 479627,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/vc142.idb",
+   "size": 257024,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/vc142.pdb",
+   "size": 561152,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/个人银行账户管理程序.exe",
+   "size": 195072,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/个人银行账户管理程序.ilk",
+   "size": 1000456,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/个人银行账户管理程序.log",
+   "size": 160,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/个人银行账户管理程序.pdb",
+   "size": 1060864,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/个人银行账户管理程序.vcxproj.FileListAbsolute.txt",
+   "size": 204,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/个人银行账户管理程序.tlog/CL.command.1.tlog",
+   "size": 2192,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/个人银行账户管理程序.tlog/CL.read.1.tlog",
+   "size": 47278,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/个人银行账户管理程序.tlog/CL.write.1.tlog",
+   "size": 2464,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/个人银行账户管理程序.tlog/link.command.1.tlog",
+   "size": 2710,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/个人银行账户管理程序.tlog/link.read.1.tlog",
+   "size": 3038,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/个人银行账户管理程序.tlog/link.write.1.tlog",
+   "size": 726,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs_extra",
+   "path": "面向对象程序设计实验/Personal-bank-account-management/Debug/个人银行账户管理程序.tlog/个人银行账户管理程序.lastbuildstate",
+   "size": 190,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "README.md",
+   "size": 9976,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "image/token.gif",
+   "size": 740911,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "image/下载.gif",
+   "size": 877557,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "image/全部下载.gif",
+   "size": 178162,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "image/手动下载.gif",
+   "size": 491229,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "image/扩展.gif",
+   "size": 1117217,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "专业选修课/README.md",
+   "size": 2368,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "微机原理/笔记/微型计算机原理及应用技术/8086指令系统转移地址寻址.md",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "ai",
+   "path": "机器人机械与结构设计/README.md",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "ai",
+   "path": "杂项/Vscode配置/Cpp/.vscode/c_cpp_properties.json",
+   "size": 486,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "杂项/Vscode配置/Cpp/.vscode/launch.json",
+   "size": 1563,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "杂项/Vscode配置/Cpp/.vscode/settings.json",
+   "size": 1414,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "杂项/Vscode配置/Cpp/.vscode/tasks.json",
+   "size": 525,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "汇编语言/实验/汇编实验课资料_王晗宇/MASM/11.OBJ",
+   "size": 125,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "计算机控制系统/笔记/计控笔记(第二版).aux",
+   "size": 11845,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "计算机控制系统/笔记/计控笔记(第二版).synctex.gz",
+   "size": 236380,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ai",
+   "path": "高等数学/高等数学下(A(二))/高数A(二)期末(08-至今)/17-18A二B卷.docx",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "ee",
+   "path": ".gitignore",
+   "size": 13,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ee",
+   "path": "README.md",
+   "size": 421,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ee",
+   "path": "数字图像处理/作业/chapter3/qianjing.ipynb",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "ee",
+   "path": "数字图像处理/作业/chapter3/.ipynb_checkpoints/histogram-checkpoint.ipynb",
+   "size": 550858,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ee",
+   "path": "电子线路实验/latex/.vscode/settings.json",
+   "size": 459,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ee",
+   "path": "电子线路实验/晶体管单级放大器/~$实验数据.docx",
+   "size": 162,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "thesis",
+   "path": "ReadMe.md",
+   "size": 582,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "math",
+   "path": "README.md",
+   "size": 6937,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "README.md",
+   "size": 1918,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "各级培养方案（参考）/CS官网搜索“培养方案”页面.url",
+   "size": 155,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "操作系统/2023-2024年的操作系统期末考试考了三四个408的原题.txt",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "cs",
+   "path": "计算机接口技术（微机原理）/单片机/实验软件/KEIL C51/c51/EXAMPLES/0xfd/ee.OBJ",
+   "size": 2697,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.lock",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.log",
+   "size": 15041,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/version.ini",
+   "size": 26,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/com.genuitec.eclipse.sqlexplorer/ConnectionProfiles.xml",
+   "size": 824,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/com.genuitec.eclipse.sqlexplorer/SQLDrivers.xml",
+   "size": 15939,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/com.genuitec.eclipse.templates/velocity.log",
+   "size": 3572,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/com.genuitec.org.hibernate.eclipse/hibernate-tools.log",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.resources/.projects/bs/.markers",
+   "size": 1454,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.resources/.projects/bs/org.eclipse.jdt.core/state.dat",
+   "size": 3829,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.resources/.root/1.tree",
+   "size": 1509,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.resources/.root/.indexes/history.version",
+   "size": 1,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.resources/.root/.indexes/properties.index",
+   "size": 151,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.resources/.root/.indexes/properties.version",
+   "size": 1,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.resources/.safetable/org.eclipse.core.resources",
+   "size": 766,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.ast.deploy.core.prefs",
+   "size": 482,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.derby.prefs",
+   "size": 80,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.bejy.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.core.prefs",
+   "size": 126,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.geronimo1.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.geronimo2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss3.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jonas.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jonas3.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jonas4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jrun.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jrun4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.oracle.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.oracle10.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.oracle9.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.orion1.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.orion2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.resin.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.resin2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.resin3.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun8.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun81.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun9.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sunglassfish.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sunglassfish2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat6.prefs",
+   "size": 596,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic10.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic7.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic8.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic9.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere61.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.wizards.prefs",
+   "size": 1034,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.myeclipse.compatibility.prefs",
+   "size": 112,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.core.resources.prefs",
+   "size": 155,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.debug.ui.prefs",
+   "size": 176,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.core.prefs",
+   "size": 628,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.launching.prefs",
+   "size": 508,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.ui.prefs",
+   "size": 450,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jst.jsp.core.prefs",
+   "size": 126,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.team.ui.prefs",
+   "size": 97,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.ide.prefs",
+   "size": 123,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.prefs",
+   "size": 76,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.workbench.prefs",
+   "size": 1833,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.wst.sse.core.prefs",
+   "size": 97,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.debug.ui/launchConfigurationHistory.xml",
+   "size": 557,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/1258753094.index",
+   "size": 114216,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/1261236.index",
+   "size": 6500840,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/1387976798.index",
+   "size": 175166,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/1994674325.index",
+   "size": 1233,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/207937360.index",
+   "size": 20871,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/2198089992.index",
+   "size": 18273,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/2268484380.index",
+   "size": 9052,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/2441699826.index",
+   "size": 15341,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/2485855803.index",
+   "size": 4143,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/2924758035.index",
+   "size": 35478,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/3026738797.index",
+   "size": 8071,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/3123520610.index",
+   "size": 65996,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/3154670589.index",
+   "size": 26945,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/3491559702.index",
+   "size": 69573,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/4013130398.index",
+   "size": 9379,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/4013842417.index",
+   "size": 181991,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/438654343.index",
+   "size": 107151,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/572146487.index",
+   "size": 15095,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/69216101.index",
+   "size": 1360,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/externalLibsTimeStamps",
+   "size": 1960,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/savedIndexNames.txt",
+   "size": 406,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.core/variablesAndContainers.dat",
+   "size": 3387,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.launching/libraryInfos.xml",
+   "size": 1606,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.ui/dialog_settings.xml",
+   "size": 3385,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.ui/OpenTypeHistory.xml",
+   "size": 58,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jdt.ui/QualifiedTypeNameHistory.xml",
+   "size": 67,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jst.jsp.core/jspsearch/3450722143.index",
+   "size": 806,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.jst.jsp.core/taglibindex/69216101.dat",
+   "size": 132,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.ui.ide/dialog_settings.xml",
+   "size": 387,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.ui.workbench/dialog_settings.xml",
+   "size": 228,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.ui.workbench/workbench.xml",
+   "size": 16602,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.wst.common.snippets/hidden.xml",
+   "size": 106,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.wst.common.snippets/user.xml",
+   "size": 229148,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.wst.internet.cache/cache.xml",
+   "size": 46,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.wst.xml.core/default_catalog.xml",
+   "size": 236,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/.metadata/.plugins/org.eclipse.wst.xml.core/system_catalog.xml",
+   "size": 34829,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/bs/.classpath",
+   "size": 333,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/bs/.project",
+   "size": 1176,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/bs/WebRoot/WEB-INF/classes/dbManager/DBConnectionManager.class",
+   "size": 1774,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/bstest88/bs/WebRoot/WEB-INF/classes/servlets/CheckServlet.class",
+   "size": 1733,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/factorym/.classpath",
+   "size": 242,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/factorym/.project",
+   "size": 367,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/factorym/bin/Factory.class",
+   "size": 866,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/factorym/bin/Window.class",
+   "size": 258,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/factorym/bin/WindowBig.class",
+   "size": 475,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/factorym/bin/WindowSmall.class",
+   "size": 483,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/factorym/src/Factory.class",
+   "size": 648,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/factorym/src/Window.class",
+   "size": 201,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/factorym/src/WindowBig.class",
+   "size": 397,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/factorym/src/WindowSmall.class",
+   "size": 403,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/.classpath",
+   "size": 226,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/.project",
+   "size": 363,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/bin/.classpath",
+   "size": 220,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/bin/.project",
+   "size": 363,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/bin/hao.txt",
+   "size": 59,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/bin/es/Alphabetizer.class",
+   "size": 1180,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/bin/es/CircularShifter.class",
+   "size": 2400,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/bin/es/Input.class",
+   "size": 2761,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/bin/es/KWIC.class",
+   "size": 1010,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/bin/es/LineStorage.class",
+   "size": 5826,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/bin/es/LineStorageChangeEvent.class",
+   "size": 1098,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/bin/es/LineStorageWrapper.class",
+   "size": 2878,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/bin/es/Output.class",
+   "size": 875,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/bin/es/WordsIndex.class",
+   "size": 2492,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/src/.classpath",
+   "size": 220,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/src/.project",
+   "size": 363,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/src/es/Alphabetizer.class",
+   "size": 1180,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/src/es/CircularShifter.class",
+   "size": 2400,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/src/es/Input.class",
+   "size": 2761,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/src/es/KWIC.class",
+   "size": 1010,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/src/es/LineStorage.class",
+   "size": 5868,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/src/es/LineStorageChangeEvent.class",
+   "size": 1098,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/src/es/LineStorageWrapper.class",
+   "size": 2878,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/src/es/Output.class",
+   "size": 875,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/kwic/src/es/WordsIndex.class",
+   "size": 2492,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.lock",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.log",
+   "size": 236596,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/version.ini",
+   "size": 26,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/com.genuitec.eclipse.sqlexplorer/ConnectionProfiles.xml",
+   "size": 824,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/com.genuitec.eclipse.sqlexplorer/SQLDrivers.xml",
+   "size": 15939,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/com.genuitec.org.hibernate.eclipse/hibernate-tools.log",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.resources/.projects/observer/.markers",
+   "size": 4946,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.resources/.projects/observer/org.eclipse.jdt.core/state.dat",
+   "size": 1793,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.resources/.root/2.tree",
+   "size": 1273,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.resources/.root/.indexes/history.version",
+   "size": 1,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.resources/.root/.indexes/properties.index",
+   "size": 151,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.resources/.root/.indexes/properties.version",
+   "size": 1,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.resources/.safetable/org.eclipse.core.resources",
+   "size": 772,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.derby.prefs",
+   "size": 80,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.bejy.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.core.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.geronimo1.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.geronimo2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss3.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jonas.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jonas3.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jonas4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jrun.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jrun4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.oracle.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.oracle10.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.oracle9.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.orion1.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.orion2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.resin.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.resin2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.resin3.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun8.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun81.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun9.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sunglassfish.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sunglassfish2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic10.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic7.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic8.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic9.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere61.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.jsf.prefs",
+   "size": 769,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.wizards.prefs",
+   "size": 1034,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.myeclipse.compatibility.prefs",
+   "size": 112,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.core.resources.prefs",
+   "size": 154,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.debug.ui.prefs",
+   "size": 461,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.core.prefs",
+   "size": 686,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.launching.prefs",
+   "size": 531,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.ui.prefs",
+   "size": 450,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.team.ui.prefs",
+   "size": 97,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.editors.prefs",
+   "size": 97,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.ide.prefs",
+   "size": 123,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.prefs",
+   "size": 76,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.workbench.prefs",
+   "size": 2212,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.wst.sse.core.prefs",
+   "size": 103,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.debug.core/.launches/Test.launch",
+   "size": 529,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.debug.ui/dialog_settings.xml",
+   "size": 443,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.debug.ui/launchConfigurationHistory.xml",
+   "size": 953,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.core/1258753094.index",
+   "size": 114216,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.core/1261236.index",
+   "size": 6500840,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.core/1387976798.index",
+   "size": 175166,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.core/2351054146.index",
+   "size": 1677,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.core/2485855803.index",
+   "size": 4143,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.core/2924758035.index",
+   "size": 35478,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.core/3154670589.index",
+   "size": 26945,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.core/3491559702.index",
+   "size": 69573,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.core/4013130398.index",
+   "size": 9379,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.core/externalLibsTimeStamps",
+   "size": 516,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.core/savedIndexNames.txt",
+   "size": 245,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.core/variablesAndContainers.dat",
+   "size": 1490,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.launching/libraryInfos.xml",
+   "size": 1606,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.ui/dialog_settings.xml",
+   "size": 3440,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.ui/OpenTypeHistory.xml",
+   "size": 58,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.jdt.ui/QualifiedTypeNameHistory.xml",
+   "size": 67,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.ui.ide/dialog_settings.xml",
+   "size": 425,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.ui.workbench/dialog_settings.xml",
+   "size": 77,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.ui.workbench/workbench.xml",
+   "size": 29909,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.wst.common.snippets/hidden.xml",
+   "size": 106,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/.metadata/.plugins/org.eclipse.wst.common.snippets/user.xml",
+   "size": 229148,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/.classpath",
+   "size": 226,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/.project",
+   "size": 367,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/bin/ConcreteSubject.class",
+   "size": 1385,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/bin/Observer.class",
+   "size": 129,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/bin/ObserverA.class",
+   "size": 1454,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/bin/ObserverB.class",
+   "size": 1471,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/bin/Subject.class",
+   "size": 275,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/bin/Test.class",
+   "size": 950,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/src/ConcreteSubject.class",
+   "size": 1162,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/src/Observer.class",
+   "size": 129,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/src/ObserverA.class",
+   "size": 1261,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/src/ObserverB.class",
+   "size": 1306,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/src/Subject.class",
+   "size": 275,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/obser/observer/src/Test.class",
+   "size": 736,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/singleton/.classpath",
+   "size": 242,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/singleton/.project",
+   "size": 362,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/singleton/bin/SingletonB.class",
+   "size": 905,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/singleton/bin/SingletonException.class",
+   "size": 428,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/singleton/bin/SubSingletonB.class",
+   "size": 665,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/singleton/bin/TestB.class",
+   "size": 1172,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/singleton/src/SingletonB.class",
+   "size": 728,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/singleton/src/SingletonException.class",
+   "size": 306,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/singleton/src/SubSingletonB.class",
+   "size": 608,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/pattern/singleton/src/TestB.class",
+   "size": 998,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.lock",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.log",
+   "size": 14861,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/version.ini",
+   "size": 26,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/com.genuitec.eclipse.sqlexplorer/ConnectionProfiles.xml",
+   "size": 822,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/com.genuitec.eclipse.sqlexplorer/SQLDrivers.xml",
+   "size": 15938,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/com.genuitec.org.hibernate.eclipse/hibernate-tools.log",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.resources/.projects/cs/.markers",
+   "size": 724,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.resources/.projects/cs/org.eclipse.jdt.core/state.dat",
+   "size": 4643,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.resources/.root/1.tree",
+   "size": 808,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.resources/.root/.indexes/history.version",
+   "size": 1,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.resources/.root/.indexes/properties.index",
+   "size": 151,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.resources/.root/.indexes/properties.version",
+   "size": 1,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.resources/.safetable/org.eclipse.core.resources",
+   "size": 766,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.derby.prefs",
+   "size": 80,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.bejy.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.core.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.geronimo1.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.geronimo2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss3.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jonas.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jonas3.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jonas4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jrun.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jrun4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.oracle.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.oracle10.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.oracle9.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.orion1.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.orion2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.resin.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.resin2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.resin3.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun8.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun81.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun9.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sunglassfish.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sunglassfish2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic10.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic7.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic8.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic9.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere61.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.wizards.prefs",
+   "size": 1034,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.myeclipse.compatibility.prefs",
+   "size": 112,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.core.resources.prefs",
+   "size": 154,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.debug.ui.prefs",
+   "size": 176,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.core.prefs",
+   "size": 818,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.launching.prefs",
+   "size": 651,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.ui.prefs",
+   "size": 450,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.team.ui.prefs",
+   "size": 97,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.ide.prefs",
+   "size": 123,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.prefs",
+   "size": 76,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.workbench.prefs",
+   "size": 2212,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.wst.sse.core.prefs",
+   "size": 97,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.debug.core/.launches/SubmitFrame.launch",
+   "size": 549,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.debug.ui/dialog_settings.xml",
+   "size": 443,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.debug.ui/launchConfigurationHistory.xml",
+   "size": 967,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/2076178540.index",
+   "size": 25,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/2141866831.index",
+   "size": 14503,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/2163895832.index",
+   "size": 127231,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/2261021018.index",
+   "size": 84749,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/2416924589.index",
+   "size": 19035,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/2678012745.index",
+   "size": 168857,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/3636930416.index",
+   "size": 8012346,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/3700012579.index",
+   "size": 41358,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/389383711.index",
+   "size": 4182,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/490411556.index",
+   "size": 2550,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/551133517.index",
+   "size": 30715,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/externalLibsTimeStamps",
+   "size": 1100,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/savedIndexNames.txt",
+   "size": 256,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.core/variablesAndContainers.dat",
+   "size": 1644,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.debug.ui/dialog_settings.xml",
+   "size": 780,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.launching/libraryInfos.xml",
+   "size": 2362,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.ui/dialog_settings.xml",
+   "size": 3385,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.ui/OpenTypeHistory.xml",
+   "size": 58,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.jdt.ui/QualifiedTypeNameHistory.xml",
+   "size": 67,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.ui.ide/dialog_settings.xml",
+   "size": 369,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.ui.workbench/dialog_settings.xml",
+   "size": 228,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.ui.workbench/workbench.xml",
+   "size": 25012,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.wst.common.snippets/hidden.xml",
+   "size": 106,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/.metadata/.plugins/org.eclipse.wst.common.snippets/user.xml",
+   "size": 229148,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/cs/.classpath",
+   "size": 226,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/cs/.project",
+   "size": 361,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/cs/bin/csclient/SubmitFrame$1.class",
+   "size": 758,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/cs/bin/csclient/SubmitFrame$2.class",
+   "size": 758,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/cs/bin/csclient/SubmitFrame$3.class",
+   "size": 545,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/cs/bin/csclient/SubmitFrame.class",
+   "size": 6078,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testcs/cs/bin/csclient/SubmitFrame.form",
+   "size": 5303,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.lock",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.log",
+   "size": 24945,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/version.ini",
+   "size": 26,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/com.genuitec.eclipse.sqlexplorer/ConnectionProfiles.xml",
+   "size": 822,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/com.genuitec.eclipse.sqlexplorer/SQLDrivers.xml",
+   "size": 15938,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/com.genuitec.org.hibernate.eclipse/hibernate-tools.log",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.resources/.projects/sv/.markers",
+   "size": 688,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.resources/.projects/sv/org.eclipse.jdt.core/state.dat",
+   "size": 1949,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.resources/.root/1.tree",
+   "size": 735,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.resources/.root/.indexes/history.version",
+   "size": 1,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.resources/.root/.indexes/properties.index",
+   "size": 151,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.resources/.root/.indexes/properties.version",
+   "size": 1,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.resources/.safetable/org.eclipse.core.resources",
+   "size": 724,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.derby.prefs",
+   "size": 80,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.bejy.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.core.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.geronimo1.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.geronimo2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss3.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jboss5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jetty6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jonas.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jonas3.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jonas4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jrun.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.jrun4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.oracle.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.oracle10.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.oracle9.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.orion1.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.orion2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.resin.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.resin2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.resin3.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun8.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun81.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sun9.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sunglassfish.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.sunglassfish2.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat4.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.tomcat6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic10.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic7.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic8.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.weblogic9.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere5.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere6.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.easie.websphere61.prefs",
+   "size": 98,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.eclipse.wizards.prefs",
+   "size": 1034,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.genuitec.myeclipse.compatibility.prefs",
+   "size": 112,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.core.resources.prefs",
+   "size": 154,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.debug.ui.prefs",
+   "size": 440,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.core.prefs",
+   "size": 628,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.launching.prefs",
+   "size": 508,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.jdt.ui.prefs",
+   "size": 450,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.team.ui.prefs",
+   "size": 97,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.ide.prefs",
+   "size": 123,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.prefs",
+   "size": 76,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.workbench.prefs",
+   "size": 2212,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.wst.sse.core.prefs",
+   "size": 97,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.debug.core/.launches/Server.launch",
+   "size": 535,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.debug.ui/dialog_settings.xml",
+   "size": 443,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.debug.ui/launchConfigurationHistory.xml",
+   "size": 957,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.core/1258753094.index",
+   "size": 114216,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.core/1261236.index",
+   "size": 6500840,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.core/1387976798.index",
+   "size": 175166,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.core/2485855803.index",
+   "size": 4143,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.core/2924758035.index",
+   "size": 35478,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.core/3154670589.index",
+   "size": 26945,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.core/3491559702.index",
+   "size": 69573,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.core/4013130398.index",
+   "size": 9379,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.core/664006906.index",
+   "size": 1420,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.core/externalLibsTimeStamps",
+   "size": 516,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.core/savedIndexNames.txt",
+   "size": 238,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.core/variablesAndContainers.dat",
+   "size": 1484,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.launching/libraryInfos.xml",
+   "size": 1606,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.ui/dialog_settings.xml",
+   "size": 3385,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.ui/OpenTypeHistory.xml",
+   "size": 58,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.jdt.ui/QualifiedTypeNameHistory.xml",
+   "size": 67,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.ui.ide/dialog_settings.xml",
+   "size": 369,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.ui.workbench/dialog_settings.xml",
+   "size": 77,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.ui.workbench/workbench.xml",
+   "size": 25089,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.wst.common.snippets/hidden.xml",
+   "size": 106,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/.metadata/.plugins/org.eclipse.wst.common.snippets/user.xml",
+   "size": 229148,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/sv/.classpath",
+   "size": 226,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/sv/.project",
+   "size": 361,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/sv/bin/dbManager/DBConnectionManager.class",
+   "size": 1762,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "cs",
+   "path": "软件设计与体系结构/实验/testsv/sv/bin/server/Server.class",
+   "size": 1846,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": ".gitattributes",
+   "size": 592,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": ".gitignore",
+   "size": 34,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "FigureBest_licence.md",
+   "size": 12,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "README.md",
+   "size": 2668,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "算法分析与设计/大作业/dazuoye.synctex.gz",
+   "size": 5207,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "算法分析与设计/大作业/大作业latex/homework.aux",
+   "size": 3651,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "算法分析与设计/大作业/大作业latex/homework.log",
+   "size": 19348,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "算法分析与设计/大作业/大作业latex/homework.synctex.gz",
+   "size": 45010,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/木木火山实验报告/~WRL0005.tmp",
+   "size": 149245,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/cl.command.1.tlog",
+   "size": 2474,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/CL.read.1.tlog",
+   "size": 55100,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/CL.write.1.tlog",
+   "size": 1616,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/eg09.Build.CppClean.log",
+   "size": 970,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/eg09.exe.intermediate.manifest",
+   "size": 371,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/eg09.lastbuildstate",
+   "size": 102,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/eg09.log",
+   "size": 7213,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/eg09.obj",
+   "size": 24313,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/eg09.vcxprojResolveAssemblyReference.cache",
+   "size": 713,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/eg09.write.1.tlog",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/link.command.1.tlog",
+   "size": 2644,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/link.read.1.tlog",
+   "size": 5738,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/link.write.1.tlog",
+   "size": 1250,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/LXHAPI.obj",
+   "size": 31897,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/mt.command.1.tlog",
+   "size": 798,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/mt.read.1.tlog",
+   "size": 514,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/mt.write.1.tlog",
+   "size": 228,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/vc100.idb",
+   "size": 257024,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "ic",
+   "path": "高级语言程序设计/资料/第四版例题代码rar_2/eg09/eg09/Debug/vc100.pdb",
+   "size": 77824,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": ".gitattributes",
+   "size": 66,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": ".gitignore",
+   "size": 435,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "CONTRIBUTING.md",
+   "size": 1671,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "README.md",
+   "size": 15296,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": ".github/workflows/deploy-pages.yml",
+   "size": 1016,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/README.md",
+   "size": 477,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/AMS/AEW-EAP.md",
+   "size": 972,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/AMS/README.md",
+   "size": 1143,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/AMS/大一上.md",
+   "size": 1098,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/AMS/大一下.md",
+   "size": 938,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/AMS/大三上.md",
+   "size": 1774,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/AMS/大三下.md",
+   "size": 1048,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/AMS/大二上.md",
+   "size": 1956,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/AMS/大二下.md",
+   "size": 1311,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/AMS/补充资料.md",
+   "size": 823,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/AMS/选修.md",
+   "size": 580,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/DMT/AEW-EAP.md",
+   "size": 975,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/DMT/README.md",
+   "size": 1078,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/DMT/大一上.md",
+   "size": 1149,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/DMT/大一下.md",
+   "size": 1600,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/DMT/大三上.md",
+   "size": 1843,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/DMT/大三下.md",
+   "size": 1447,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/DMT/大二上.md",
+   "size": 2136,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/DMT/大二下.md",
+   "size": 1880,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "curricula/DMT/选修.md",
+   "size": 583,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "data/course-overrides.json",
+   "size": 2002,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "data/curricula.json",
+   "size": 4515,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "data/official-courses-2022.json",
+   "size": 17543,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "scripts/build_site.py",
+   "size": 3506,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "scripts/generate_catalog.py",
+   "size": 12985,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "scripts/sync_official_courses.py",
+   "size": 5969,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "site/index.html",
+   "size": 14456,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/SJ40001-程序设计与算法综合训练/通用资料/密码ST2025cs.txt",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40106-高阶概率论/通用资料/AMS归档/课件/~$lecture15.pptx",
+   "size": 165,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40106-高阶概率论/通用资料/AMS归档/课件/~$lecture16.pptx",
+   "size": 165,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40109-数据分析/试卷/期末/chap11-14.txt",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40109-数据分析/试卷/期末/DA12P2存在问题，k和p的取值并不严谨.txt",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40109-数据分析/通用资料/.vscode/settings.json",
+   "size": 38,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40203-数据结构/通用资料/AMS归档/复习材料/~$citation1Student.docx",
+   "size": 162,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40203-数据结构/通用资料/AMS归档/复习材料/Practice Exams/~$final.doc",
+   "size": 162,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40203-数据结构/通用资料/AMS归档/复习材料/Practice Exams/~$udy Sheet.docx",
+   "size": 162,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40206-数据库设计与实践/作业/大作业_project_steamGameLibDB/SteamGamesLib.docx",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40207-信息管理/试卷/考试很抽象的水课，学了也没用这一块；考试感觉不如想办法弄到以前的真题.txt",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40212-计算机安全基础/作业/Assignment/Homework7/hw7_results/task2c.full.log",
+   "size": 239,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40212-计算机安全基础/作业/Assignment/Homework7/hw7_results/task3a.full.log",
+   "size": 21252,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40212-计算机安全基础/作业/Assignment/Homework7/hw7_results/task3b.full.log",
+   "size": 37529,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40603-经济学概论/通用资料/AMS归档/笔记/~$章：垄断性竞争、寡头垄断与进入障碍.docx",
+   "size": 162,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/YJ40603-经济学概论/通用资料/AMS归档/笔记/~$第一章：绪论.docx",
+   "size": 162,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/ZH40204-计算机图形学/作业/实验一/experiment1.obj",
+   "size": 6520,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/ZH40204-计算机图形学/作业/实验一/liao_experiment1.obj",
+   "size": 6592,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/ZH40204-计算机图形学/作业/实验一/.vscode/tasks.json",
+   "size": 751,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/ZH40204-计算机图形学/作业/实验一/build/experiment1.exe",
+   "size": 113664,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "sbi",
+   "path": "课程资料/ZH40204-计算机图形学/作业/实验一/build/liao_experiment1.exe",
+   "size": 113664,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "internet",
+   "path": "README.md",
+   "size": 3483,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "internet",
+   "path": "Python课件/这些课件请不要肆意传播！谢谢合作！",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "internet",
+   "path": "You don't need to read this directory 0w0/images/profile.jpg",
+   "size": 1338334,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "internet",
+   "path": "You don't need to read this directory 0w0/images/zeraora.jpg",
+   "size": 309821,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "internet",
+   "path": "数据结构/Fin_07-08_A_Key_MISSING!",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "internet",
+   "path": "数据结构/Fin_10-11_Key_MISSING!",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "internet",
+   "path": "数据结构/Fin_11-12_A_Key_MISSING!",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "internet",
+   "path": "数据结构/Fin_12-13_Key_MISSING!",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "internet",
+   "path": "数据结构/Fin_16-17_A_Key_MISSING!",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "internet",
+   "path": "数据结构/Fin_16-17_B_Key_MISSING!",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "internet",
+   "path": "数据结构/Fin_18-19_A_Key_MISSING!",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "internet",
+   "path": "数据结构/Fin_19-20_B_Key_MISSING!",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "internet",
+   "path": "数据结构/Fin_21-22_A_Key_MISSING!",
+   "size": 0,
+   "reason": "zero_size"
+  },
+  {
+   "repo": "kaoyan",
+   "path": "README.md",
+   "size": 2373,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "kaoyan",
+   "path": "v2ray",
+   "size": 1797,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "wendian",
+   "path": "LICENSE",
+   "size": 35149,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "wendian",
+   "path": "README.md",
+   "size": 6580,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "wendian",
+   "path": "使用说明.md",
+   "size": 77,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "wendian",
+   "path": "关于项目撞车.md",
+   "size": 679,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "elec_exp",
+   "path": "README.md",
+   "size": 317,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "elec_exp",
+   "path": "latex/课程总结.synctex.gz",
+   "size": 8745,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "elec_exp",
+   "path": "晶体管单级放大器/~$实验数据.docx",
+   "size": 162,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "report_tpl",
+   "path": "LICENSE",
+   "size": 35149,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "report_tpl",
+   "path": "README.md",
+   "size": 4156,
+   "reason": "non_material_or_repo_meta"
+  },
+  {
+   "repo": "physics",
+   "path": "README.md",
+   "size": 1140,
+   "reason": "non_material_or_repo_meta"
+  }
+ ]
+}

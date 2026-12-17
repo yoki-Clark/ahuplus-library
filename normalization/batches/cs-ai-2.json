@@ -1,0 +1,8227 @@
+{
+ "batch": "cs-ai-2",
+ "notes": "本批共 22 门课程：数字图像处理、计算机控制系统、自动控制原理、程序算法设计、人工智能、机器人运动控制、系统环境编程、数值分析、软件工程、离散时间序列分析、深度学习、Python、智能控制、数据库原理、凸优化、智能机器人系统综合训练、系统硬件综合训练、软件工程综合实践、机器人机械与结构设计、软件构造、PLC、数字信号处理课程设计。课程名沿用原 course，未做 course_map 合并。代码/实验/数据集目录（MATLAB、Qt、C++、Python 数据集、LaTeX 工程与图像、路径规划工程等）均用 subdir 保留原相对结构与文件名，不拆分相互依赖。文档类按 11 类归档并统一命名；试卷按年份/学期/期次/卷型命名，答案单列答案与解析；同一考试的多版本（正式 A 卷、考后回忆版、答案）用相同 dedupe_key 分组并全部保留，无高度确定重复条目，duplicate_of 为 0。个人学号/姓名从输出文件名中移除（软件构造 4 件、凸优化、深度学习等）。 计算机控制系统: ['笔记/MarkDown版本 的 10 篇 Markdown 合并到 笔记/ 目录，使其中 img/... 相对链接与 笔记/img/ 一致；计控笔记 LaTeX 源码与编译产物保留在 笔记/。'] 数值分析: ['课外补充目录中 MATLAB/Python 代码说明 Word 与代码截图放代码与项目（subdir=课外补充和一些代码）；补充专题 PPT/PDF 放课件，牛顿-拉弗森方法由来放笔记与复习。'] 深度学习: ['课件/实验文档文件名中的教师姓名与时间戳已去除；SNN 幻灯片按内容命名。'] 凸优化: ['22级凸函数证明题 3 张图片按解答归档并去除姓名目录；《最优化方法》《优化理论及应用》试卷保留原课程名，不并入课程名。'] 软件构造: ['4 个文件名中的学号与姓名已去除。'] 数字图像处理: ['作业/chapterX 与 实验/实验X 整个目录保留在代码与项目下（subdir=原路径），不拆分代码、图片、LaTeX 与数据包；实验四空白报告模板单列为作业与实验；ho_filter.m 与 ho_filter.asv 内容相同，catalog 精确去重后 ext=.asv，输出 ho_filter.asv。']",
+ "course_map": {},
+ "materials": {
+  "m_2268e7a8d49f4b52": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_DIPTest.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c55c2b3575900f82": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Digital_Image_Processing_Gonzalez_E_Woods_4th_Ed.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b9a65d2ae66317c0": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Digital_Image_Prcssing_笔记.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8231c31849fd5ac3": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_作业参考答案.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4b13e0bf89b5b9d6": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_作业1_Introduction.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b10af77d7102530a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_作业2_Digital_Image_Fundamentals.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b66e6375ab2df842": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_作业3_Image_Enhancement_in_the_Spatial_Domain.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a5578cfb35b0cd63": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_作业4_Image_Enhancement_in_the_Frequency_Domain.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_41bf94168104671f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_作业5_Image_Restoration.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e3ef836fd6b10d26": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_Introduction_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e9a4361a1907bb02": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_Digital_Image_Fundamentals_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_41bc4779fa339fed": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_Image_Enhancement_in_the_Spatial_Domain_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d04de814fd5a74af": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_Image_Enhancement_in_the_Frequency_Domain_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_317ca0706b3db015": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_Image_Restoration_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fb8bc9c3a8a0292c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_Color_Image_Processing_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7694611d06e451e8": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b664dd20e0c085b8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab",
+   "name": "contrast.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4e7f271796d0470b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab",
+   "name": "imagRotate.asv",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d046c65f22fba804": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab",
+   "name": "imagRotate.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b9a61205ac4bc351": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab",
+   "name": "image.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b84500fbcec47fa8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab/latex/fig",
+   "name": "bil.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_88911f30f4c08da8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab/latex/fig",
+   "name": "contrast.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_30f047e1e237276c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab/latex/fig",
+   "name": "cubic.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_092332cdac77ee96": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab/latex/fig",
+   "name": "near.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_efad5225baeef9ee": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab/latex/fig",
+   "name": "zoom.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9ebe744735a04bbd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab/latex",
+   "name": "homework.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3813eedb12f3bf86": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab/latex",
+   "name": "homework.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c6710e706bc43585": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab/latex/svg-inkscape",
+   "name": "contrast_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_827f211a08d3ec52": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab/latex/svg-inkscape",
+   "name": "contrast_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9ad040b4d1ab2f35": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab/latex/svg-inkscape",
+   "name": "zoom_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ff87839dd3e4cd8b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2/Chapter2-matlab/latex/svg-inkscape",
+   "name": "zoom_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dcf7525240dc90fd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2",
+   "name": "homework.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e28a82c085025f35": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2",
+   "name": "rotated_bicubic.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f6bd684405a50a52": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2",
+   "name": "rotated_bilinear.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5ff01ab71cf721f6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter2",
+   "name": "rotated_nearest.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9ff86705c2ea3d86": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "Homework.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_24f7e9e72a3ad955": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "Homework.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6078c919f6ac0a41": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "Matched.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12012588b41cbf63": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3/Pictures",
+   "name": "EPandEC.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0407d7a21c71f615": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3/Pictures",
+   "name": "Eimg.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a79927bb4d3224d2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3/Pictures",
+   "name": "Mimg.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf2e2249f5cb0d21": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3/Pictures",
+   "name": "Oimg.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c48a3463c28df21c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3/Pictures",
+   "name": "PdfAndCdf.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d56299581e025cb7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3/Pictures",
+   "name": "Rimg.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d8376c9fc26fc46f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "Unequalized.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc898a3fb11afb1e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "background.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a8b8ad871f56d20": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "forefround.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_27f6bccbdccf4cd8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "frame2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf44a2190a1d1091": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "guangliu.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e2ee6ef498ec7a3d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "histogram.ipynb",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_34fb807808b9d45e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "match.ipynb",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_871604627c6d2371": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "paused_fg_mask.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_93e548e0306db3f4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "paused_frame.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_530a2afc496753b4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "thresh.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_13e6929a2844ad97": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter3",
+   "name": "video.mp4",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_424269b4af9b0492": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/Homomorphic filter",
+   "name": "h.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_31c8ad22c4ca2b83": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/Homomorphic filter",
+   "name": "ho_filter.asv",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d52b1912c4238a6e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/Homomorphic filter",
+   "name": "homofil.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8d74d47f764d3fe1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/Homomorphic filter",
+   "name": "license.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_084eb569236991bd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/Homomorphic filter",
+   "name": "readme.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_59b734b4d91d6d48": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/Homomorphic filter",
+   "name": "tun.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9b0c5cbaf53e291": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/img",
+   "name": "A-P.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d824b660e332ff7f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/img",
+   "name": "filter.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53fb7a31dc1a1332": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/img",
+   "name": "homo.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7851ec88f2784872": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/img",
+   "name": "image.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_532d00096426d92c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/img",
+   "name": "image1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e6ca2f8d329c975e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/img",
+   "name": "image2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_32497e0b0fcd3152": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/img",
+   "name": "image3.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6878a9019deb6094": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/img",
+   "name": "img1_2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f4b2ef54d8c1af7f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/img",
+   "name": "img2_2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c95fcdfcd9d3bca4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4",
+   "name": "img1_1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86cba4d333e06773": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4",
+   "name": "img2_1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2c423f7caaa96c1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/latex",
+   "name": "Homework4.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2dee4c896335e6ac": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4/latex",
+   "name": "Homework4.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_72cc71f1a85d2043": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4",
+   "name": "q1.ipynb",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_10acc6b9ff9fd1ed": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter4",
+   "name": "q2.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eeacbae26e455344": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/fMOST",
+   "name": "fMOST鼠脑图1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a0b7e014b742b131": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/fMOST",
+   "name": "fMOST鼠脑图2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d636ebf10979922a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/fMOST",
+   "name": "fMOST鼠脑图3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_21dcddd584ede1bd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5",
+   "name": "homework5.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_64f4ce928f01f7b5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5",
+   "name": "homework5.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aafc5a15116467bd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "amp.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9aaf568a12065d66": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "blurred.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bae785b3236037ab": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "cameraman.tif",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4892148dc63da9f0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "filted2.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e774a8bc8692ee9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "filted3.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b52af5a1709acb5e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "filter.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_14237191b3354163": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "filter2.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d29ac1444a606428": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "fourier.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8646352eb848df5f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "original.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5c93ee572520f635": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "original2.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0df0e7804388bc46": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "output.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3668ab40f70b09a1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "ph.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2d31c2de1176157e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "q1对比图.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d6ddbfb8d51ecfda": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "recover.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_89c744fb83ee4c3d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "wiener.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f47af4eb7acfda1c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "噪声模式.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc0e4d7f37148248": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/img",
+   "name": "陷波滤波器svg.svg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_712f4bf85e5a5b0a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5",
+   "name": "q1.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f28ae43a662db589": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5",
+   "name": "q2.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_48cab50377446b81": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "amp_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_141c5e9ed1b20a38": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "amp_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f3a58e658998f9a1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "blurred_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cbca48988792ba3a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "blurred_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9faeafb87c4ea612": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "filted2_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_281e6c0ca251a19e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "filted2_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fee23f931a476522": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "filted3_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_502c2d449adf9bee": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "filted3_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ef763ad7680c1853": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "filter2_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b279d2e2515df579": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "filter2_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2ea668b7d96437c9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "filter_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_015b2de4e72c5c5b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "filter_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0d6142a9cdc920c0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "fourier_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5b95edc324a7d4bb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "fourier_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0f419e12fbdc4c22": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "original2_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3dc26acb9bb3c29d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "original2_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e0694909480601f8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "original_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86e8d32ed79fcba3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "original_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8ca62065b3013073": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "output_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ca9b95d37d0c2ad8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "output_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_85a364637a798a22": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "ph_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8c957745e90ef37d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "ph_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7b31a4fcd6f9f296": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "recover_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2ef00be087ab2310": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "recover_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d01021590c1722a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "wiener_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e5a249ed024e1f44": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "wiener_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_85da8539060d2c83": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "噪声模式_svg-tex.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ea0c14ed5b560771": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5/svg-inkscape",
+   "name": "噪声模式_svg-tex.pdf_tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9fe6edacf16267d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter5",
+   "name": "test.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6c8984bb589b660a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6",
+   "name": "homework6.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_77224fb4182ae035": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6",
+   "name": "homework6.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1a56573b07cacc82": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6/img",
+   "name": "bg.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_89f398e99816ff9a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6/img",
+   "name": "equalized_I.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4a0dc3e5e3605f41": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6/img",
+   "name": "equalized_img.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b087ec61da992eff": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6/img",
+   "name": "fg.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6c8c65e3a09f6355": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6/img",
+   "name": "original.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_38555d01c9702355": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6/img",
+   "name": "original_I.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bde4282cfe1e1f85": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6/img",
+   "name": "outBig.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c8466cdbadfea0fb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6/img",
+   "name": "outSmall.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c6eed25a08da216b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6/img",
+   "name": "output.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_306737293727a891": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6/img",
+   "name": "output_img.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_546aaa874b2159db": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6/img",
+   "name": "均衡前的直方图.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_98e55cf9d58c46f5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6/img",
+   "name": "均衡后的直方图.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_022b2e70cfebe3e5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6",
+   "name": "q1.ipynb",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_601a7409bb0e2d7e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6",
+   "name": "q2.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_948af2805643ec2b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业/chapter6",
+   "name": "q2.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_30f63db8187a15c8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验一",
+   "name": "Project_Chapter3-1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4e8ecbb9198d2f6c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验一",
+   "name": "code.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6c9d615bdfebef97": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验一",
+   "name": "images.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d6761324b4713c40": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验三",
+   "name": "Project_Chapter3-2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8e3001f6aa774b93": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验三",
+   "name": "code.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d3830995853e62eb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验三",
+   "name": "images.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2f84f45991fa87e6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验二",
+   "name": "Project_Chapter 2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0c4af6d2c45e7bc8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验二",
+   "name": "code.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4d3359c87ca6d7d5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验二",
+   "name": "images.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e1b985f547040020": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验五",
+   "name": "Project_Chapter5-1 and 6-1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8a9ba33dfd00a1ab": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验五",
+   "name": "code.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f6a7e4b5cac2bedb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验五",
+   "name": "images.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d2293a9daf264158": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验六",
+   "name": "Project_Chapter4- test.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_418ede160126ae0e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验六",
+   "name": "code.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dfd038d8e37581bb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验六",
+   "name": "imgs.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_180f3ab34ca28441": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验四",
+   "name": "Project_Chapter 3-3.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e95d9a38a3788847": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验四",
+   "name": "code.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5f3ba3087cc13517": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/实验四",
+   "name": "images.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a183134f0f842ef3": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "DIP实验报告4_模板.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ff1929f334f584c9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_期中笔记.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c35ab8aaa7c65fb3": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_第三版_中_冈萨雷斯.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e81fe0999d7c79ea": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_期末范围详解.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a3c9c9eaa96231ea": {
+   "type": "试卷",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_A卷_试卷.doc",
+   "dedupe_key": "数字图像处理||||A卷",
+   "duplicate_of": ""
+  },
+  "m_85ad70f3eaeab7fc": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_A卷_答案.doc",
+   "dedupe_key": "数字图像处理||||A卷",
+   "duplicate_of": ""
+  },
+  "m_27daffa3c69bbd1a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_B卷_试卷.doc",
+   "dedupe_key": "数字图像处理||||B卷",
+   "duplicate_of": ""
+  },
+  "m_f3f8f24d6b7cdc50": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_B卷_答案.doc",
+   "dedupe_key": "数字图像处理||||B卷",
+   "duplicate_of": ""
+  },
+  "m_38529f2bbd2182e2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_复习提纲.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac86cfee09c7f5c3": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_练习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6f29c667bd67b490": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_简答题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_179876bcb26b9ebf": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数字图像处理_新简答.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_daf4b7d57346b900": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "CSS ToolBox For AHU-AI.mltbx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_346d026114bf7b48": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "CSS ToolBox For AHU-AI.prj",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c1912adb2fe394b4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "PID_falloff.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5f46fecd5917fa90": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "PID_feedback.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_11fb5d810d8476e4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "PID_oscillation.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_89ca8a4dace4bc19": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3fdd42e05b73286e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "plot_circle.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3ab66f16bf4cb879": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "plot_damping.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1fdf6863e226dc0a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "plot_root_locus.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af07814cb689d76e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "plot_sys_s_all.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_43fc0fcfc451444a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "plot_sys_z_all.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a39edea5daf63fc7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "ss_solve_discrete_X.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_25b6a9059d363de9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "ss_solve_discrete_Y.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_27bf37a047943838": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "CSS ToolBox For AHU-AI",
+   "name": "z_num_solve.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_60d0a47474225651": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_80917c4275e56353": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_计算机控制系统_A卷_试卷_回忆版.pdf",
+   "dedupe_key": "计算机控制系统|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6ee9b954837a4343": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_计算机控制系统_A卷_答案_回忆版.pdf",
+   "dedupe_key": "计算机控制系统|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d1302d2a8b3eed7a": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "历年试卷/2023-2024 计控期末试卷",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd61c5bb7315b76c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_计算机控制系统_A卷_试卷.pdf",
+   "dedupe_key": "计算机控制系统|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_730f193b6fdd6f41": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验",
+   "name": "demo_lab5.slx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_37801640a8ae2149": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验",
+   "name": "demo_lab6.slx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_07d96499f515e231": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验",
+   "name": "lab1.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_55a88e2afb6d476f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验",
+   "name": "lab1.mlx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_00929729b89fe36c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验",
+   "name": "lab2.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f919d07588219510": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验",
+   "name": "lab2.mlx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c4c880a68bfca19a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验",
+   "name": "lab2_simulink.slx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_63311ce7d721bbcd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验",
+   "name": "lab3.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8572aa0393370065": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验",
+   "name": "lab3_PID.slx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_57a3e91eb0a26a1a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验",
+   "name": "lab4.slx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c6fabb31a1d462ce": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "Z变换.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_815c8a6de228ecf9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "信号的采样与保持.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_241ed6713804647e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "状态与输出反馈设计法.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2bc8cfc22ae32618": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "状态空间方程.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_58d9d9524a428703": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "状态观测器设计.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_789e7341f8eb4d87": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "直接设计法.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_24fcbe2aff35fadd": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "离散系统的性能分析.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e434b1f51f04b5ca": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "脉冲传递函数.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_494432a81e8ea233": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "计控知识点背诵.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_55dd2adace202e6a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "间接设计法.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f8ad72b1bd0ccaa8": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b4eed25bcf94214f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "10_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6de17991bf953089": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "10_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0e5f4f46c095b71c": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "10_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a94e8be43b16201f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "10_4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6dcacc6ec908ea51": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "1_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_809202ae6c76382d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "1_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_45e37d1af544a774": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "1_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f68c7b624fa030f4": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "2_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7f9ce88818d75568": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "3_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d46e888c0b95a973": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "3_2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fa38e38519a2970a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "3_3.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e3892c37c53ca758": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "3_4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eeb356b27209ec5e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "3_5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cb1a657418b9922f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "4_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_78ab5a9c73a4e135": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "4_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2189c4c596fa66a2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "4_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_87ff4c2547d68c34": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "4_4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e6ecb7405f77c872": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_836437e5ec6bd453": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_10.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_95a8c5a7d694930c": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f8c9b37c3d28699e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0938bf49cd9c9512": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d7fb2d9bf74f40c4": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_04d523a78ce86cb3": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_6.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5c2e45ee943418fa": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_7.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d8a4e046b0b3cffa": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_8.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_41ec6a5349470349": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_9.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf6558cec5789370": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_560d6345a43163e9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_10.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dbcd0001ac9d59b9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_11.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ef194c3c81b4f123": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_12.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8985d1f2c61265c9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b3c84f13fc97b961": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b7a6eefb8bef11d8": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b3681ff7466f5b1a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_542277e97bc5674b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_6.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_900840e1f0d73718": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_7.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad3a721a5adbcda0": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_8.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad04901305b524c5": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_9.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fe6d80e79e32e7f0": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_821881928d331143": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_10.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_748ccc272e9f014e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a5f1ab24ddf50ab8": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c2d7432cab3919bc": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d17953c972d86efc": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_87c1191c6b6adad1": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_6.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1c1cc2c21e212d50": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_7.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_002490065a6e43ee": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_8.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_188dd7b4ed728509": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_9.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_14fa8d1979f840c8": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_703e2b5afe340163": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e01163c295b5c7b5": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d59991e3e83947df": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "9_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_39b57193f079e24a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "9_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a524ee5549d0cd91": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "9_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7babc69fe23c68f4": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "9_4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a91aac103b2b074": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "9_5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_709096a4d8a9e39c": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "最少拍系统设计简明教程.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d947777bdb1bcde9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "计控笔记_第二版.out",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6eb3718065127d16": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "计控笔记_第二版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e8a78c12a0bcc1ab": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "计控笔记_第二版.synctex.gz",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a3eae9b41f92458": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "计控笔记_第二版.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dbf82625a6830b73": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "计控笔记_第二版.toc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f091e61522212a3b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "计算机控制系统笔记_第二版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_79816eca9b9fc3ba": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_84ebab435e50d217": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期末_自动控制原理_试卷.pdf",
+   "dedupe_key": "自动控制原理|2021-2022||期末|",
+   "duplicate_of": ""
+  },
+  "m_5f63358fc7bba94f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期中_自动控制原理_试卷.pdf",
+   "dedupe_key": "自动控制原理|2023-2024||期中|",
+   "duplicate_of": ""
+  },
+  "m_629c6bdf1d7209ce": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_自动控制原理_复习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_74da6084ca7ab134": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_02e6d26af174d214": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "180度与0度根轨迹关系.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5c8eb427cdc0dcb1": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "Bode图.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e353f263d3d8a677": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "Nyquist判据.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cfdc3eff2e9f6ded": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "Nyquist图.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e2a0a5bc4e2954bd": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "10.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4055a013a3e67bbb": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "10N判据.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6b3b369fbe832e76": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "10稳定判据.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1c682e0961d37d26": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "11_1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c5d257c08771f242": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "11_10.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5ea61e27de28d441": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "11_11.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3155f3aeb3750462": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "11_2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d99bac2664685ba8": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "11_3.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a81c5f8dde739007": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "11_4.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8f3f7a39b2dbbb57": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "11_5.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_07863c22054821ec": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "11_6.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d81f1a0a811019d3": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "11_7.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_39464302a71f867a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "11_8.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1136a281a34dc46f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "11_9.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f5a74fff231bfd0c": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "12_1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2a30bd43a395a9ad": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "12_2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9765d10df78cd55": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "12_3.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6eae193f5272e71d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "12_4.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2fe09e7c6f48d252": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "12_5.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3da662ef92a978f5": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "12_6.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7d81365027e147db": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "13_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4dc1a9746bf0dda2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "13_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_60c25195074eecd2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "13_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6cf972bd6d53284a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "13_4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a0498aa72d489e71": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "1斜坡.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f0edb9190dbe470d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "1脉冲.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_db19a30a6cc773d8": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "1阶跃.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a7ddc7334b172bea": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "2分类.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8f48dbe78a13b4cf": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "2指标.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_22832409eae4cd39": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "2模型.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_17eecf5d933ac69f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "2欠阻尼.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a12a57566da653a6": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "2要素.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_96b3777998dc9e28": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "3微分.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c5fb09b260ac371e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "3改善.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3c6631b1d19e019d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "3比例微分.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b3390b53fe36db5e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "3规律.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d121b985f8747921": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "4判据.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d36848fbd61dc983": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "5表.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_718841cb5e716ddc": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "5过1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf87707291220970": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "5过2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_11de3dfae581380e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "6总结1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f1a57f6c7bb64e9e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "6总结2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b64b811084c29b93": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "7-1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d5d370ecae5342b3": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "7-2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3b57d9eea994563c": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "7-3.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7d0aa2a283d45b34": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "7-4.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5c70d48efa0608d3": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "8.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a791bc2e658c6e49": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "9.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_52fd46e7d1591c75": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "9非最小项系统1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6a071eb988bca7b6": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "9非最小项系统2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_60c537a8013362c7": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "B_1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6e4f304fbce112d5": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "B_2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2eb46c1f2388c9e9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "B_3.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc4045d85ce0b9bc": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "B_4.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_432cec3ea9b507ac": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "B_5.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e838161f64e6ca2e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "B_6.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4f5d151e32bdd26e": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "B_7.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0f8cd67628ee9553": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "一阶系统模型.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a9d884ed914bf48d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "典型结构.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_414b39e589fbec19": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "变换规则.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_47efbb9a4c429b72": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "定理.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d74e5455a8071fd": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "带干扰.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1cad5c5e941a176b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "根轨迹圆.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0f37a718d3b3efdc": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "菜.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_99a43169183fbe70": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "规则五.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aab9ee90a3ffac4f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理/picture",
+   "name": "轨迹方程.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9f562047d6b79873": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "二阶系统拓展.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_be3b8ad76d6f447b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "传递函数补充内容.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0d03748c1c4ac4f9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "广义根轨迹.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_664152b9dbe319a6": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "拉普拉斯变换.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0baab5296712ee92": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "根轨迹.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_665741431eb7043f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "根轨迹特殊类型题.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2c7c9dffe9a51d70": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "稳定裕度.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ce41e7358a7da9e7": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "线性系统准确性分析.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12f85195cf1b4ba5": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "线性系统快速性分析.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e7d2ecd6d0a692a5": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "线性系统的快速性分析.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a4e5dc971a67287a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "线性系统稳定性分析.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac60a4a9324da6f4": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "结构图的等效变换.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_11814a4e3daf5c25": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "超前串联校正.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_103ee9e808098f40": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "非最小项系统.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_79b923a1e05cab8f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/自动控制原理",
+   "name": "频率特性基本概念.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a2059d2f0acacea9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "自动控制原理笔记_第一版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2c314418c930deb8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第三版本)/BFS",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b683f339120fe12": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第三版本)/DFS_迭代",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_45463a87dbb0363f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第三版本)/DFS_递归",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5b6f61408a52dd92": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第三版本)",
+   "name": "Readme.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dcfa269a3a831568": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第二版本)/BFS广度优先",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c243b8f7b43baa3b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第二版本)/BFS广度优先",
+   "name": "queue.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ce890df4f868e046": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第二版本)/BFS广度优先",
+   "name": "queue.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2cac515b2ef39870": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第二版本)/C++版",
+   "name": "detection.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_537c293f676b2340": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第二版本)/C++版",
+   "name": "detection.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0edf1d8669258138": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第二版本)/C++版",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9c27d19d30930d42": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第二版本)/C++版",
+   "name": "stack.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5fe8841c8a2e727a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第二版本)/C++版",
+   "name": "stack.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e23a37a07833973": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第二版本)/C语言版",
+   "name": "maze.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1da7c6d846bc771f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第二版本)/C语言版",
+   "name": "stack.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2c05b1568d5c37f3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第二版本)/C语言版",
+   "name": "stack.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7fdd4be6bbe489ce": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题(第二版本)",
+   "name": "Readme.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_00cb04e634be3df8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题",
+   "name": "Maze.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d18c72d3c3f3e8f9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "1迷宫问题",
+   "name": "head.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6f3da53960c8512f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "迷宫问题_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_455c25d47e4d2aee": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行业务模拟问题(第三版本)",
+   "name": "Readme.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1588e0dbaf5444a2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行业务模拟问题(第三版本)",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3ea013180c20765f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行业务模拟问题",
+   "name": "BankProblem.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_17139137fe2d16cf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行业务模拟问题",
+   "name": "head.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3940a0e73d70a806": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验2_银行业务模拟系统_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ba4b43b8faccbca2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行业务模拟问题",
+   "name": "阅读说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8afa563c8b465166": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C++版本",
+   "name": "bank.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a32fa8981a151709": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C++版本",
+   "name": "bank.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6cdccf39a6a549b6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C++版本",
+   "name": "day.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a57006943204b7c6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C++版本",
+   "name": "day.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d1b923727285ad35": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C++版本",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4c804e55bf1c9809": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C++版本",
+   "name": "queue.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_955fda386886076a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C++版本",
+   "name": "queue.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7477f0b0db1684a2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C++版本",
+   "name": "realtime.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_66e476993b13f20c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C++版本",
+   "name": "realtime.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_166822c8b2dfa284": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C版本",
+   "name": "bank.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5caf7305c81e693d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C版本",
+   "name": "bank.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd5ee3afe1857ada": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C版本",
+   "name": "customer.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1b6d452b37522c3d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C版本",
+   "name": "customer.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ff16f4bcc8bcd855": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C版本",
+   "name": "head.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7db6ba0223ec4e5d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C版本",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_43ce4f1bd9c584d5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C版本",
+   "name": "random.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b86a848c8f5848db": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C版本",
+   "name": "random.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f20d2bf4aedd6efe": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C版本",
+   "name": "realtime.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ab7d219d4b3534da": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)/C版本",
+   "name": "realtime.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1ab586ebc4dc1e2b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2银行问题(第二版本)",
+   "name": "Readme.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_397270847a59170a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第三版本)",
+   "name": "DeCode.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fb0f2ff8d521ff11": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第三版本)",
+   "name": "EnCode.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bb2aa8dac9ca3f0a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第三版本)",
+   "name": "Stats.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4be124c75d85f02d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第三版本)",
+   "name": "readme",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29381c3e225ce8eb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第二版本)",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1fbd6927ef4c6fe2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第二版本)",
+   "name": "Words.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_03d46e1bfe9990e7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第二版本)",
+   "name": "file.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_495d6a362b6e33d3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第二版本)",
+   "name": "file.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_02151bf07d774518": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第二版本)",
+   "name": "gui.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3f7ce845db97499f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第二版本)",
+   "name": "gui.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4aadecc178a9fac4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第二版本)",
+   "name": "huffuman.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4970d9fe593deda1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第二版本)",
+   "name": "huffuman.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1c6ef61ec31710cc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第二版本)",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9e3e542364da6740": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第二版本)",
+   "name": "weight.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d99cc0d1e478a5c7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码(第二版本)",
+   "name": "weight.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c87d1257a7b2d26c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码",
+   "name": "Huffman.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_56be3582d947b11e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码",
+   "name": "Problem.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ee1b3ac78c00279f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "3哈夫曼编码",
+   "name": "head.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c7bea2e87caadfec": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验3_哈夫曼树编码解码_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7998b24fc1699f3b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "4最短路径(第二版本)",
+   "name": "End.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_868b4a116218f5c5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "4最短路径(第二版本)",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ed525b05649bf6b4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "4最短路径(第二版本)",
+   "name": "graph.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6d1eff710db3c050": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "4最短路径(第二版本)",
+   "name": "graph.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8d6c13b0ebe36e56": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "4最短路径(第二版本)",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1b48ca04a4733f68": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "4最短路径",
+   "name": "Dijkstra.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1e4f0d88bae6168a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "遥感影像坐标配准与信息提取_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fe23812ab5797228": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验4_旅游景点咨询系统的设计与实现_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eadec72d44a85926": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验4_最短路径算法及应用_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b374f2b3f76e6c35": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表(第二版本)",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6a4a1dd3dda85f11": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表(第二版本)",
+   "name": "file.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_79cfdf62af36c590": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表(第二版本)",
+   "name": "file.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2d31a12f800ec6a1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表(第二版本)",
+   "name": "gui.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2311da846e510561": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表(第二版本)",
+   "name": "gui.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_911d6d8ca505ae17": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表(第二版本)",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2e754b92b17ee66": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表(第二版本)",
+   "name": "phone_dir.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b1dbdabbc806b99": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表(第二版本)",
+   "name": "phone_dir.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_51a6da308adbeb12": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表(第二版本)",
+   "name": "test.pdir",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bdeeba198a9ed880": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表(第二版本)",
+   "name": "test2.pdir",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a229a2bdcb19f2c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表",
+   "name": "hash.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29a7a49f98169c05": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表",
+   "name": "hashproblem.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c856dbcb433ca5fe": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "5哈希表",
+   "name": "readme.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_04bf603664ee254c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验5_通讯录查询系统的设计与实现_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3783009e5f8f741f": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9ea409a8a23c4f20": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_绪论_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af939ad0871e7e45": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_线性模型_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6e6aba2093657776": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_非线性分类_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f152b022141ab065": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_无监督学习_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_78c53b74c2abae08": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_神经网络与深度学习（一）_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d8266336946a0be1": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_神经网络与深度学习（二）_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e94543f058160490": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_知识表示方法_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d80fa5e011cce0a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_搜索技术_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_58b1b62fa5ef2541": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第09章_推理技术_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_800df4d01e0885ca": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第10章_蚁群算法与粒子群算法_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d11fe30213d36434": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset",
+   "name": "iris.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fc3a4464fd2138ca": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/iris",
+   "name": "Index",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0fed2a99db77ec53": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/iris",
+   "name": "bezdekIris.data",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e3e8871fa939e16a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/iris",
+   "name": "iris.csv",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6f608b71a7317216": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/iris",
+   "name": "iris.data",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_71a09fb3ee237614": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/iris",
+   "name": "iris.names",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f088c6c7b6f36a2c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/iris",
+   "name": "try.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_839c8b8c3cd0383e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset",
+   "name": "liver+disorders.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4796d73141df8488": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/liver+disorders",
+   "name": "Index",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a166a3e7a6f4dc41": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/liver+disorders",
+   "name": "bupa.data",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b8c348733ec58bd1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/liver+disorders",
+   "name": "bupa.names",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7016bca5a1a7c8da": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/liver+disorders/costs",
+   "name": "Index",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9f7b0e8a2cdaa6b2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/liver+disorders/costs",
+   "name": "bupa-liver.readme",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3f81ab3648ef0111": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/liver+disorders/costs",
+   "name": "bupa-liver.cost",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8f41ca20f1f4df57": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/liver+disorders/costs",
+   "name": "bupa-liver.delay",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53cb509cf4adb480": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/liver+disorders/costs",
+   "name": "bupa-liver.expense",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_de4e0b3023a2f2f9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/liver+disorders/costs",
+   "name": "bupa-liver.group",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ef9a8e56a473ec9e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/liver+disorders",
+   "name": "noteDuplicates.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_884e9434c3dcb589": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset",
+   "name": "soybean+large.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e8e65a7cf07c866c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/soybean+large",
+   "name": "Index",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1c73249f13e43ce5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/soybean+large",
+   "name": "backup-large.data",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_387b5227ef926ede": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/soybean+large",
+   "name": "backup-large.test",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f096d1675db02700": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/soybean+large",
+   "name": "fisher-order",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_147db9efdf0083ec": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/soybean+large",
+   "name": "soybean-explanation",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_04b99f2728ded9f5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/soybean+large",
+   "name": "soybean-large.data",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_93b8763b12745e02": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/soybean+large",
+   "name": "soybean-large.names",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ff1c5f5c41ddc9a8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/soybean+large",
+   "name": "soybean-large.test",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_927d1206b42e51ce": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/soybean+large",
+   "name": "soybean-small.names",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c9f6f4926768fbd0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/soybean+large",
+   "name": "stepp-order",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0d80d41d9009399d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/soybean+large",
+   "name": "why-various-soybean-databases",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c4a923f66c4e060c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset",
+   "name": "waveform+database+generator+version+1.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd97520dab61acf6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/waveform+database+generator+version+1",
+   "name": "Index",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2f8350bbb7cdc49b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/waveform+database+generator+version+1",
+   "name": "waveform-+noise.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f14c8771232dd926": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/waveform+database+generator+version+1",
+   "name": "waveform-+noise.data.z",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b95842ef008156c0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/waveform+database+generator+version+1/waveform-+noise.data",
+   "name": "waveform-+noise.data",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e0027a94aebf40e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/waveform+database+generator+version+1",
+   "name": "waveform-+noise.names",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_892eccb2b3551e9c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/waveform+database+generator+version+1",
+   "name": "waveform.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0b289b4b8e54648a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/waveform+database+generator+version+1",
+   "name": "waveform.data.z",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_da332f3121943f58": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/waveform+database+generator+version+1/waveform.data",
+   "name": "waveform.data",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c847934d851ab03e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/waveform+database+generator+version+1",
+   "name": "waveform.exe",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_58d9a1aef2d50899": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/waveform+database+generator+version+1",
+   "name": "waveform.names",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_18b4d927dd103843": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset",
+   "name": "waveform+database+generator+version+2.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2bae62c448122062": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset",
+   "name": "wine.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c24d1f17df97bdde": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/wine",
+   "name": "Index",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6be6b1203f3d51df": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/wine",
+   "name": "wine.data",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f1b84f2ef845e0bd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/wine",
+   "name": "wine.names",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d490132536282771": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset",
+   "name": "zoo.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c47bf2593d4cd6c4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/zoo",
+   "name": "Index",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cddc71c26ab9bc82": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/zoo",
+   "name": "zoo.data",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_db3dd334beb643c9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "dataset/zoo",
+   "name": "zoo.names",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f74d210125a24a59": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "人工智能实验所附材料.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0710d762fb146cb7": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "本科人工智能实验_2023年.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd5abc118ffb33ad": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_机器人运动控制_A卷_试卷.pdf",
+   "dedupe_key": "机器人运动控制|2023-2024||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_73f21410b351e3ac": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_机器人运动控制_A卷_答案.pdf",
+   "dedupe_key": "机器人运动控制|2023-2024||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a3652889200f4e29": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_机器人运动控制_B卷_试卷.pdf",
+   "dedupe_key": "机器人运动控制|2023-2024||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_13f6692bd4adbdf0": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_机器人运动控制_B卷_答案.pdf",
+   "dedupe_key": "机器人运动控制|2023-2024||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_3b8e370cfd958be8": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "历年试卷",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b0befa62212c2b49": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7e1528c8ffc05d95": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "1_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd9a59181f5590d5": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "1_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9ff764173b5320e8": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "2_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9f003c1213fd0254": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "3_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_82ddc6f58a7b2061": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "4_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_be3925f151e4c514": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "4_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_777489512aa0fd91": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "4_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3b17a9877de0cabb": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4aa693d212eaa187": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_84da493775e7ace9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "5_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_530ebfa0fc3edcb9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4f2ab225c39c3722": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_73d8a43463bf496d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a4e8d1aa91638499": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d80929a8c489777a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a17adf8e5c599fd2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "6_6.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fed7d21fa9d6e65c": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9438adcb0ae7e5fd": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fbb52263b84e489d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3066d852016cb7dc": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_069c2fc519282f13": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c342b4f9148a1989": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_6.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d5863be07df4b239": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "7_7.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_64e10d9484271efd": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_96284cd3144ad1b1": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_10.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a2d87aceda180953": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_11.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_92e65925594d1b3f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_12.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_66bdec9d05a4d546": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_728822762d1a8d63": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf24d3eeb4da9d4a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_149237fbc8591039": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9ec7fd357bd932ac": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_6.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d215bdc3621529f1": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_7.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7f67f7c2ad0c2fb0": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_8.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fb996fbeda5fa2ce": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记/img",
+   "name": "8_9.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_368535b79427a5c2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "位置与姿态表示.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_58b6b6ee9418ce40": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "单关节位置控制.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc67dbc171b76f5d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "机器人动力学.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53efdb0d8d7ed971": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "机器人控制技术.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e0e76fc487239aa4": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "机器人运动学.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a06dc4037eea0f6d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "柔顺控制.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9f0dc0e9783b9ce0": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "连杆变换.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_42f9fe056477adf3": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "笔记",
+   "name": "速度运动学.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bcaad3f1eb8ee2ab": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2023-2024学年_期末_机器人运动控制_重点整理.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_164eeaf94b1923ae": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "机器人运动控制_重点整理_2024.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6d6b007fe6a4b4ec": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "机器人运动控制_重点整理_2024.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd0698827593eb37": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "机器人运动控制_重点整理_2024.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1b0219242af8398b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "机器人运动控制_重点补充_2024.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d603382421766757": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2025年_机器人运动控制_考试重点.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3ba46a1110532fce": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9deecfccb093fea4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第三次实验/XITONG_3",
+   "name": "XITONG_3.pro",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ceb6022c8d34474": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第三次实验/XITONG_3",
+   "name": "XITONG_3.pro.user",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e804edad4c310c51": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第三次实验/XITONG_3",
+   "name": "drawingwidget.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6545b4e3a05ddae7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第三次实验/XITONG_3",
+   "name": "drawingwidget.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd25ef9509272b4b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第三次实验/XITONG_3",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b88860006dc1d3da": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第三次实验/XITONG_3",
+   "name": "mainwindow.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d15a80f1ff73df1d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第三次实验/XITONG_3",
+   "name": "mainwindow.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_195102329e4685bc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第三次实验/XITONG_3",
+   "name": "mainwindow.ui",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cbc1798ea54a2406": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "系统环境编程_第三次实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ee7960c17920448d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/2-1",
+   "name": "info_20241203_111253.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c919f29cccaeb09e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/2-1",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_387e4577fe505112": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/2-1",
+   "name": "res.qrc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_71cb59b71d586f10": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/2-1",
+   "name": "style.qss",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0495c9d73ecbd5a7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/2-1",
+   "name": "untitled2.pro",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_89f1b99d77a9044c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/2-1",
+   "name": "untitled2.pro.user",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7cdd34d786638741": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/2-1",
+   "name": "widget.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a444a073a88b9675": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/2-1",
+   "name": "widget.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2d03a2146a9953d9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/2-1",
+   "name": "widget.ui",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3e2e034b74d67f07": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/XITONG2-2",
+   "name": "XITONG2-2.pro",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_de42382955af1109": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/XITONG2-2",
+   "name": "XITONG2-2.pro.user",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_84624dd00b72e137": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/XITONG2-2",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d11f69113004dc69": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/XITONG2-2",
+   "name": "mainwindow.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7f31f79db7a9999a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/XITONG2-2",
+   "name": "mainwindow.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9cd8dd4de73d920a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/XITONG2-2",
+   "name": "mainwindow.ui",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad0812223c10da98": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/XITONG2-2",
+   "name": "rsc.qrc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7548076149659e28": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第二次实验/XITONG2-2",
+   "name": "style.qss",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_87e5c6386171c953": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "系统环境编程_第二次实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f1266e77308f0a86": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-C",
+   "name": "Painter-C.pro",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86a21538545494cc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-C",
+   "name": "Painter-C.pro.user",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_071efd37b3d21b9a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-C",
+   "name": "command.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2f1aa22d593e5cb8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-C",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2307ec6e82d535c9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-C",
+   "name": "widget.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d05f480a4b9029fb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-C",
+   "name": "widget.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8af9e19379f2044d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-C",
+   "name": "widget.ui",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_40cc2a783d2bac40": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-S",
+   "name": "MsgHandle.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af6e015069a2052b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-S",
+   "name": "MsgHandle.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6477bd998030695e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-S",
+   "name": "Painter-S.pro",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_050e621840c6e29a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-S",
+   "name": "Painter-S.pro.user",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf1adb74bdce771e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-S",
+   "name": "drawingwidget.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_981fd3c791dbb705": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-S",
+   "name": "drawingwidget.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_65cb9ced435323a1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-S",
+   "name": "widget.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4bf82186b0fb6db7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-S",
+   "name": "widget.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a5062c33e86e3515": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第五次实验/Painter-S",
+   "name": "widget.ui",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2a2abc8e827df4ed": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "系统环境编程_第五次实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_79fb27114a255a9a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "曲线拟合和函数逼近案例_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8f5a64c98facd107": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_线性方程组的解法_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7aa982716f92b5b1": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_插值法_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc33a969ef0f44ba": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_曲线拟合_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e6168663a9252897": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期中_数值分析_试卷.pdf",
+   "dedupe_key": "数值分析|2023-2024||期中|",
+   "duplicate_of": ""
+  },
+  "m_79b3b963e47749ce": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "Gauss-Seidel迭代法matlab程序.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bc59ffa0b4ae90a4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "Gauss-Seidel迭代法python程序.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c6b423aeecb978fc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Grout分解_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_06e2c970cd6692df": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "Jacobi迭代法matlab程序.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ca499b2dcefbd11a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "Jacobi迭代法python程序.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9207ccdd5ca92d87": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "Lagrange插值matlab程序.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ba68d179ec879eee": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "Newton-Cotes公式计算数值积分matlab代码.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2775b8c3d00d1800": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "Newton-Cotes公式计算数值积分python代码.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c3ae19246c0a91c1": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "m关系式_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_95d4f7d2103a8313": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "一般曲线拟合matlab代码.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fb311ea5d1394951": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "一般曲线拟合python代码.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_efa3d5a4477b51f2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "中国剩余定理与拉格朗日插值公式_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d3046ee9d596c6aa": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "复化梯形公式计算积分matlab代码.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_83f34fcc674438da": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "复化梯形公式计算积分python代码.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_91ee8c6820b681cd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "复化辛普森公式计算积分matlab代码.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a4ebb3f033f14c4d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "复化辛普森公式计算积分python代码.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f3364c70481c3795": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "多项式拟合matlab代码.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9f9f064595739c31": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "多项式拟合python代码.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e3a0c97bcf58c187": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "差商表计算matlab程序.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f146b40a142bfcbe": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "弯矩法三次样条插值matlab程序.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_03bdaed94dd43bfa": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "斯蒂芬森加速迭代法_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ae2b46cdc5df9aef": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "牛顿-拉弗森迭代方法由来.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a3d2616a168d8dbf": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "等距节点牛顿插值公式_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7e5bde18b770683c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "线性方程组迭代法案例_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_baa0967ddd075ab0": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "说明.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aa65e2267bd0252f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "超松弛迭代法matlab程序.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_953843ae27c85279": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "超松弛迭代法python程序.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dea9eac2106510b3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课外补充和一些代码",
+   "name": "转角法三次样条插值matlab程序.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_13c6c85ff236166b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_软件工程_试卷及答案.doc",
+   "dedupe_key": "软件工程|2008-2009|||",
+   "duplicate_of": ""
+  },
+  "m_a087e6198f4d86f8": {
+   "type": "试卷",
+   "volume": "",
+   "period": "",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_软件工程_A卷_试卷.doc",
+   "dedupe_key": "软件工程|2012-2013|||A卷",
+   "duplicate_of": ""
+  },
+  "m_dc934a1da9c496e4": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "GBT8567-2006计算机软件产品开发文件编制指南.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_76f3286fb0897e5d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_思维导图.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8fe2047ee7f68325": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_习题一_参考答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6aec127facc28e26": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_习题七_参考答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b56e09cdca595fcd": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_习题三_参考答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_469aad69f92ffe21": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_习题九_参考答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_425f13010ec3bf50": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_习题二_参考答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_69a75dadf0a9012c": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_习题五_参考答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b44a6559ff61ad95": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_习题八_参考答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a5fd134c2ee72526": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_习题六_参考答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8ba0f4dd7c4969c7": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_习题十一_参考答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9763a491cd419189": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_习题十_参考答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_59b55ce304f19c2d": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_习题四_参考答案.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c6d440c0dd70dda3": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "周例会_会议纪要.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b19918c9777dae2a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_软件工程综述_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_61c23a2b9cf7f4e4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_面向对象的设计_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b1df882e2634b98c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_可行性研究_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e9a1a50e4bdf4652": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_软件过程_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d461cad79bb31f20": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_结构化软件设计_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_66264e6d44e610fc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_面向对象的需求分析_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_00645b0f61282167": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_结构化需求分析_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f83b2459b312c7dd": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "综合实验报告_模板.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_578b72bc50bbf79e": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_课堂练习与参考答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4dd2bd049f0754b3": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_例题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_10b580d50277db50": {
+   "type": "试卷",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_A卷_试卷.doc",
+   "dedupe_key": "软件工程||||A卷",
+   "duplicate_of": ""
+  },
+  "m_e2934fed28013619": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程导论_第六版_课后习题答案.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8a38bd743961016f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件工程_操作题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d7ebe9aa3e4c57f6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软工各类文档.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f7e52cd2cb9a302c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT",
+   "name": "Fig1_1.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a8e017f1817c754e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT",
+   "name": "Fig1_5.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f4c044ee7b719b7b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT",
+   "name": "P1_Music.wav",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bb747667cb9a375d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT",
+   "name": "example2_2.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f61a6ceea88afb5d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT",
+   "name": "example2_3.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a83fc43c88a0d3ac": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT",
+   "name": "example5_7.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_beb44147e86af0fe": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "PPT",
+   "name": "recur.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12300eda79ba9928": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "导引_离散时间系统分析_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_94545c576ee22053": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第一章_离散时间系统分析_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7110ee0b36e084d8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第三章_离散时间系统分析_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f36adb9f01a6ba1e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第二章_离散时间系统分析_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_57c17bdb32b2acb6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第五章_离散时间系统分析_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0c87d59a51379eec": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第四章_离散时间系统分析_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ce60d1682efb21b6": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af19ba7630aebe94": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第一章_习题解答.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ff7158374e34b484": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第三章_习题解答.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_13fda0508587416d": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第二章_习题解答.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3e900d054b9d1545": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第五章_习题解答.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_79a1978f29405040": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第四章_习题解答.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_970ee9d0036b04f0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "SNN_Spiking_Neural_Networks_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29ab44cb34741fa2": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Understanding_Deep_Learning.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_caaf84c6b9a441bd": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_机器学习概述_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fc4bd63b0eb8ea28": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_线性模型_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6ee440a73def3e97": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_前馈神经网络_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_64b5f1fc7bdd93a2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_注意力机制与外部记忆_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b9e063f880ec3de7": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "深度学习实验_PART1.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_66a78bf7c62fb574": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "深度学习实验_PART2.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4df1dd8c2df7b111": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "深度学习实验_PART3.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_103f7da8feb990a7": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "深度学习实验_PART4.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e2015f198f0cba29": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "深度学习实验_PART5.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d61dac975a799952": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "深度学习实验_PART6.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_90b2ecb27bf78ce3": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第12讲_基于大模型的提示学习_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9d73f79bbb680ae": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07讲_深度生成式模型_Part-II_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8542d232221e0d1d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07讲_深度生成式模型_Part-I_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b8215cacff444c36": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06讲_网络优化与正则化_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_64c238455d6625e5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第11讲_深度强化学习_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ea75a0c31ed5bf69": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "视觉跟踪_从单模态到多模态_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_43a11307d48a1e85": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Python_第一次上机实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2144130dedb79cfe": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Python_第三次上机实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e8a193b8751e5b51": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Python_第二次上机实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0a3f41617629986c": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Python_第四次上机实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_63e0646ff19cb225": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Python_第五次上机实验.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_837a2779ff0f5f98": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Python_第六次上机实验.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3b1506eb783913a1": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fb1770fac6aab710": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Python_大作业.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_145e1b1cb4dc792f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大作业",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a8274e1106c76925": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大作业",
+   "name": "main.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9207cc4bb00a4e77": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大作业",
+   "name": "matrix.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b5fb57305c20c146": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验1.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2f8e6a63affb57a6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验2.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c4a59851fd5db5ba": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验3.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0471c2de493a083b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验4.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e55ff8b0c6ee53be": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验5.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_94be93e9c09a4d76": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验6.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d688425698ee2743": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "智能控制_第4版_刘金琨_电子课件.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_644099b41209ce40": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_680566e00f7ecefa": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第一章_概论_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f63c2fe10b0279a3": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第七章_分布式控制系统_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e70433a375588ebe": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第三章_专家控制系统_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b31c8ab95a7e3918": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第二章_递阶控制系统_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_87139d20e3314d15": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第五章_神经控制系统_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cf615c6eb75229f6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第八章_进化控制与免疫控制_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c11a07fdb4daf12c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第六章_学习控制系统_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f1e96c0c5126b981": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第四章_模糊控制系统_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2d819440f8dc83db": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "智能控制_第一章_概论_笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bb02c44b52d766ad": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "智能控制_第四章_模糊控制系统_笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_341705d836da28b8": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "智能控制_作业1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_36df4bc306258259": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "智能控制_作业2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_511c81c1488d48d1": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "智能控制原理与应用_第3版.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_84c3d613b3707e2d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "智能控制_2025_复习范围.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_36cc5383ed0ceaf3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_第二学期_期末_数据库原理_A卷_试卷_大致题型.pdf",
+   "dedupe_key": "数据库原理|2025-2026|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2a335760e7bb20c8": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_第二学期_期末_数据库实验_随堂测试.zip",
+   "dedupe_key": "数据库实验|2025-2026|第二学期|期末|随堂测试",
+   "duplicate_of": ""
+  },
+  "m_7ff7237b4fa2ddad": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a7d7a7b548ffdbfa": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第10章_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_898f86f009b699cb": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ba3433c807898fbd": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b826b56474d88894": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ed79c4793e4d1cb": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29c4c6f83594ab95": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_15151bc966e592f5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_1_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b3ff5c4fbeca2a58": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_2_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53c895277f2d8a86": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_3_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b1c563c1d672c2a5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ec3ecf75ffb50c03": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第09章_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a370f643296b83b0": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "凸优化_2023_大作业要求.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_194c5ddb941cbd63": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末_最优化方法_A卷_试卷.pdf",
+   "dedupe_key": "最优化方法|2024-2025|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_44cb5e0a7a6dbe5d": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_第一学期_期末_最优化方法_A卷_试卷_考生回忆版.pdf",
+   "dedupe_key": "最优化方法|2025-2026|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d17a9e54c0931be8": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2025-2026",
+   "subdir": "",
+   "name": "2025-2026学年_第一学期_期末_优化理论及应用_试卷.pdf",
+   "dedupe_key": "优化理论及应用|2025-2026|第一学期|期末|",
+   "duplicate_of": ""
+  },
+  "m_075dbdad1e26d38f": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "凸函数证明题_解答_1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_780667fe945ab91c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "凸函数证明题_解答_2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ee8b28e6be80b968": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "凸函数证明题_解答_3.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bb64fd66539e232f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "凸优化_2024_重点内容.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_878def3091d38939": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Convex_Optimization_教材课后答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_21bbddc436d2d9ff": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b793a8d014920415": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "cvxslides_2023_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_46b11431ffb9aadb": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "凸优化_期末复习笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8703f4cb80083cbd": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "凸优化_大作业教程.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b3e58023c064d9bf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "基于四旋翼无人机的仿真",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7b87fe429788a9c8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "移动机器人路径规划/DFS",
+   "name": "file.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6b3cd76330fc8903": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "移动机器人路径规划/DFS",
+   "name": "file.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_25b9793e6d1519cf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "移动机器人路径规划/DFS",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5deb7382c6d043d4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "移动机器人路径规划/DFS",
+   "name": "path2picture_cpp2matlab.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2e57fa245944f2a0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "移动机器人路径规划/RRT",
+   "name": "RTT.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fb34876c36c4c593": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "移动机器人路径规划/RRT",
+   "name": "RTT.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e11f1c98bd3ef205": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "移动机器人路径规划/RRT",
+   "name": "file.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ff6fbdd496647f75": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "移动机器人路径规划/RRT",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d280f719a8d845b7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "移动机器人路径规划/RRT",
+   "name": "matrix.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a9ab95149cb09045": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "移动机器人路径规划/RRT",
+   "name": "matrix.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b38f32610a2c7987": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "移动机器人路径规划/RRT",
+   "name": "path2picture_cpp2matlab.m",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1fcd8c1acf5151c9": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "MIPS32指令手册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ba2a143cb208e541": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "MIPS指令集.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac340b676ba2b622": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Mars4_5.jar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3563e8ff8b654a72": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a2005466bd27583e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "cs3410.jar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c4b60b6cd9a4d794": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "mips-probe.jar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_db6dc786b9ea9425": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "硬件综合训练_课件1_任务和要求.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_82a32657e786b3c4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "硬件综合训练_课件1_多周期微程序CPU.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_053cb7569a7986ce": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "硬件综合训练_课件2_多周期硬布线CPU.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e248325c6429d9fb": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_10e24f3209c9f773": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "安装部署手册.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d1fab5ec9555bded": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数据字典.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_75f67f07a0f76739": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "概要设计说明书_v1.3.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c426988b59206a3c": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "测试用例.xls",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ee8682a2394eebb7": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "用户使用手册.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_027b7ad1fefb93b0": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "立项书_v3.0.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4c5097cfb94fe238": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "需求分析说明书_v2.0.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cbf0a55c406b5f37": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "机器人结构_重点完全版.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6114619f3ef0291f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "机器人结构_重点完全版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e1d9e09cbebaabc9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "机器人结构_重点补充.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b34ab985b31719b1": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "机器人结构_重点补充.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2a4ebc9459eebb78": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件构造_作业1.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8f5ac20bdc25f4d5": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件构造_作业2.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_65aea6be9c098807": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件构造_作业3.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1de27ec8e22db083": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "软件构造_大作业.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_17265f1d2138a610": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "PLC_笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fdb5957481854b78": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_69bfaed7c55490a8": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程设计一.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_87f81b687b9b337e": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程设计二.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  }
+ }
+}

@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-17T18:11:32+08:00",
+ "max_bytes_per_repo": 3221225472,
+ "count": 9,
+ "repos": [
+  {
+   "name": "ahu-materials-career",
+   "title": "升学与发展（保研、考研、竞赛、转专业、飞跃手册与经验攻略）",
+   "path": "repos/ahu-materials-career",
+   "categories": [
+    "升学与发展/保研",
+    "升学与发展/竞赛",
+    "升学与发展/考研",
+    "升学与发展/转专业",
+    "升学与发展/飞跃手册与经验攻略"
+   ],
+   "file_count": 976,
+   "content_bytes": 972341621,
+   "flags": {
+    "copyright_review_book": 64,
+    "large_pdf_review": 5,
+    "no_license": 976,
+    "privacy_review": 240,
+    "source_no_selling_teacher_ppt": 99
+   },
+   "sources": [
+    "ai",
+    "cs",
+    "ic",
+    "kaoyan",
+    "leap",
+    "security"
+   ],
+   "git_commit": null
+  },
+  {
+   "name": "ahu-materials-foundation",
+   "title": "学科基础（数据结构、离散数学、操作系统、网络、电路模电数电、计组微机、信号复变制图）",
+   "path": "repos/ahu-materials-foundation",
+   "categories": [
+    "学科基础/信号与系统",
+    "学科基础/复变函数与数理方程",
+    "学科基础/工程制图",
+    "学科基础/操作系统",
+    "学科基础/数据结构",
+    "学科基础/电路与模电数电",
+    "学科基础/离散数学",
+    "学科基础/计算机组成与微机原理",
+    "学科基础/计算机网络"
+   ],
+   "file_count": 1886,
+   "content_bytes": 1794561648,
+   "flags": {
+    "copyright_review_book": 41,
+    "large_pdf_review": 1,
+    "license_GPL-3.0": 15,
+    "no_license": 1871,
+    "privacy_review": 12,
+    "source_do_not_redistribute": 17,
+    "source_no_selling_teacher_ppt": 50,
+    "source_restricted_no_bulk_copy": 227,
+    "source_restricted_no_improper_dissemination": 161
+   },
+   "sources": [
+    "ai",
+    "cs",
+    "cs_extra",
+    "ee",
+    "ic",
+    "internet",
+    "physics",
+    "sbi",
+    "wendian"
+   ],
+   "git_commit": null
+  },
+  {
+   "name": "ahu-materials-major-engineering",
+   "title": "学院专业 · 工学（计算机与人工智能 / 电子信息与集成电路 / 互联网与网络空间安全）",
+   "path": "repos/ahu-materials-major-engineering",
+   "categories": [
+    "学院专业课/工学/互联网与网络空间安全",
+    "学院专业课/工学/电子信息与集成电路",
+    "学院专业课/工学/计算机与人工智能"
+   ],
+   "file_count": 2136,
+   "content_bytes": 2248828640,
+   "flags": {
+    "copyright_review_book": 95,
+    "large_pdf_review": 5,
+    "license_GPL-3.0": 1,
+    "no_license": 2136,
+    "privacy_review": 1,
+    "source_do_not_redistribute": 16,
+    "source_no_selling_teacher_ppt": 121,
+    "source_restricted_no_bulk_copy": 4,
+    "source_restricted_no_improper_dissemination": 233
+   },
+   "sources": [
+    "ai",
+    "cs",
+    "cs_extra",
+    "ee",
+    "elec_exp",
+    "ic",
+    "internet",
+    "physics",
+    "report_tpl",
+    "sbi",
+    "security"
+   ],
+   "git_commit": null
+  },
+  {
+   "name": "ahu-materials-major-sbi",
+   "title": "学院专业 · 石溪学院（单独）",
+   "path": "repos/ahu-materials-major-sbi",
+   "categories": [
+    "学院专业课/石溪学院"
+   ],
+   "file_count": 1921,
+   "content_bytes": 2715322287,
+   "flags": {
+    "copyright_review_book": 2,
+    "large_pdf_review": 9,
+    "no_license": 1921,
+    "privacy_review": 1,
+    "source_restricted_no_bulk_copy": 1921
+   },
+   "sources": [
+    "cs_extra",
+    "sbi"
+   ],
+   "git_commit": null
+  },
+  {
+   "name": "ahu-materials-major-science",
+   "title": "学院专业 · 理学（数学与统计 / 物理与光电）",
+   "path": "repos/ahu-materials-major-science",
+   "categories": [
+    "学院专业课/理学/数学与统计",
+    "学院专业课/理学/物理与光电"
+   ],
+   "file_count": 269,
+   "content_bytes": 477052569,
+   "flags": {
+    "copyright_review_book": 10,
+    "large_pdf_review": 4,
+    "no_license": 269,
+    "source_do_not_redistribute": 71
+   },
+   "sources": [
+    "math",
+    "physics"
+   ],
+   "git_commit": null
+  },
+  {
+   "name": "ahu-materials-major-wendian",
+   "title": "学院专业 · 文典学院（单独）",
+   "path": "repos/ahu-materials-major-wendian",
+   "categories": [
+    "学院专业课/文典学院"
+   ],
+   "file_count": 392,
+   "content_bytes": 994494785,
+   "flags": {
+    "copyright_review_book": 203,
+    "large_pdf_review": 5,
+    "license_GPL-3.0": 392,
+    "privacy_review": 1
+   },
+   "sources": [
+    "wendian"
+   ],
+   "git_commit": null
+  },
+  {
+   "name": "ahu-materials-public",
+   "title": "公共课（高等数学、线性代数与概率论、大学物理、英语思政通识、程序设计）",
+   "path": "repos/ahu-materials-public",
+   "categories": [
+    "公共课/大学物理",
+    "公共课/大学英语与四六级",
+    "公共课/思政与军事理论",
+    "公共课/概率论与数理统计",
+    "公共课/程序设计基础",
+    "公共课/线性代数",
+    "公共课/通识选修",
+    "公共课/高等数学"
+   ],
+   "file_count": 1878,
+   "content_bytes": 3009788792,
+   "flags": {
+    "copyright_review_book": 330,
+    "large_pdf_review": 12,
+    "license_GPL-3.0": 139,
+    "no_license": 1777,
+    "privacy_review": 1,
+    "source_do_not_redistribute": 60,
+    "source_no_selling_teacher_ppt": 602,
+    "source_restricted_no_bulk_copy": 327,
+    "source_restricted_no_improper_dissemination": 158,
+    "teacher_slides_review": 9
+   },
+   "sources": [
+    "ai",
+    "cs",
+    "cs_extra",
+    "ee",
+    "ic",
+    "internet",
+    "physics",
+    "sbi",
+    "wendian"
+   ],
+   "git_commit": null
+  },
+  {
+   "name": "ahu-materials-textbooks-review",
+   "title": "教材与电子书",
+   "path": "repos/ahu-materials-textbooks-review",
+   "categories": [
+    "版权待确认/教材与电子书"
+   ],
+   "file_count": 29,
+   "content_bytes": 812377026,
+   "flags": {
+    "copyright_review_book": 29,
+    "large_pdf_review": 10,
+    "no_license": 29,
+    "source_no_selling_teacher_ppt": 28,
+    "source_restricted_no_bulk_copy": 1,
+    "source_restricted_no_improper_dissemination": 1
+   },
+   "sources": [
+    "ic",
+    "internet",
+    "sbi"
+   ],
+   "git_commit": null
+  },
+  {
+   "name": "ahu-materials-tools",
+   "title": "工具与模板（模板、脚本、学生手册与培养方案）",
+   "path": "repos/ahu-materials-tools",
+   "categories": [
+    "工具与模板/学习脚本与软件",
+    "工具与模板/学生手册与培养方案",
+    "工具与模板/实验报告与课程设计模板",
+    "工具与模板/论文模板"
+   ],
+   "file_count": 135,
+   "content_bytes": 116108569,
+   "flags": {
+    "copyright_review_book": 1,
+    "large_pdf_review": 1,
+    "license_GPL-3.0": 53,
+    "no_license": 82,
+    "source_no_selling_teacher_ppt": 11,
+    "source_restricted_no_bulk_copy": 1,
+    "source_restricted_no_improper_dissemination": 11
+   },
+   "sources": [
+    "ai",
+    "cs",
+    "ic",
+    "internet",
+    "math",
+    "report_tpl",
+    "sbi",
+    "thesis",
+    "wendian"
+   ],
+   "git_commit": null
+  }
+ ]
+}

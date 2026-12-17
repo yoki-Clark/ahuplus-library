@@ -1,0 +1,10 @@
+# 本地整理产物 / 缓存
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# 原始快照与内容分仓不随元数据主仓提交（9 个内容分仓各自独立 git 仓库）
+/raw/
+/repos/

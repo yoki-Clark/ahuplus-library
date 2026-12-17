@@ -1,0 +1,8267 @@
+{
+ "batch": "science-wendian-tools",
+ "notes": "数学与统计/物理与光电/文典学院按课程—类型整理；试卷统一为 <年份>_<学期>_<期中/期末/模拟>_<课程>_<卷型>_<试卷|答案|试卷及答案>；同场同卷的试卷与答案共用 dedupe_key；实变函数期中基础数学两条同内容文件保留一条并标 duplicate_of；高等代数同名多版本自动加 _版本2。LaTeX 实验报告/硕士论文模板与 Vscode 配置说明保留原相对目录（subdir）；电院 LaTeX 模板中的 .gitignore 因校验禁止点开头文件名，改为 gitignore。版权待确认/教材与电子书共 29 条统一归教材并清理书名；其中电磁场与电磁波.md 为“书太大未上传”的说明、模电 .keep 为占位文件，保留说明文件名。概率论历年试卷中的成绩登记表/补考成绩单/试卷统计分析表含学生信息，归其他，文件名不回写个人姓名。",
+ "course_map": {},
+ "materials": {
+  "m_a02c67334ae7ef94": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019级_复变函数_第二学期_期末_A卷_答案.doc",
+   "dedupe_key": "复变函数|2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_bdc4a89e503343e4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019级_复变函数_第二学期_期末_A卷_试卷.doc",
+   "dedupe_key": "复变函数|2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3ef01db7fb0b5035": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第二学期_期末_复变函数_A卷_答案.doc",
+   "dedupe_key": "复变函数|2013-2014|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7c42c8ac90bbc5c0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012",
+   "subdir": "",
+   "name": "2012年_第二学期_期末_复变函数_A卷_试卷.doc",
+   "dedupe_key": "复变函数|2012|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ec6b9b79014654f0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014",
+   "subdir": "",
+   "name": "2014年_第二学期_期末_复变函数_A卷_试卷.doc",
+   "dedupe_key": "复变函数|2014|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_10bc01938a3ef98b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_复变函数_A卷_试卷.doc",
+   "dedupe_key": "复变函数|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0447b1b12cec75a7": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_复变函数_A卷_答案.doc",
+   "dedupe_key": "复变函数|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_879a4041df2d8ac7": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_复变函数_A卷_答案.doc",
+   "dedupe_key": "复变函数|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_501fdd5702408690": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_复变函数_B卷_答案.doc",
+   "dedupe_key": "复变函数|2018-2019|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b9b569167712a3ee": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_复变函数_A卷_试卷.doc",
+   "dedupe_key": "复变函数|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9ce06cb56e0a49af": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_复变函数_B卷_试卷.doc",
+   "dedupe_key": "复变函数|2018-2019|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f2df736b82c9ef9a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "复变函数_主要内容.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7d7c0e9d791926f2": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "复变函数_章节.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_10138c499b838b8c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "实变函数_期中_基础数学_试卷.pdf",
+   "dedupe_key": "实变函数|||期中|基础数学",
+   "duplicate_of": "m_7a580382b2b4272c"
+  },
+  "m_1752a5e89d4567d6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末_实变函数_A卷_试卷.pdf",
+   "dedupe_key": "实变函数|2024-2025|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7df61367c54bf95c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末_实变函数_A卷_答案.pdf",
+   "dedupe_key": "实变函数|2024-2025|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d7293829005d1046": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末_实变函数_B卷_试卷.pdf",
+   "dedupe_key": "实变函数|2024-2025|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_9e667f678e774912": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末_实变函数_B卷_答案.pdf",
+   "dedupe_key": "实变函数|2024-2025|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_7dac524aebee9f26": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "21基地_实变函数_期末_试卷.pdf",
+   "dedupe_key": "实变函数|||期末|21基地",
+   "duplicate_of": ""
+  },
+  "m_6864c0ef5a64d5ff": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "4.1_可测函数及其性质_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd411fc9920982b0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_实变函数_试卷.pdf",
+   "dedupe_key": "实变函数|2020-2021|第二学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_1d07837149fbf269": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_实变函数_试卷.pdf",
+   "dedupe_key": "实变函数|2021-2022|第二学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_694b298db2ec4a02": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_实变函数_试卷.pdf",
+   "dedupe_key": "实变函数|2022-2023|第二学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_7e0c684f6d68cd68": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_实变函数_试卷.pdf",
+   "dedupe_key": "实变函数|2023-2024|第二学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_0a21a32ca54a6374": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末_实变函数_试卷.pdf",
+   "dedupe_key": "实变函数|2024-2025|第二学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_25d0a7b99c992b11": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实变函数_期末复习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bcb036674e840d6d": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "实变函数_期中考试_中_试卷.pdf",
+   "dedupe_key": "实变函数|||期中|中",
+   "duplicate_of": ""
+  },
+  "m_7a580382b2b4272c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "实变函数_期中_基础数学_试卷.pdf",
+   "dedupe_key": "实变函数|||期中|基础数学",
+   "duplicate_of": ""
+  },
+  "m_02d176ba101ce09c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "实变函数_测验_试卷.pdf",
+   "dedupe_key": "实变函数|||其他|测验",
+   "duplicate_of": ""
+  },
+  "m_e5b7ec6411357e7d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实变函数_第一章_复习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_623adbd5ad0180f9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实变函数_第三章_复习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eb0ac3099db3b994": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实变函数_第二章_复习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b511a174d21326f": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实变函数_第四章_复习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e7d915fb750b769c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "实变函数_试题1_试卷.pdf",
+   "dedupe_key": "实变函数|||其他|试题1",
+   "duplicate_of": ""
+  },
+  "m_c3e354839ec7df79": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "实变函数_试题2_试卷.pdf",
+   "dedupe_key": "实变函数|||其他|试题2",
+   "duplicate_of": ""
+  },
+  "m_1841f09e31625b5a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期末_实变函数_试卷.pdf",
+   "dedupe_key": "实变函数|2021-2022||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_7f0672dba36d8c70": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_常微分方程_A卷_试卷.pdf",
+   "dedupe_key": "常微分方程|2024-2025|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_2e7fdd318e16c88c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_常微分方程_A卷_试卷.pdf",
+   "dedupe_key": "常微分方程|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8b10eb0f28f96908": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "常微分方程教程_第三版_丁同仁_李承治.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d6754c3f3434b026": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "常微分方程辅导及习题精解_王高雄第3版_张天德.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a20a3c5b83fccd6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "常微分方程_第三章_单元测试_试卷.pdf",
+   "dedupe_key": "常微分方程|||其他|第三章单元测试",
+   "duplicate_of": ""
+  },
+  "m_f59ae61ed9e1ff89": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "常微分方程_第五章_单元测试_试卷.pdf",
+   "dedupe_key": "常微分方程|||其他|第五章单元测试",
+   "duplicate_of": ""
+  },
+  "m_1b9ffc2fda912866": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "常微分方程_第四章_单元测试_试卷.pdf",
+   "dedupe_key": "常微分方程|||其他|第四章单元测试",
+   "duplicate_of": ""
+  },
+  "m_7039ebf05ec04c2f": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "常微分方程_第4版_王高雄_习题详解.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c2fc0e44c399a232": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_期末_数值分析_试卷.docx",
+   "dedupe_key": "数值分析|2024-2025||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_a8953bcdbe1bbf48": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_数值分析_A卷_答案.pdf",
+   "dedupe_key": "数值分析|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2d3e7e91adad57df": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_数值分析_A卷_试卷.pdf",
+   "dedupe_key": "数值分析|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e9aed985f3e9bc27": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_数值分析_A卷_答案.pdf",
+   "dedupe_key": "数值分析|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_41c67c976288a2dd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_数值分析_A卷_试卷.pdf",
+   "dedupe_key": "数值分析|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_785f7e82da13ec2a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_数值分析_A卷_试卷_信计.docx",
+   "dedupe_key": "数值分析|2023-2024|第二学期|期末|A卷_信计",
+   "duplicate_of": ""
+  },
+  "m_3c0ab31894b49d5b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_数值分析_A卷_试卷_应数.docx",
+   "dedupe_key": "数值分析|2023-2024|第二学期|期末|A卷_应数",
+   "duplicate_of": ""
+  },
+  "m_1d6e0b8f3eac7c16": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数值分析_李庆扬_王能超_易大义.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a882deacaecd8c41": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数值分析_复习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_625ff722842aa4bc": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "数值分析_期中_试卷1.pdf",
+   "dedupe_key": "数值分析|||期中|试卷1",
+   "duplicate_of": ""
+  },
+  "m_ccc74c045ec2efbc": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "数值分析_期中_试卷2.pdf",
+   "dedupe_key": "数值分析|||期中|试卷2",
+   "duplicate_of": ""
+  },
+  "m_7e6edfae7391bccc": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_期中_数值分析_试卷.pdf",
+   "dedupe_key": "数值分析|2024-2025||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_5cd9a1acbbe0d475": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "中科大数分题集.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c63329aa9a80661e": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_数学分析_上册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_上册|2018-2019||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e2e48d8582d9f062": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_数学分析_上册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_上册|2018-2019||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1a9f1818a9cfda80": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_数学分析_上册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_上册|2019-2020||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_cd4f5a64617d8a24": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_数学分析_上册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_上册|2019-2020||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0140f42eecd2f9d2": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_数学分析_上册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_上册|2020-2021||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8ba8d28b64d4d480": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_数学分析_上册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_上册|2020-2021||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_18acaa8c6751aa2d": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期末_数学分析_上册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_上册|2021-2022||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c680376753e216da": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "",
+   "subdir": "",
+   "name": "数学分析_上册_复习试卷.pdf",
+   "dedupe_key": "数学分析_上册|||模拟|复习试卷",
+   "duplicate_of": ""
+  },
+  "m_f5875a75f47c9edb": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_数学分析_下册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_下册|2018-2019||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7cebb96d60331db1": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_数学分析_下册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_下册|2018-2019||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e03978cd444cdc51": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_数学分析_下册_B卷_试卷.pdf",
+   "dedupe_key": "数学分析_下册|2018-2019||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_ea5528e4b09618ac": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_数学分析_下册_B卷_答案.pdf",
+   "dedupe_key": "数学分析_下册|2018-2019||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_3bfcf6ba5d2f9809": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_数学分析_下册_B卷_试卷.pdf",
+   "dedupe_key": "数学分析_下册|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_a21ce8af30dbe5c1": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_数学分析_下册_B卷_答案.pdf",
+   "dedupe_key": "数学分析_下册|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_29ec7da6050682f1": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_数学分析_下册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_下册|2019-2020||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1e02e9f7968bf2c1": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_数学分析_下册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_下册|2019-2020||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0c82039d36736531": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_数学分析_下册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_下册|2020-2021||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_28f78d4e081ef454": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_数学分析_下册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_下册|2020-2021||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_114a71972d5ceade": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期末_数学分析_下册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_下册|2021-2022||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d7b7de818e40d354": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期末_数学分析_下册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_下册|2021-2022||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ad9982c5e0cb8277": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_期末_数学分析_下册_B卷_试卷.pdf",
+   "dedupe_key": "数学分析_下册|2022-2023||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_05125fd0a8279e65": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_期末_数学分析_下册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_下册|2022-2023||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d4591e1a87f757b2": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_期末_数学分析_下册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_下册|2022-2023||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_11e19bdee11ef183": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_期末_数学分析_下册_B卷_答案.pdf",
+   "dedupe_key": "数学分析_下册|2022-2023||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_66e755f309a56dab": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_数学分析_下册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_下册|2023-2024||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_876fed68ef289e63": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_数学分析_下册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_下册|2023-2024||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c2c51c2e5281ba8a": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_数学分析_下册_B卷_试卷.pdf",
+   "dedupe_key": "数学分析_下册|2023-2024||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_67e3dae516dd2444": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_数学分析_下册_B卷_答案.pdf",
+   "dedupe_key": "数学分析_下册|2023-2024||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_32ce2a862ebe6f67": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_期末_数学分析_下册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_下册|2024-2025||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_52986901114c2661": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_期末_数学分析_下册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_下册|2024-2025||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7745f177da54fa6b": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_期末_数学分析_下册_B卷_试卷.pdf",
+   "dedupe_key": "数学分析_下册|2024-2025||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_4d9860003a9b9071": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_期末_数学分析_下册_B卷_答案.pdf",
+   "dedupe_key": "数学分析_下册|2024-2025||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_201d49d78e36fa8e": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_期末_数学分析_中册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2009-2010||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ef7696e65b2ba207": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_期末_数学分析_中册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2009-2010||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_99e8367fbdbe9be4": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_期末_数学分析_中册_B卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2009-2010||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_437cf5815a92cb90": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_期末_数学分析_中册_B卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2009-2010||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_da67476a755d4c3a": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_期末_数学分析_中册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2013-2014||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_631d4918da6a8903": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_期末_数学分析_中册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2013-2014||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_45a4ae4a712edcba": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_期末_数学分析_中册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2014-2015||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fc83d74afb2c050e": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_期末_数学分析_中册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2015-2016||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ce4128cbea58889d": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_期末_数学分析_中册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2015-2016||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_321c0b6f1a9c5260": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_期末_数学分析_中册_B卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2015-2016||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_47ab34eec9479f00": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_期末_数学分析_中册_B卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2015-2016||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_525b3bc6b15d9c9a": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_数学分析_中册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2016-2017||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_82189ffe9f1c8b08": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_数学分析_中册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2016-2017||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4f27543d229602dc": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_数学分析_中册_B卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2016-2017||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_fa18737a19018e08": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_数学分析_中册_B卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2016-2017||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_cb132e25f8057060": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_数学分析_中册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2017-2018||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4ccf3ec114b17b63": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_数学分析_中册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2017-2018||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_aa097eb6c95fb352": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_数学分析_中册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2018-2019||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fa093002b633edb4": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_数学分析_中册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2018-2019||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_dd3c1a2cf4739a79": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_数学分析_中册_B卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2018-2019||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_77eb312779dec24a": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_数学分析_中册_B卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2018-2019||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_16c0a6111cf916d2": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_数学分析_中册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2019-2020||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_dbc16ba0537f9289": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_数学分析_中册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2019-2020||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f3c0a5cc8d87b1e4": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_数学分析_中册_B卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_d900b4e134574a8e": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_数学分析_中册_B卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2019-2020||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b683ac17bd8c8a8e": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_数学分析_中册_A卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2020-2021||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1af78959cd8cdded": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_数学分析_中册_A卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2020-2021||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_895aca7dd8643448": {
+   "type": "答案与解析",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_数学分析_中册_B卷_答案.pdf",
+   "dedupe_key": "数学分析_中册|2020-2021||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_5f75f1d9b2f31165": {
+   "type": "试卷",
+   "volume": "中册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_数学分析_中册_B卷_试卷.pdf",
+   "dedupe_key": "数学分析_中册|2020-2021||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f54b976e6e7ddf1c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023",
+   "subdir": "",
+   "name": "2023年_第二学期_期中_数理统计_试卷.pdf",
+   "dedupe_key": "数理统计|2023|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_94c88588982b3746": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024",
+   "subdir": "",
+   "name": "2024年_期中_数理统计_试卷.pdf",
+   "dedupe_key": "数理统计|2024||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_62ec55de74b7c093": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "数理统计_期末_A卷_试卷.pdf",
+   "dedupe_key": "数理统计|||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_eefc9ce40ebafc16": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_概率论_B卷_试卷.pdf",
+   "dedupe_key": "概率论|2020-2021||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_15c4948b4a85ef1e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_期末_B卷_试卷.pdf",
+   "dedupe_key": "概率论|||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_fb8ae5e94f532503": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期末_概率论_B卷_试卷.pdf",
+   "dedupe_key": "概率论|2021-2022||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_7adb4a9d85535023": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_期末_概率论_B卷_试卷.pdf",
+   "dedupe_key": "概率论|2024-2025||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_510a630e0b7c1d4b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_概率论_一卷_试卷.pdf",
+   "dedupe_key": "概率论|2023-2024||期末|一卷",
+   "duplicate_of": ""
+  },
+  "m_130ad61eaa36a1c8": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_测试二_试卷.pdf",
+   "dedupe_key": "概率论|||其他|测试二",
+   "duplicate_of": ""
+  },
+  "m_bf257716244fe107": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "概率论_测试卷1_试卷.pdf",
+   "dedupe_key": "概率论|||其他|测试卷1",
+   "duplicate_of": ""
+  },
+  "m_ac4c520b4ffe7592": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_解析几何_A卷_试卷.pdf",
+   "dedupe_key": "解析几何|2020-2021||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fc957cc24371228b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_解析几何_B卷_试卷.pdf",
+   "dedupe_key": "解析几何|2020-2021||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_a51f7fd0c43a4273": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_期末_解析几何_A卷_试卷.pdf",
+   "dedupe_key": "解析几何|2021-2022||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_765fa8dca294e630": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_高等代数_上册_答案.pdf",
+   "dedupe_key": "高等代数_上册|2023-2024|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_c499b05558672d26": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_高等代数_上册_答案及评分标准.pdf",
+   "dedupe_key": "高等代数_上册|2024-2025|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_fe14e640c48cebf9": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_高等代数_上册_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2024-2025|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_cba01ade5235b0b1": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_高等代数_上册_A卷_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2021-2022|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_4e1e66de952bb073": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_高等代数_上册_A卷_答案.pdf",
+   "dedupe_key": "高等代数_上册|2021-2022|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_4443765a851a9966": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期中_高等代数_上册_A卷_答案.pdf",
+   "dedupe_key": "高等代数_上册|2020-2021|第一学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_517449f6b3a011ad": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_高等代数_上册_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2021-2022|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_ad7f37340e6d6def": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_高等代数_下册_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2021-2022|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_732032b58116b3db": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_高等代数_上册_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2022-2023|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_1cdab8fa7f274f37": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_高等代数_上册_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2023-2024|第一学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_b8b868e12e4a9ca4": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高等代数_上册_A卷_答案.pdf",
+   "dedupe_key": "高等代数_上册|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2aef5119813fbc58": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高等代数_上册_A卷_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9af93d8a7bb2377c": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高等代数_上册_B卷_答案.pdf",
+   "dedupe_key": "高等代数_上册|2020-2021|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f7dfbe35a9be916a": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高等代数_上册_B卷_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2020-2021|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0f234b78f3744a88": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_高等代数_上册_B卷_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2023-2024|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b28b5e286b8044f1": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_高等代数_上册_B卷_答案及评分标准.pdf",
+   "dedupe_key": "高等代数_上册|2023-2024|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_67b56d96285482c0": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末模拟_高等代数_上册_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2023-2024|第一学期|期末模拟|试卷",
+   "duplicate_of": ""
+  },
+  "m_6f7d8515c858ec49": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "模拟",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末模拟_高等代数_上册_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2024-2025|第一学期|期末模拟|试卷",
+   "duplicate_of": ""
+  },
+  "m_f217064d4b92acb7": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高等代数_上册_B卷_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_da4a60a851fc2083": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高等代数_上册_A卷_答案.pdf",
+   "dedupe_key": "高等代数_上册|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_060038342d8ebf2a": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高等代数_上册_A卷_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fab4b0d0e0c04e0b": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高等代数_上册_B卷_答案.pdf",
+   "dedupe_key": "高等代数_上册|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_a98e0cb2d494ff93": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_高等代数_上册_A卷_试卷及答案.pdf",
+   "dedupe_key": "高等代数_上册|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_56998eca16102291": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_高等代数_上册_A卷_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b7efa6d878907e72": {
+   "type": "答案与解析",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_高等代数_上册_B卷_答案.pdf",
+   "dedupe_key": "高等代数_上册|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_ecd8f1f00160ef58": {
+   "type": "课件",
+   "volume": "下册",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等代数_下册_第一次课_课件_2025-02-17.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c4f3322a512fd4bc": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_高等代数_上册_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2022-2023|第一学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_2fac233742cd2bf9": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_高等代数_上册_A卷_试卷_版本2.pdf",
+   "dedupe_key": "高等代数_上册|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_de6cea5333e57c77": {
+   "type": "试卷",
+   "volume": "上册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_高等代数_上册_B卷_试卷.pdf",
+   "dedupe_key": "高等代数_上册|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0bb73c836e7f3b5e": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期中_高等代数_下册_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2018-2019|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_915ba74edf2e0850": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_高等代数_下册_答案及评分标准.pdf",
+   "dedupe_key": "高等代数_下册|2021-2022|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_b0208e1777bd30ad": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期中_高等代数_下册_试卷_版本2.pdf",
+   "dedupe_key": "高等代数_下册|2021-2022|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_70757638456b2e5e": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期中_高等代数_下册_答案及评分标准.pdf",
+   "dedupe_key": "高等代数_下册|2022-2023|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_54180909934b4151": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期中_高等代数_下册_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2022-2023|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_9bb4f1ee222b3ef5": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期中_高等代数_下册_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2023-2024|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_aa807143352ece34": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期中模拟_高等代数_下册_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2023-2024|第二学期|期中模拟|试卷",
+   "duplicate_of": ""
+  },
+  "m_776329cdde426d51": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期中模拟_高等代数_下册_答案.pdf",
+   "dedupe_key": "高等代数_下册|2023-2024|第二学期|期中模拟|试卷",
+   "duplicate_of": ""
+  },
+  "m_84b2fdc12ce85136": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期中_高等代数_下册_答案.pdf",
+   "dedupe_key": "高等代数_下册|2023-2024|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_da8ba6684856546a": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期中",
+   "year": "",
+   "subdir": "",
+   "name": "高等代数_下册_第二学期_期中_试卷.pdf",
+   "dedupe_key": "高等代数_下册||第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_f3cf9f16d0c7e2b7": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第二学期_期末_高等代数_下册_A卷_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2015-2016|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b7f61b19891ce7f7": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_高等代数_下册_A卷_答案.pdf",
+   "dedupe_key": "高等代数_下册|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4a797614aefa6a41": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期末_高等代数_下册_A卷_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2016-2017|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_57345824a89c743c": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期末_高等代数_下册_A卷_试卷及答案.pdf",
+   "dedupe_key": "高等代数_下册|2017-2018|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_dda075ccd4a17f87": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第二学期_期末_高等代数_下册_B卷_试卷及答案.pdf",
+   "dedupe_key": "高等代数_下册|2017-2018|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_9eb5e18773af037c": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_高等代数_下册_A卷_试卷及答案.pdf",
+   "dedupe_key": "高等代数_下册|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_aa5b2aa6300d341a": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_高等代数_下册_B卷_试卷及答案.pdf",
+   "dedupe_key": "高等代数_下册|2018-2019|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_7ae21fae2b91193d": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高等代数_下册_A卷_答案.pdf",
+   "dedupe_key": "高等代数_下册|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5e8159d530f7f1c6": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高等代数_下册_A卷_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d64deca11a2eae81": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高等代数_下册_B卷_答案.pdf",
+   "dedupe_key": "高等代数_下册|2019-2020|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_a2990c07a3d1b80c": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_高等代数_下册_B卷_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2019-2020|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f27e5319a6002741": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高等代数_下册_A卷_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6dc9850ba38aa5f0": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高等代数_下册_B卷_答案及评分标准.pdf",
+   "dedupe_key": "高等代数_下册|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_827c7da54531b947": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高等代数_下册_B卷_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2021-2022|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_c2d25f990c0e0fd7": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_高等代数_下册_A卷_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b27ffae4376eb952": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第二学期_期末_高等代数_下册_A卷_答案及评分标准.pdf",
+   "dedupe_key": "高等代数_下册|2023-2024|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8cae7ec45db79f8e": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期中_高等代数_下册_答案及评分标准.pdf",
+   "dedupe_key": "高等代数_下册|2024-2025|第二学期|期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_4bf5138ccdab01a0": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "模拟",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末模拟_高等代数_下册_A卷_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2024-2025|第二学期|期末模拟|A卷",
+   "duplicate_of": ""
+  },
+  "m_0e4a0204b3ed9cce": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "模拟",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末模拟_高等代数_下册_B卷_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2024-2025|第二学期|期末模拟|B卷",
+   "duplicate_of": ""
+  },
+  "m_bdeb47fce12b7930": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "模拟",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末模拟_高等代数_下册_A卷_答案及评分标准_版本2.pdf",
+   "dedupe_key": "高等代数_下册|2024-2025|第二学期|期末模拟|A卷",
+   "duplicate_of": ""
+  },
+  "m_c93b1058aa5d3596": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "模拟",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末模拟_高等代数_下册_A卷_答案及评分标准.pdf",
+   "dedupe_key": "高等代数_下册|2024-2025|第二学期|期末模拟|A卷",
+   "duplicate_of": ""
+  },
+  "m_9dffd879c49ac385": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "模拟",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第二学期_期末模拟_高等代数_下册_B卷_答案及评分标准.pdf",
+   "dedupe_key": "高等代数_下册|2024-2025|第二学期|期末模拟|B卷",
+   "duplicate_of": ""
+  },
+  "m_00cb0418cf29ba0d": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高等代数_下册_A卷_答案.pdf",
+   "dedupe_key": "高等代数_下册|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_36eb3aa69c5e656a": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第二学期_期末_高等代数_下册_A卷_试卷_版本2.pdf",
+   "dedupe_key": "高等代数_下册|2021-2022|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_757c25a0d55e9ea4": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高等代数_下册_A卷_答案.pdf",
+   "dedupe_key": "高等代数_下册|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a20dbfd1b42decb7": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高等代数_下册_A卷_答案_版本2.pdf",
+   "dedupe_key": "高等代数_下册|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2cffc1e55d524bdb": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高等代数_下册_A卷_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2022-2023|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5985dcf2405d8ff2": {
+   "type": "答案与解析",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高等代数_下册_B卷_答案.pdf",
+   "dedupe_key": "高等代数_下册|2022-2023|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_863c415a17cb62f7": {
+   "type": "试卷",
+   "volume": "下册",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第二学期_期末_高等代数_下册_B卷_试卷.pdf",
+   "dedupe_key": "高等代数_下册|2022-2023|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_48b1feba52539993": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "20世纪文学下_复习资料.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd152eb19374d0e3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2007-2008",
+   "subdir": "",
+   "name": "2007-2008学年_期末_光学_A卷_试卷.pdf",
+   "dedupe_key": "光学|2007-2008||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c03832a5dab169c0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_期末_光学_A卷_试卷.pdf",
+   "dedupe_key": "光学|2008-2009||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fb3d4910fc188b50": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_期末_光学_A卷_试卷.pdf",
+   "dedupe_key": "光学|2016-2017||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d0c287aced3dd726": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期中_光学_A卷_试卷.md",
+   "dedupe_key": "光学|2020-2021||期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_526c6ce5c0439e16": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期中_光学_A卷_试卷.pdf",
+   "dedupe_key": "光学|2020-2021|第二学期|期中|A卷",
+   "duplicate_of": ""
+  },
+  "m_288614929af2c980": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_光学_A卷_试卷及答案.pdf",
+   "dedupe_key": "光学|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4f2e9abade227abc": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_光学_A卷_试卷.pdf",
+   "dedupe_key": "光学|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3f065bd67ac4045c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-1_光和光学_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2e7538009f006d3a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-2_光的几何光学传播规律_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7bb9eaa3417280df": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-3_惠更斯原理_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f75949f94eaf4c20": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-4_费马原理_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_83854cbf0d578ee8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2-1_成像_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6f2f287b76fbf9f7": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2-2_共轴球面组傍轴成像_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0a91a4f4d83223cc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2-3_薄透镜_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5545a377c9e83308": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2-5_光学仪器_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3df721f941bf109e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "3-1_波的叠加与干涉_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4f34cde3575b8dc5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "3-2_杨氏实验_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a1b4372851c6045a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "3-3_薄膜干涉（一）_等厚条纹_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_07be896c7de8a624": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "3-4_薄膜干涉（二）_等倾条纹_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2ea28ebd38213c69": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "3-5_迈克耳孙干涉仪_光场的时间相干性_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fc2a9d1b4afb456e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "3-6_多光束干涉_法布里-珀罗干涉仪_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad78b5718ca22d06": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "4-1_光的衍射现象和惠更斯-菲涅耳原理_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf1e506e70bb533f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "4-2_菲涅耳圆孔和圆屏衍射_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc29e1d09b8e468d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "4-3_夫朗禾费单缝衍射和矩孔衍射_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_219b5ae5876012f6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "4-4_光学仪器的像分辨本领_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e38c39c38855db8d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "4-5_多缝夫朗禾费衍射和光栅_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf0c1ca064feecab": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "4-6_光栅光谱仪_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d42dba8118adb862": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "6-1_光的横波性与五种偏振态_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_43c752acd2d38a5e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "6-2_光在电介质表面的反射和折射_菲涅耳公式_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad9c4e2226c8d9db": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "6-3_双折射_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_99b85769dee3372f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "6-4_晶体光学器件_圆偏振光和椭圆偏振光的获得与检验_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a86f1b9118708aa": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "6-5_偏振光的干涉及其应用_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_082534f2e4ab5739": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "6-6_旋光_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_04e60eab680b2c60": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "光谱仪_习题.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_294ed5726e1e0951": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "几何光学习题课_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aeea2b63435639ee": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "光学_赵凯华_课后习题答案_1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_798d5ba298560448": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "光学_赵凯华_课后习题答案_2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2ae991b81c027ca5": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "光学_赵凯华_课后习题答案_3.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_32b028d85da32238": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "光学_赵凯华_课后习题答案_4.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2afe1cda65cc2f13": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "光学_赵凯华_课后习题答案_5.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5cf021d587a81c28": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "光学_赵凯华_课后习题答案_6.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc87c00cb9786b1a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "光学_赵凯华_课后习题答案_7.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_158bb5f7be81868f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期中_分析化学_试卷.pdf",
+   "dedupe_key": "分析化学|2020-2021||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_8cb1678d04413975": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_分析化学_B卷_试卷.pdf",
+   "dedupe_key": "分析化学|2020-2021||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_6b26c4ea3d691123": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_酸碱滴定_第三讲_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_59e54a9632a3420a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "",
+   "subdir": "",
+   "name": "力学与热学_试卷2.pdf",
+   "dedupe_key": "力学与热学|||其他|试卷2",
+   "duplicate_of": ""
+  },
+  "m_41f9eccab8e56b1c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "",
+   "subdir": "",
+   "name": "力学与热学_模拟卷_试卷.pdf",
+   "dedupe_key": "力学与热学|||模拟|模拟卷",
+   "duplicate_of": ""
+  },
+  "m_27fb589d0c3e9708": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "力学与热学_笔记_0000.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9c95b28b0491d779": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "力学与热学_笔记_0517.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_40a55d3331659dbd": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "力学与热学_笔记_0524.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_910664ac271b083d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "力学与热学_笔记_0531.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_659edbc99ab9b35b": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "力学与热学_笔记_0607.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_20e148331f060557": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "力学与热学_笔记_0614.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_92d4253312179bd0": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "力学与热学_笔记_0615.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e424bb7f54c27442": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "力学与热学_笔记_0621.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2cb6c1c7378f68e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_期末_原子物理_A卷_试卷.doc",
+   "dedupe_key": "原子物理|2014-2015||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4096c0dab19d66a9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_期末_原子物理_B卷_试卷.jpg",
+   "dedupe_key": "原子物理|2014-2015||期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0d769f1599a56397": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2016",
+   "subdir": "",
+   "name": "2016年_期末_原子物理_试卷_材料物理专业.jpg",
+   "dedupe_key": "原子物理|2016||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_655f57f5c98cdb88": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_期末_固体物理_A卷_答案及评分标准.pdf",
+   "dedupe_key": "固体物理|2011-2012||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e0c8313f13a70575": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_课件00.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_091f31ac5861d5b2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_课件01.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_47b81f8003d35aad": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_课件02.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c8a63e0a6140f348": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_课件03.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9dd42a96bd2e3730": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_课件04.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_41bd6060f9d63db0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "黄昆固体物理学_教案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_429ac609c2ad2824": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "物理实验_大二上_笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b93197c4ee837d40": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "一种快速调节分光计的方法_2010.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fc31bac204df8ffc": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "基于模块方案分光计调整教学实践_2014.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_82484fccfe179cbb": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "声速测量_实验指导.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6d4a19a9cfe31fb9": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验11_金属杨氏模量的测量_实验指导.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f1b70cdeae765fe4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验12_转动惯量的测量_实验指导.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8f8a2dcc2f6fb73c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验16_直流电桥测电阻_实验指导.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_324d2419b0793eff": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验19_示波器的使用_实验指导.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6c3c971eeb875973": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验20_分光计的调整及棱镜折射率的测定_实验指导.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_38e9a660ecf7e651": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验26_霍尔效应_实验指导.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53d62116ca780554": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验27_电磁感应法测交变磁场_实验指导.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_43f826526b96477a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验34_麦克耳孙干涉仪_实验指导.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7c307771b4feef74": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验6_电阻元件伏安特性的测定_实验指导.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_70ee3d3afd0f9153": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验67_夫兰克－赫兹实验_实验指导.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7addd7ae60b28230": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2017",
+   "subdir": "",
+   "name": "2017年_期中_微分几何_试卷.pdf",
+   "dedupe_key": "微分几何|2017||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_70161609e7b7b49a": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018年_期末_微分几何_答案.pdf",
+   "dedupe_key": "微分几何|2018||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_6d3240dfc20ca86c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018年_期末_微分几何_试卷.pdf",
+   "dedupe_key": "微分几何|2018||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_d5f87cf66e2819dc": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_期末_微分几何_试卷扫描页01.jpg",
+   "dedupe_key": "微分几何|2019||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_e936ad42e53562b7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_期末_微分几何_试卷扫描页02.jpg",
+   "dedupe_key": "微分几何|2019||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_9e8da7f7d5a9ffcd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_期末_微分几何_试卷扫描页03.jpg",
+   "dedupe_key": "微分几何|2019||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_1c5cb6c453092bb4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_期末_微分几何_试卷扫描页04.jpg",
+   "dedupe_key": "微分几何|2019||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_a0b0f37adbaeae44": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_期末_微分几何_试卷扫描页05.jpg",
+   "dedupe_key": "微分几何|2019||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_9c11e4a00c4e45e5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_期末_微分几何_试卷扫描页06.jpg",
+   "dedupe_key": "微分几何|2019||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_1f2686609313aae8": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_期末_微分几何_试卷扫描页07.jpg",
+   "dedupe_key": "微分几何|2019||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_e9caf5661cbab274": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_期末_微分几何_试卷扫描页08.jpg",
+   "dedupe_key": "微分几何|2019||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_ffb8c02f500940e1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_期末_微分几何_试卷扫描页09.jpg",
+   "dedupe_key": "微分几何|2019||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_3b5f80f66b737e10": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_期末_微分几何_试卷.jpg",
+   "dedupe_key": "微分几何|2019||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_af6b3c45ca76a517": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2019",
+   "subdir": "",
+   "name": "2019年_期中_微分几何_答案及评分标准.pdf",
+   "dedupe_key": "微分几何|2019||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_3ac999477666e9ba": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第二学期_期末_微积分2_A卷_试卷.pdf",
+   "dedupe_key": "微积分2|2019-2020|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e653dc7b3f85c9ea": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_数值分析_A卷_试卷_英语.pdf",
+   "dedupe_key": "数值分析|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_fdfebea1be2e3932": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_数值分析_A卷_答案及评分标准.pdf",
+   "dedupe_key": "数值分析|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2448d3062e0efee6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_期末_数值分析_A卷_试卷.pdf",
+   "dedupe_key": "数值分析|2012-2013||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b0847aab58621485": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_期末_数值分析_A卷_答案.pdf",
+   "dedupe_key": "数值分析|2012-2013||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9fe71a38d96e9250": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2007-2008",
+   "subdir": "",
+   "name": "2007-2008学年_第二学期_期末_数值分析_B卷_答案及评分标准.pdf",
+   "dedupe_key": "数值分析|2007-2008|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_e32bfc8e0120ddcd": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数学物理方法_第4版_全程导学及习题全解_梁昆淼.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12ced5d8cfa52d9c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第二学期_期末_数理统计_A卷_试卷.pdf",
+   "dedupe_key": "数理统计|2020-2021|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7710dc3b598b4b3b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_数理统计_B卷_试卷.doc",
+   "dedupe_key": "数理统计|2011-2012|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_9c9156120314a0d0": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "数理统计_教材_p9-p188.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ea79a20fce124e4e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-3容量瓶的基本操作_实验视频.rm",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e45978b25f98f17b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-4滴定管的基本操作_实验视频.rm",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0de90ce49c5c4ff7": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-5酸碱滴定方法_实验视频.rm",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ffdf5f7c6e2772ae": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2014_硫酸亚铁铵的制备_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4c5a6322e0c1559f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验视频_020.mp4",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6db9923412a56272": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验视频_022.mp4",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_abbc5df7dfda89bc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-1_绪论_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7c1ae17c4fc543a0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "10-2_羧酸及衍生物_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_db537736142ba748": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "10-3_羧酸及衍生物_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dab6a2270bf00a84": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "10-5_羧酸及衍生物_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c2108d8fca0f218b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "10-1_羧酸及衍生物_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6df067aceb4a1b6d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "10-4_羧酸及衍生物_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_09f73942b3bb3ce2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "11-1_胺_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d64a28030bf89987": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "11-2_胺_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_808bcfd70df7d676": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "12-1_其他含氮化合物_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_78c56c5be331bde0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2-1_烷烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9a8f65c7066fdd52": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2-2_烷烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1e8361ff0c049bc6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "3-1_烯烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_48267dfef7d0af2c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "3-2_烯烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e17671e4cfcfb12d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "4-1_炔烃和二烯烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aeb2601733062594": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "4-2_炔烃和二烯烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_db91335b9291e4df": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "5-1_芳烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c76ac969f606aede": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "5-2_芳烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e00f309052954502": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "5-3_芳烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_95b1da20698ac1db": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "6-1_立体化学_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2d73c7c3e40fc5e1": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "6-2_立体化学_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bc937ccdd62c7451": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "6-3_立体化学_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86443b60d841dccc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "7-1_卤代烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fdb98fecf58ea8a4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "7-2_卤代烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1ffe3bbf5d7db1cd": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "7-3_卤代烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3fcc41030d20e286": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "7-4_卤代烃_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7d2dea81c573e75f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "8-1_醇酚醚_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6b92a871ad8f55b6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "8-3_醇酚醚_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a728fad10d6fde05": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "8-2_醇酚醚_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_348e843514941695": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "9-2_醛酮醌_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_23b56fdaaf81eb7a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "9-3_醛酮醌_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a7c264e819f7d38d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "9-4_醛酮醌_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1c34a1508deabf49": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "9-6_醛酮醌_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6bebe27f965447fd": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "9-1_醛酮醌_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3847b3708d667a71": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "9-5_醛酮醌_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8bcc9f0cf1d59161": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_概率论_A卷_试卷.doc",
+   "dedupe_key": "概率论|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_b6d9da47ee0c1b65": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_概率论_A卷_答案.doc",
+   "dedupe_key": "概率论|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7e89b1d2582867c9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_概率论_B卷_试卷.doc",
+   "dedupe_key": "概率论|2008-2009|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_55c20b864497a084": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_概率论_B卷_答案.doc",
+   "dedupe_key": "概率论|2008-2009|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_e931caab86024a0e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_概率论_A卷_试卷.doc",
+   "dedupe_key": "概率论|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_db54155a40d43b37": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_概率论_A卷_答案.doc",
+   "dedupe_key": "概率论|2009-2010|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_e4a9c1b4ecea7a2f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_概率论_B卷_试卷.doc",
+   "dedupe_key": "概率论|2009-2010|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_c02f6bc29f994e01": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_概率论_B卷_答案.doc",
+   "dedupe_key": "概率论|2009-2010|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b4894349271343b3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第二学期_期末_概率论_A卷_试卷.doc",
+   "dedupe_key": "概率论|2009-2010|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ffe18d6dd74cb94b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第二学期_期末_概率论_B卷_试卷.doc",
+   "dedupe_key": "概率论|2009-2010|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0588fc9f78968a79": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第二学期_期末_概率论_A卷_答案.doc",
+   "dedupe_key": "概率论|2009-2010|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_bf07ccf4b9c787d3": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第二学期_期末_概率论_B卷_答案.doc",
+   "dedupe_key": "概率论|2009-2010|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f49518b42d58ebf0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_概率论_A卷_试卷.doc",
+   "dedupe_key": "概率论|2010-2011|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6af96480f5d7857e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_概率论_B卷_试卷.doc",
+   "dedupe_key": "概率论|2010-2011|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_a54d00fdcd46f009": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_概率论_A卷_答案.doc",
+   "dedupe_key": "概率论|2010-2011|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6e157787563d8568": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_概率论_B卷_答案.doc",
+   "dedupe_key": "概率论|2010-2011|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_c66530cd91eb86c5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_概率论_试卷合集.rar",
+   "dedupe_key": "概率论|2010-2011|第二学期|期末|合集",
+   "duplicate_of": ""
+  },
+  "m_68bd1ca02a9e2caf": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_概率论_试卷统计分析表.xls",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6eade0e356872eb3": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_概率论_成绩登记表.xls",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_be07fe559682490a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_概率论_A卷_试卷.doc",
+   "dedupe_key": "概率论|2010-2011|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_59df17634e092d94": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_概率论_A卷_答案.doc",
+   "dedupe_key": "概率论|2010-2011|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9ba2a1b3f1ffcac9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_概率论_B卷_试卷.doc",
+   "dedupe_key": "概率论|2010-2011|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_1a0d9435e44fa688": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第二学期_期末_概率论_B卷_答案.doc",
+   "dedupe_key": "概率论|2010-2011|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_ad2cc730b817a045": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_概率论_A卷_试卷.doc",
+   "dedupe_key": "概率论|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2aab9f914096f7a6": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_概率论_A卷_答案.doc",
+   "dedupe_key": "概率论|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a7114783e5924a99": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_概率论_B卷_试卷.doc",
+   "dedupe_key": "概率论|2011-2012|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_058da51cd7c72734": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_概率论_B卷_答案.doc",
+   "dedupe_key": "概率论|2011-2012|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_235879e1b927d950": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_概率论_成绩登记表.xls",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf33e621538c4dfb": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_概率论_试卷统计分析表.xls",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1b68cc69d7c2c78d": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_概率论_补考成绩单.xls",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a035bcd2069fd126": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_概率论_A卷_试卷.doc",
+   "dedupe_key": "概率论|2011-2012|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6c80c3fa668a871d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_概率论_A卷_答案.doc",
+   "dedupe_key": "概率论|2011-2012|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_393fdcbb7ed59874": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_概率论_B卷_试卷.doc",
+   "dedupe_key": "概率论|2011-2012|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_a80280cad7e4a40f": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第二学期_期末_概率论_B卷_答案.doc",
+   "dedupe_key": "概率论|2011-2012|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_22fbc0e5230c6839": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018年_期中_泛函分析_试卷.pdf",
+   "dedupe_key": "泛函分析|2018||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_6869fc0e34badf7f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018",
+   "subdir": "",
+   "name": "2018年_期末_泛函分析_试卷.pdf",
+   "dedupe_key": "泛函分析|2018||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_5d8f5fa09f6645f1": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "泛函分析学习指南.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3503d084cd39d463": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C01_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9406f37458fcd695": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C02_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_43d96f1ea4fabcfc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C03a_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9866b1c2063031cc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C03b_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e31731098b4d6d53": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C04_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f0c7c4c173d6b984": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C05_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6ab1bbe9a8624950": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C06_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d222e0dd129fe5b3": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C07a_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e78ea50ae35b90c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C07b_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_06c5e92667b8a337": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "c00_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b73e0948e7756a9d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "c01a_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a5d7735512825133": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业01_20210907.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a4c329fcd77fde8f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业02_20210909.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b161ebad2bc6c1a7": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业03_20210914.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3f980b3c1b21682d": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业04_20210916.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_22df2834cf587b8d": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业05_20210923.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7358707a1170f736": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业06_20210928.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_248dd57713d77a9c": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业07_20210930.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c86eed91a7a09f01": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业08_20211009.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_647806cafddbe375": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业09_20211012.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_74b3810f1f45e6d8": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业10_20211014.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_038cb2ee8df486f2": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业11_20211019.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1373fbcc10bfaf72": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业12_20211021.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_db1e44c2e300371f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业13_20211026.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_03c7bbf7ab3597e3": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业14_20211028.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2d46327af158f1e0": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Greiner_43-51_习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5deebda1b4ca8e1b": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Greiner_教材.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0462b773ab00ed7d": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "热力学与统计物理_第六版_汪志诚.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_025446345a388036": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "热力学与统计物理_第五版_课后答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_430d95074ce41503": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "理论力学_复习纲要_2021.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_559c77a5c97c20df": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "理论力学_简答题复习大纲_2021.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a460d322b63c796f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期中_理论力学_试卷及答案.doc",
+   "dedupe_key": "理论力学|2020-2021||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_58d896367e721bf8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "理论力学_第一章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_621066f5702a1712": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "理论力学_第一章_习题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0f7f248072b38c15": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "理论力学_第三章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6ae643866fe8ee7a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "理论力学_第二章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fc5ea05994c5c981": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_习题要点_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_018b123555def5bc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_第1节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53e3224d21de785e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_第2节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd6fa53611fd401e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_第3节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_baf88fe178d3838f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_第4节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1d63082551dd912b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_第5节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e8d8fd1ed5cbdc1": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_第6节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_abb93971e48102ea": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_第8节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e9861dbbc9ff39dd": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_第9节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9a4ee85b7fedd7d6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_第8节_课件_版本2.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_25909e281670b199": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_习题要点_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1635e04569e0bfd9": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_解题指导_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e96ed8de7496b33": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_第1节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_238480c8d2986513": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_第2节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_613412b1892fd0bc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_第3节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_526fab0507b541af": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_第4节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_58fa84fe5d452b47": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_第7节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_043398f399e40311": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_习题要点_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc65f8eef0b4b861": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_解题指导_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_585295864cfe05b5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_第1节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_929459165c158093": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_第2节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12c33368272a43ef": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_第3节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ed4bb6d776e66674": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_第5节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d5eff0a527ab06af": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_第6节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_674afafcb828f079": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_第4节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_65fe83ee1c17d2c4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_解题指导_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b8a9da3a1aad4729": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_习题指导_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d2aadcc8ea421068": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_第1节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_669d4f0412579721": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_第2节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b78989eaddb0159c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_第3节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2cd99d113dbadb2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_第4节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e42e3814fe4ae182": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_第5节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d418a04159ac481b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_第1节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_87ccf252d797f858": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_第2节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b4ecb84906182e58": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_第3节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a97e13dd2f55dcf5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_小结和解题指导_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_987061e2a1c8f42b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_第1节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ecc9412d92a395e2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_第2节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0102d0e1eb9badc2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_第4节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a37d7d7845b54936": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_习题指导_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e913094cc2fbc8bb": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_第1节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d51d4bed75aa560": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_第2节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ddb3a48d635a428a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_第3节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_80aef0859c4d45a2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_第4节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e5c03eb071617d3a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_第5节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1a4e5bd0db3b5bea": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_第6节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9c9cb5ea77391339": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_第7节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d30b786a51a79671": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_第8节_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_37aa2e6fc0aafae9": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_电动力学_A卷_试卷.pdf",
+   "dedupe_key": "电动力学|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_aa6027aba536325a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第一学期_期末_电动力学_试卷.docx",
+   "dedupe_key": "电动力学|2012-2013|第一学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_61eabb5603c80b0a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电动力学_第01章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b0509b8269c6bb46": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电动力学_第02章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0a74fc56ee8f9b79": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电动力学_第03章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_79a52be1c94955be": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电动力学_第04章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5297060d4da5016f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电动力学_第05章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d5e63d71b1f7074f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电动力学_第06章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c11792a33235cbbb": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01周_笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d57ff8700b919277": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03周_笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6c8fb5aa3e8c51dd": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02周_笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_13e20b856b10feec": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05周_笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7cb01f1ad111e9cd": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04周_笔记.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c9416585f5d6a92c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-1_静电的基本现象和基本规律_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_58d67f967d16be8a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-2_电场_电场强度_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e9a4259f68642ca9": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-3_高斯定理_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_57317d4c5aac76ac": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-4_电势及其梯度_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9f410542d72a113e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-5_静电场中的导体_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5cdab20f70363ea2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-5_静电场中的导体与电介质_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_90ad9c6e3e6d07d2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-6_静电能_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b4d6b24b53e39020": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-7_电容_电容器_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c2b9daefbb06f104": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "1-8_电像法_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af237bccf8e05332": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "13-5_磁场的能量_磁场能量密度_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_701c9ac082e50238": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "13-6_位移电流_电磁场基本方程的积分形式_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_10a1d46198be817f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2-1_库仑定律_电场强度_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c7da8a8199c37eb8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2-5_静电场的边界条件_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c7cbd938dc110698": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2-8_静电场能量与静电力_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1e8678ab80fd597e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "6-1_位移电流_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2e4482db384d5201": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "结构化学_课件1.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d170ca045effba98": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "结构化学_课件2.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a355dd5238be66c3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "光学传递函数",
+   "name": "MTF-new.mcd",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ebf17e3359137559": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "光学传递函数",
+   "name": "b10_101x101.prn",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_049330e9a8aa6319": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "光学传递函数",
+   "name": "b25_106x106.prn",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8ebfd091d8b4001b": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "光学传递函数",
+   "name": "c10_210x221.prn",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8ec86f469ac55eab": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "光学传递函数",
+   "name": "c25_217x220.prn",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_052e81ed4f55338f": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "光学传递函数",
+   "name": "r10_220x209.prn",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_03723fda563e634f": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "光学传递函数",
+   "name": "r25_220x216.prn",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0c99295c8a46bb05": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "光学传递函数",
+   "name": "w10_101x101.prn",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8ec31169ba223c85": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "光学传递函数",
+   "name": "w25_106x106.prn",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dfa3dbf2bc3425e2": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "光学传递函数",
+   "name": "传递函数原始数据模板.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7490e88dc135d892": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "光学传递函数",
+   "name": "传递函数曲线图.xls",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ab1095cf9d7d14c1": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "变温霍尔效应",
+   "name": "变温霍尔效应.xlsx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd84a30b198cc077": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "变温霍尔效应",
+   "name": "变温霍尔效应软件界面.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_77cf285fc2cdd21d": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "变温霍尔效应",
+   "name": "实验图像.ai",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_77ca1398e19d19a9": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "变温霍尔效应",
+   "name": "实验图像.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6c289f0e5675eeea": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "变温霍尔效应",
+   "name": "电导数据01.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e5ad0527752f33c2": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "变温霍尔效应",
+   "name": "电导数据02.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5ba4903f36fbef90": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "变温霍尔效应",
+   "name": "霍尔数据01.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a3c4a94806ce0f89": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "变温霍尔效应",
+   "name": "霍尔数据02.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_64d53923951e7bbb": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "塞曼效应",
+   "name": "塞曼效应仪使用手册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d065d034613bd12a": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "真空镀膜",
+   "name": "真空镀膜_实验图像1.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1b7b12eeac9bb0c1": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "真空镀膜",
+   "name": "真空镀膜_实验图像2.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5c37e1d4cc0efe4b": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程安排.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6bd999fde14b8db3": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "more_is_different_PWA.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e346e04b18acdfeb": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "物理学中的演生现象.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ba1f642e73b0a1b": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高斯积分的11种计算方法.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bdc0c6fa5e38ec72": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2005-2006",
+   "subdir": "",
+   "name": "2005-2006学年_第二学期_期末_量子力学_试卷.doc",
+   "dedupe_key": "量子力学|2005-2006|第二学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_87323bb093ce6c12": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "",
+   "name": "2006-2007学年_第二学期_期末_量子力学_A卷_试卷.doc",
+   "dedupe_key": "量子力学|2006-2007|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7a219fc86024a0e5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "",
+   "name": "2006-2007学年_第二学期_期末_量子力学_B卷_试卷.doc",
+   "dedupe_key": "量子力学|2006-2007|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_88e19258f8757252": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2000-2001",
+   "subdir": "",
+   "name": "2000-2001学年_第二学期_期末_量子力学_A卷_试卷.doc",
+   "dedupe_key": "量子力学|2000-2001|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8db38dab8534208e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2001-2002",
+   "subdir": "",
+   "name": "2001-2002学年_第二学期_期末_量子力学_B卷_试卷.doc",
+   "dedupe_key": "量子力学|2001-2002|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_6c5ceda8bc805e80": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2002-2003",
+   "subdir": "",
+   "name": "2002-2003学年_第二学期_期末_量子力学_试卷.doc",
+   "dedupe_key": "量子力学|2002-2003|第二学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_546360b9095c6671": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2003-2004",
+   "subdir": "",
+   "name": "2003-2004学年_第二学期_期末_量子力学_试卷.doc",
+   "dedupe_key": "量子力学|2003-2004|第二学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_2f72ba759da622c7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2003-2004",
+   "subdir": "",
+   "name": "2003-2004学年_第一学期_期末_量子力学_试卷.doc",
+   "dedupe_key": "量子力学|2003-2004|第一学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_8bce016e113a1e40": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2003-2004",
+   "subdir": "",
+   "name": "2003-2004学年_第一学期_期末_量子力学_试卷_版本2.doc",
+   "dedupe_key": "量子力学|2003-2004|第一学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_d4f43c4375ef6aa1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2004-2005",
+   "subdir": "",
+   "name": "2004-2005学年_第一学期_期末_量子力学_A卷_试卷.doc",
+   "dedupe_key": "量子力学|2004-2005|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d9cdc696b6aa40b1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2004-2005",
+   "subdir": "",
+   "name": "2004-2005学年_第二学期_期末_量子力学_A卷_试卷.doc",
+   "dedupe_key": "量子力学|2004-2005|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5cfa65605d6a23d0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2004-2005",
+   "subdir": "",
+   "name": "2004-2005学年_第二学期_期末_量子力学_B卷_试卷.doc",
+   "dedupe_key": "量子力学|2004-2005|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_efd630181d3c4de5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2004-2005",
+   "subdir": "",
+   "name": "2004-2005学年_第一学期_期末_量子力学_B卷_试卷.doc",
+   "dedupe_key": "量子力学|2004-2005|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f7b034bc3f8bce15": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2004-2005",
+   "subdir": "",
+   "name": "2004-2005学年_第二学期_期末_量子力学_A卷_试卷_版本2.doc",
+   "dedupe_key": "量子力学|2004-2005|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_241d3caf6b462538": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2005-2006",
+   "subdir": "",
+   "name": "2005-2006学年_第二学期_期末_量子力学_B卷_试卷.doc",
+   "dedupe_key": "量子力学|2005-2006|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_8edf1be3720d8dac": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2005-2006",
+   "subdir": "",
+   "name": "2005-2006学年_第二学期_期末_量子力学_A卷_试卷.doc",
+   "dedupe_key": "量子力学|2005-2006|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7f156ca5c996964b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2005-2006",
+   "subdir": "",
+   "name": "2005-2006学年_第二学期_期末_量子力学_A卷_试卷_版本2.doc",
+   "dedupe_key": "量子力学|2005-2006|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d76339b35dd05dd2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2005-2006",
+   "subdir": "",
+   "name": "2005-2006学年_第一学期_期末_量子力学_B卷_试卷.doc",
+   "dedupe_key": "量子力学|2005-2006|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_93adfe8908370b7e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2005-2006",
+   "subdir": "",
+   "name": "2005-2006学年_第一学期_期末_量子力学_A卷_试卷.doc",
+   "dedupe_key": "量子力学|2005-2006|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_084ac74568973df2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "",
+   "name": "2006-2007学年_第一学期_期末_量子力学_B卷_试卷.doc",
+   "dedupe_key": "量子力学|2006-2007|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_43db63ba943ae64d": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2006-2007",
+   "subdir": "",
+   "name": "2006-2007学年_第一学期_期末_量子力学_A卷_试卷.doc",
+   "dedupe_key": "量子力学|2006-2007|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d92a832c9a61a785": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2007-2008",
+   "subdir": "",
+   "name": "2007-2008学年_第一学期_期末_量子力学_A卷_试卷.doc",
+   "dedupe_key": "量子力学|2007-2008|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4dc140d1dcc9fab0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2007-2008",
+   "subdir": "",
+   "name": "2007-2008学年_第一学期_期末_量子力学_B卷_试卷.doc",
+   "dedupe_key": "量子力学|2007-2008|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_b0de85e132df44e4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2007-2008",
+   "subdir": "",
+   "name": "2007-2008学年_第二学期_期末_量子力学_A卷_试卷.doc",
+   "dedupe_key": "量子力学|2007-2008|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_5bdcf51931227967": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2007-2008",
+   "subdir": "",
+   "name": "2007-2008学年_第二学期_期末_量子力学_B卷_试卷.doc",
+   "dedupe_key": "量子力学|2007-2008|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_fe83534490e6739b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_量子力学_A卷_试卷.doc",
+   "dedupe_key": "量子力学|2008-2009|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_493ac2e647b2b153": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第一学期_期末_量子力学_B卷_试卷.doc",
+   "dedupe_key": "量子力学|2008-2009|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_76f2ed877666716a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第二学期_期末_量子力学_B卷_试卷.doc",
+   "dedupe_key": "量子力学|2008-2009|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_2cd209b1aad829c3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_第二学期_期末_量子力学_A卷_试卷.doc",
+   "dedupe_key": "量子力学|2008-2009|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3c5e05a9327586f5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_状态和波函数_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0c558ec4efd8ff51": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第一学期_期末_量子力学_试卷及答案.doc",
+   "dedupe_key": "量子力学|2014-2015|第一学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_c68895a6727f1e67": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第一学期_期末_量子力学_试卷及答案.doc",
+   "dedupe_key": "量子力学|2015-2016|第一学期|期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_c91ea9b3d82a8c05": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_习题.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3aa3a3745f09edce": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_复习题及答案_88题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4261117b916b9ccf": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_复习题及答案.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8db6f26b51a6eff5": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_Cohen-Tannoudji_2014_卷1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d2d20aeec88effce": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_Cohen-Tannoudji_2016_卷2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_45cee2732caecccd": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_Griffiths_第3版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e93b687d8e841158": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_张永德_2017.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2c8305b213896ed7": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_钱伯初.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3005e209148858b3": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学习题精选与剖析_第三版_钱伯初_曾谨言_2008.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_383de145575d22e7": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学2_史守华_课件1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8eeb69d7763b1cc0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学2_史守华_课件2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_053883be35f69cad": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学2_史守华_课件3.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a3aca0c1ef9c8cde": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学2_史守华_课件4.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2066444186dd1b12": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学2_史守华_课件5.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a3e835b4368de6cf": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学教程_曾谨言_第一版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_792c884254f96ecc": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学教程_曾谨言_第三版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af5463d8b61e58ca": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_讲义_季燕江.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_caf408d1b6c8c7c5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_田光善讲义_QM0.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_66510f4e89db0e0e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_田光善讲义_QM1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ef7f88f997ad2ad3": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_田光善讲义_QM10.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1c90f8cf60f73f68": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_田光善讲义_QM2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5d1c6df8633d7f0c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_田光善讲义_QM3.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9e5e082ab7527e34": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_田光善讲义_QM4.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d4c23516e553c73a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_田光善讲义_QM5.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8c0735940d9181a3": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_田光善讲义_QM6.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_119d8a4f6357fb3b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_田光善讲义_QM7.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6611b038cf586eff": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_田光善讲义_QM8.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2d2f98a8cf94e15": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "量子力学_田光善讲义_QM9.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_86b072c8907ddef5": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2008-2009",
+   "subdir": "",
+   "name": "2008-2009学年_期末_随机过程_试卷.pdf",
+   "dedupe_key": "随机过程|2008-2009||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_6e5029bc63cedddd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_期末_随机过程_补考_试卷.pdf",
+   "dedupe_key": "随机过程|2011-2012||期末|补考",
+   "duplicate_of": ""
+  },
+  "m_5c77d0d52336e57a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_期末_随机过程_试卷.pdf",
+   "dedupe_key": "随机过程|2017-2018||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_e04e9912e93c18ad": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "随机过程_试卷答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_714c881d60cec667": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "随机过程_笔记_01.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bd125cece0272a24": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "随机过程_笔记_02.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_64b13fabd05d04b9": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "随机过程_笔记_03.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d5142bd3bcc9d49": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "随机过程_笔记_04.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1d38f8ba7bbbf7e4": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "随机过程_笔记_05.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e21c0a5b3e4833a1": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "随机过程_笔记_06.jpeg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8135cc87cba95ded": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高等代数_北大版_课后习题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6d7a3c3a896c7e8a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "复习_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_901d1679f47333f9": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_传感器概述_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_277d9e5332269e2b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_传感器的特性及标定_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_89b38d070621b1a2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_弹性敏感元件_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f99c65633801a3ea": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_电阻应变式传感器_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0ee3031437b25a83": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "光学_复习课_丁宗玲.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eedc43554cb0cad3": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "光学_小结_杨群.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_825adf7561fe8644": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期中_光学信息处理技术_试卷.docx",
+   "dedupe_key": "光学信息处理技术|2023-2024||期中|试卷",
+   "duplicate_of": ""
+  },
+  "m_7f20c765a76e6287": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "PiCamera_V1.13_操作手册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_161903b797cb51a6": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "基于树莓派的单目图像识别测距_课程设计报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ab5e8f25bba4a732": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "11_自混合干涉信号测量激光器腔体温度_实验报告模板.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_282907702243dfd0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "11_自混合干涉信号测量腔体温度_讲义_202508.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e03ec5cf1019f3db": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "光电检测技术课程和设计_周二Ⅰ_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_583b5577df858a55": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "基础实验_激光多普勒测振_实验指导.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a091a4b1a9c39492": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "基础实验_激光多普勒测振_实验指导.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_984ec95e64ab76ae": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "拓展实验_指导_版本2.pdf",
+   "dedupe_key": "光电检测技术课程设计|拓展实验",
+   "duplicate_of": ""
+  },
+  "m_73d83b29b183c6a2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "拓展实验_指导_版本2_OCR版.pdf",
+   "dedupe_key": "光电检测技术课程设计|拓展实验",
+   "duplicate_of": ""
+  },
+  "m_85c707866927760a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "拓展实验_指导.pdf",
+   "dedupe_key": "光电检测技术课程设计|拓展实验",
+   "duplicate_of": ""
+  },
+  "m_eff9c6a99cf51b0e": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "课程设计说明.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f04d6321ca03107c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_原子的基本状况_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_328f7df500d3b14d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_量子力学初步_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d6fbeb9579973691": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_原子的能级和辐射_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fb294b7cf5c031f9": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_多电子原子_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9c75df422e60a6aa": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_在磁场中的原子_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_81cbb99d137ba3de": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_碱金属原子和电子自旋_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1619c5bbc0be456b": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "导波光学_曹庄琪.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e5fc4dbc72229164": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_17ed10945461f0dc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7a26ed562efe6e95": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第10章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b315a18accce50b9": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第09章_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5be24c09ff8e7a3f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "pde分类_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0f134c9934ee91bb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_数理方程_A卷_试卷.pdf",
+   "dedupe_key": "数理方程|2020-2021||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8ef1f9218345b7ef": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期末_数理方程_A卷_答案及评分标准_光电材料.pdf",
+   "dedupe_key": "数理方程|2020-2021||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_124569b19136a0b4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_期末_数理方程_试卷.pdf",
+   "dedupe_key": "数理方程|2023-2024||期末|试卷",
+   "duplicate_of": ""
+  },
+  "m_4d4a146cba64bac0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "11-1_光的电磁性质_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7d058863479ca5ab": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "11-2_光在电介质分界面上的反射和折射_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ccd028ca525e008": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "11-5_光波的叠加_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_78b22f01695eebc5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "12-1_12-2_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c2ff44ac3edcf640": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "12-4_平行平板的双光束干涉_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f22a48b39c14639e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "12-5_典型双光束干涉系统及其应用_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b778618e89bc134": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "12-6_平行平板的多光束干涉及其应用_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_afacd0f3d24dcb95": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "13-2_典型孔径的夫琅禾费衍射_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_60ce43512957aca6": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "13-3_菲涅耳衍射_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_42e98d8f84ee0494": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "13-4_光学成像系统的衍射和分辨本领_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_56edce0faa15854d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "13-5_多缝的夫琅禾费衍射_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1ffa507e036c4595": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "13-5_多缝的夫琅禾费衍射_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_99bdcae172ca6ebd": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "13-6_衍射光栅_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_de3cb7baf2408b60": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "15-1_偏振光概述_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d9d591b0d152a3ad": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "15-2_晶体的双折射_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_437590429aaecfaf": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "15-2_晶体的双折射_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_155765e8224ae32c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "15-3_晶体偏振器件_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_93d9afde55a0cefe": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "15-3_晶体偏振器件_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a504cfcce74e4e3a": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "关于衍射光栅_笔记.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_37c7e1dbe9b49dfc": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "工程光学复习指导与习题解答_第2版_蔡怀宇.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9cc1d50b4f4efde7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_期末_物理光学_补考_试卷.pdf",
+   "dedupe_key": "物理光学|2022-2023||期末|补考",
+   "duplicate_of": ""
+  },
+  "m_44ed813b457e7db6": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2025-2026学年_物理光学_期中期末考点回忆.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e8dd936bbef38bd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_期末_电磁学_A卷_试卷.docx",
+   "dedupe_key": "电磁学|2018-2019||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_902d111240c82e96": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_电磁学_A卷_试卷.pdf",
+   "dedupe_key": "电磁学|2019-2020||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_53fa695b0edac7bf": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_期末_电磁学_A卷_答案及评分标准.pdf",
+   "dedupe_key": "电磁学|2019-2020||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_733b35bba63bb967": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁学_赵凯华_陈熙谋_第三版_第1章_习题及解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a285a4c1a3e910e9": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁学_赵凯华_陈熙谋_第三版_第3章_习题及解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_429547f3dd6b0f40": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁学_赵凯华_陈熙谋_第三版_第2章_习题及解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aa21bc4d064c0b2a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁学_赵凯华_陈熙谋_第三版_第5章_习题及解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eaf3c05419b52bc6": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁学_赵凯华_陈熙谋_第三版_第6章_习题及解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_da429e8f4ed23c0e": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁学_赵凯华_陈熙谋_第三版_第4章_习题及解答.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_62ec37bcc888d4a4": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁学_第一章_小节与习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8d0e52c290ad88d1": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁学_第二章_小结与习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_262845c14a548fee": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁学_第五章_课后习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_afba62d265493c1f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁学_第八章_小结与习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7891660139004de2": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁学_第六章_课后习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a61f7619a41398fa": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "电磁学_第四章_小结与习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1613e5736876a726": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "cpp复习.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_41a0101434643925": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验1_C++简单程序设计.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_67a9fa131c2dd5f2": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验2_函数的应用.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_23ef72d882c53d6b": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验3_类与对象.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_73f16cc750c66d46": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验4_数据的共享与保护.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8d7df582b23d84c1": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验5_数组与指针.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0830211c8c10762e": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验6_指针与字符串.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_581970f936d3514c": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验7_继承和派生.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_feb5c3a8206c9776": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验8_多态性.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f42ae8acbb2150a7": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第11章_流类库与输入输出_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5b1e69b6fc7e455b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_绪论_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ee7833ccdf8b6b34": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_C++简单程序设计I_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_44e68651b966687a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_C++简单程序设计II_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8817c0a6442d9135": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_函数_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4100517208127c66": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_类与对象_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_559ff1e7c3470953": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_数据的共享与保护_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b31d15f4153d945c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_数组、指针与字符串I_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_639916288bb2cd16": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_数组、指针与字符串II_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b4eba2f4e90e0ffd": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_类的继承_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_04096ba229289e64": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章I_多态性与运算符重载_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_866514bf820917fe": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章II_虚函数与抽象类_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f24cfd9b809c4ff1": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第09章_模板与群体数据_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ba9ad70c78b07e51": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第00章_MATLAB概述_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5a72c017403ebbdd": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_MATLAB_R2010a环境_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c8622605497305a2": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_MATLAB数值计算_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5654b2ee16eaf6a4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_MATLAB符号计算_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_35cffec6fa520555": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_MATLAB计算的可视化和GUI设计_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_040ad5c57acc611a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_MATLAB程序设计_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3afb5b03ee2ac6ef": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12348637a50e2373": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e6a6c81ea93fbe9e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "查平时分.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b0ae2a5b31844de0": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Git使用教程.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cec8cfa71e618359": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Markdown速成指南.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_03827a8ec5e1a7e7": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Vscode配置/Cpp",
+   "name": "readme.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac03058a1088852a": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "Vscode配置",
+   "name": "readme.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1bcd2b526c3421cc": {
+   "type": "经验与攻略",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "找电子书.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9640096c77bf2675": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "PPT-PDF转换.py",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_54f4e9789103d01a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7651f298f7b432f2": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "19级安徽大学文典学院理科试验班培养方案_老版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a81ac3f0644fa334": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2018级人文科学试验班人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2a96c9136e55e019": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2018级理科试验班人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b71c0e3e28ed88ed": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2018级集成电路器件英才班人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_17438327141b77b4": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2018级集成电路材料英才班人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_df237a2cdc61faee": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2019版人文科学试验班人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ed4b3fbf719bf82e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2019版理科试验班人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fbe10e4ecedfbb97": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2019级集成电路器件英才班人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4bbe1f0ce8fcd2c3": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2019级集成电路材料英才班人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_26302936d9d26036": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "文典学院2020版人文科学试验班人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b28b98f63ec3cfb1": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "文典学院2020版理科试验班人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6b210ebc4f261b5a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电气工程与自动化学院",
+   "name": "2019版测控技术与仪器专业人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_91c1b8f822661d18": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电气工程与自动化学院",
+   "name": "2019级机械设计制造及其自动化专业人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_54778ec986d4ae9b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电气工程与自动化学院",
+   "name": "2019级电气工程及其自动化专业人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_71a24a6dfb106f52": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电气工程与自动化学院",
+   "name": "2019级自动化专业人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b6d7c9043d4d01b3": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电气工程与自动化学院",
+   "name": "2020版机械设计制造及其自动化专业人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_821b278df3a3b592": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电气工程与自动化学院",
+   "name": "2020版测控技术与仪器专业人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd6bb0dc027a46d3": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电气工程与自动化学院",
+   "name": "2020版电气工程及其自动化专业人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_27c66feff52bb889": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电气工程与自动化学院",
+   "name": "2020版自动化专业人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_014165c089862b91": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "电气工程与自动化学院",
+   "name": "专业简介_电气工程与自动化学院.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5d7ba7171c370d5c": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2023级人才培养方案",
+   "name": "互联网学院互联网金融专业2023级人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2e11498c22a282ec": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2023级人才培养方案",
+   "name": "互联网学院智能科学与技术专业2023级人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_157a743212650341": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2023级人才培养方案",
+   "name": "互联网学院物联网工程专业2023级人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bdea822e2190f617": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2023级人才培养方案",
+   "name": "互联网学院网络工程专业2023级人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7040c90d5d89b902": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "2023级人才培养方案",
+   "name": "互联网学院网络空间安全专业2023级人才培养方案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_05c8c7f7507f78fe": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "学年考核与奖学金",
+   "name": "2023-2024学年考核细则.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_371227f791a4abc6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "学年考核与奖学金",
+   "name": "关于印发《安徽大学本科学生奖学金评选办法（修订）》等2个文件的通知.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9a2a17176b9bc87b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "暑期社会实践",
+   "name": "关于组织申报安徽大学2025年大学生暑期社会实践校级重点团队的通知.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cbfcc27bd60f8a4c": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "课程设置与教学进度",
+   "name": "2024级网络工程专业课程设置与教学进程表.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6e6ec4d4e762cbca": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2021版学生手册.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f3820be31722e6e6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "2024版学生手册.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e4bae5eb7237a23b": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_250deb851c57d3a5": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "学生手册考试题库_判断题_2017-11-03.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_89063cf5c4d3d759": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "学生手册考试题库_单选题_2017-11-03.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac7e28154e280051": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "学生手册考试题库_多选题_2017-11-03.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b15695bc3f4faa39": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "安徽大学学生手册_压缩可搜索.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f1ee6d569f7eddd8": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "学生手册_进阶版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fdc78d321236e72b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "人工智能学院实验报告模板.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e90523fb1f9f62bc": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "人工智能学院实验报告模板.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_57f608cfcbb98c7d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "gitignore",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_37aa879e19669482": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ahu_report.cls",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2b7fa0a187dd02d6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "background",
+   "name": "background.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f04599b0967e38bf": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "background",
+   "name": "backgroundwps.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b68c7bc7bad03196": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "coursedesign_refs.bib",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1028949d6ccfc429": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "74HC4078.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7fb300eac8ab07c0": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "74LS04.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b67bfd0ba488b44a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "74LS181.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a077b75f5345950e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "74LS244.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6ad1b70314587ebf": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "74LS273.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cdc37c7caa907f1a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "cap1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7b19e0c63825a356": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "cap2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bfa622d8ef5eff90": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "cap3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2ce4e93de599c5cf": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "circuit1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_65e6dda14d2b7ec0": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "circuit2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_921eb0a25edaeedd": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "common_cathode_anode.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c6d262c056bb321a": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "cri_sch.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_71a32168a22d604f": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "dynamic_display.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e1eac1dfce584241": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "eight_segment.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3690c92b0418c173": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "ex1.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2ce78bd8f41e68ad": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "ex1table.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9a5c0ea381c48da6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "ex2.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_17fa0b681ed57929": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "ex2table.jpg",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1a9f7538e206d634": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "led_connection.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53f79a280145962e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "led_symbol.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d3fab5fa6f78e472": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "minsys.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5f8790188c9fe784": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "static_display.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_06e1a1f6da126ed6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "transistor_types.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_500ecedb846774fd": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "transistor_usage.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fe090e3671717c33": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "template_coursedesign.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9452b4faae14994f": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "template_coursedesign.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_13b261b30cbe4c18": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "template_experiment.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_52616f9eec98c34e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "template_experiment.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c7e8a1b09194dc02": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "人工智能学院",
+   "name": "安徽大学本科毕业论文（设计、创作）写作模板.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_71ef17d869ce4d21": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "人工智能学院",
+   "name": "安徽大学本科生毕业论文撰写规范示范.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6efef049ff29af61": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "人工智能学院",
+   "name": "本科毕业论文自制样式模板.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4b416520cdd0703f": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "安徽大学本科毕业论文（设计、创作）撰写规范.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a022d10919b9328e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "安徽大学本科毕业论文（设计、创作）模板.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_15c272af954b5bf2": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Template.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e7323089a8f0a1fb": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Template.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e5b58b04c77169aa": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "bst",
+   "name": "GBT7714-2005.bst",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2d140d0e5da6db4c": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "bst",
+   "name": "GBT7714-2015.bst",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_500ba9a6959bef3b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "buaa.cls",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d7a888d3b12e40f6": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "head-doctor.eps",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_57f9a8eee12a11eb": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "head-master.eps",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7e86f580da218e6e": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "head-professional.eps",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad7853592100ca8f": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "logo-ahu.eps",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_521436ab7e8b3458": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "logo-ahu.psd",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0a5385b913aae334": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "pic",
+   "name": "logo-buaa.eps",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9266b59104541f0d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ref.bib",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3f2ab0f64913120c": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "tex",
+   "name": "chap_achievement.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_35e12f89a97c2b90": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "tex",
+   "name": "chap_acknowledge.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6ecf5991bcac18e9": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "tex",
+   "name": "chap_appendix.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fb7fb535718646c1": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "tex",
+   "name": "chap_biography.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e32bac195cf8bb9b": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "tex",
+   "name": "chap_instruction.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5b9b405c11fe646c": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "tex",
+   "name": "chap_intro.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_80506b1146058624": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "tex",
+   "name": "chap_sample.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_72247cdff328b24d": {
+   "type": "文书与模板",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "tex",
+   "name": "chap_summary.tex",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12face2bfaa590b3": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Python极简讲义_一本书入门数据分析与机器学习_张玉宏.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_33d750a43f2a9a1f": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二上",
+   "name": "大学物理实验.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a5b2953a7b86dfe9": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二上",
+   "name": "数学物理方法.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_62f46a2a04c2124c": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二上",
+   "name": "数学物理方法习题全解.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6464b14905c3e3a5": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二上",
+   "name": "概率论与数理统计.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4d31902c0e377631": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二上",
+   "name": "线性代数.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ba22231675d2d302": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二上",
+   "name": "线性代数_第5版_Gilbert_Strang.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_65363db99495755f": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二上",
+   "name": "量子力学基础与固体物理学.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7ee08ff346994e56": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/信号与系统",
+   "name": "信号与系统_上册_同步辅导及习题全解.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c80bdd32a1ee30ab": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/信号与系统",
+   "name": "信号与系统_下册_同步辅导及习题全解_孙雨雷_2012.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b11168fc501bbb57": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/信号与系统",
+   "name": "信号与系统_第三版_习题解析_谷源涛.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_10d306ff84e86b48": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/信号与系统",
+   "name": "信号与系统_第三版_上册_郑君里_应启珩_杨为理.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_702af6dd47e9f05b": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/信号与系统",
+   "name": "信号与系统_第三版_下册_郑君里_应启珩_杨为理.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_68214396314169cd": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/信号与系统",
+   "name": "信号与系统_第2版_奥本海姆_刘树棠译.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e57cf8a2b0d1dede": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/半导体物理",
+   "name": "半导体物理学_刘恩科_习题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_54a76e77aeb85077": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/半导体物理",
+   "name": "半导体物理学_第八版_刘恩科_课后习题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_312441d7b159283c": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/半导体物理",
+   "name": "半导体物理学_习题集及详解.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8c6ae4d3e5ccbf78": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/半导体物理",
+   "name": "半导体物理学_第八版_刘恩科_部分习题答案.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3cd54c714e945c09": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/半导体物理",
+   "name": "半导体物理学_第八版_刘恩科_部分习题答案_文档转换版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0a40bd5a202351d2": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/半导体物理",
+   "name": "半导体物理学_第8版_刘恩科_朱秉升_罗晋生.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fec009c7a34785ce": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/半导体物理",
+   "name": "半导体物理学_第七版_刘恩科_完整课后题答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e6fbdb2e5782ebb": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下",
+   "name": "电磁场与电磁波_未上传说明.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e51f57d43123971a": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/离散数学",
+   "name": "离散数学_可搜索版.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_489dd2684efbbf80": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/离散数学",
+   "name": "离散数学题解_第五版_耿素云_屈婉玲_张立昂_2013.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53e110e9cc925f8a": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/离散数学",
+   "name": "离散数学题解_第六版_1-30.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a8d3c257ba0ea100": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "大二下/离散数学",
+   "name": "离散数学_第六版_耿素云_屈婉玲_张立昂.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_01ba4719c80b6fe9": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "模电四大圣经_目录占位",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f7c2a81f1ed77028": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "CMOS_Allen.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_449b784ca3694078": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Gray.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  }
+ }
+}

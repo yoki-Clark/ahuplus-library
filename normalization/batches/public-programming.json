@@ -1,0 +1,7297 @@
+{
+ "batch": "public-programming",
+ "notes": "公共课程序设计基础批：代码/工程类按原项目目录保留在 subdir（第四版例题代码/exNN、第四版部分习题代码/exNN、C代码、OOP 实验工程等），源文件与头文件/工程文件保持同目录；文档类按类型、期次与学年命名。C语言与高级语言程序设计保留各自 course 名；两门课中同名同期试卷来自不同学院时用 _版本2 区分并以同一 dedupe_key 归组。仅对确认内容相同的副本标 duplicate_of（3 条）。需人工复核：1) 高级语言/通用资料/第01-14章.pdf 为加密 PDF，按页数与结构暂归教材，未能核验书名；2) 高级语言/试卷/期中考试参考题型ST2023cs.pdf 加密，暂按 2023 期中试卷；3) 文件名与页眉不一致：C语言 2021-2022期末B卷页眉写 2020-2021、IC 2017-2018-1 A卷页眉写 2016-2017-2、23-24模拟卷页眉写 2020-2021、2007-2008答案页眉写第二学期，均以文件名/配套试卷为准；4) Python/通用资料/File.doc 与面向对象.doc 文字提取失败，按命名与图片内容推断为实验10/实验9实验报告；5) 2020-2021第一学期期末A卷试卷在 C语言(清朝老卷) 与高级语言(期末试卷) 各有一份完全同文副本，因分属两门 course 未跨课程标 duplicate_of；6) 2022-2023期中周三下午(1)含参考答案，与空白周三下午卷为不同试卷；OOP 试卷1/2/3 内嵌答案按 _试卷及答案 命名。",
+ "course_map": {},
+ "materials": {
+  "m_ae4c8e73997d8ca0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "1000以下开平方.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_17dee8c4b5d9ff27": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "16转10.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ff4f9e72fe6972d6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "1飞机大战.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c32c7eb093360ab9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "99乘法表.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aea5a7c80bcc8a2c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "BubbleSort.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_744d408c6da6f3f3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "InsertionSort.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_743f75c49a0735b2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "QuickSort.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_efdf63d08ccac388": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3543d954466cb6ae": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "Untitled-1.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_73cdcf0f36575fb8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "dmm.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e9f86ce5835e7191": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "game_test.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bfacecf2d4bc0a34": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "n后复制给另一个字符.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9b8c6bbdfa98a2e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "practice.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_40d50b1a4236a091": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "question.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7449e4b9dd3f574e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "sprttest.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a28e25d8f92863e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "switch判断评级.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6779ad3e52461700": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "switch提成.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_001e3f96be7d38d2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "test-1.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f3e66f3728e62b08": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "test.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0f169036080c3066": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "testcpp.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fa6d2c6c781c5779": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "zhishu_test.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_27a88b8f9ec9f74e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "一元二次方程.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_242345d5932073db": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "三个字符串比较指针.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_15524ca63c6db233": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "中间最大，四角最小.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_156fe0a32ba2c29c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "作业10.18（1）.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_961e31127f438f9e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "作业10.18（2）.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d22c79fcd5af3292": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "作业10.20.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d597f2979f3d7f9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "作业10.25(1).cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fe014480aeac1d2c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "作业10.25（2）.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad77f10be8303c09": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "作业10.25（3）.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_80f687e5e2671716": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "作业11.1.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_adb6b66f4b92ce33": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "作业11.1（2）.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7df1bc8cc51709be": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "作业9.30（1）.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f5a9f148153d9171": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "作业9.30（2）.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad4d21f1869414ed": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "储.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9378696cff255d7d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "冒泡法&选择法排序.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0be9c153a5f562e0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "冒泡法排序.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_143a1f55dbfe48e0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "冒泡法排序函数.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0176bff9fa15916b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "判断最大单词.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_49399cd63c7e3621": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "判断素数（函数）.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8b79eff6a8b26844": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "华氏度转摄氏度.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7be9662b4a39bcbc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "四个数字加空格.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_76343fb71bd2da24": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "回文数判断.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b165cd76abef6db0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "大数放尾小数放头.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ddb87c1f241eb3dd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "奶牛问题.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0fee87f2acfec8df": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "字符串找连续数字输出.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_904741a3b15abc95": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "字符串排序.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_48f2fdcb26721908": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "字符串比较（第八章）.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_96f39903d845f492": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "字符串长度.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9f42d441a12f5e23": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "字符数组函数统计数字字母空格其他.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_417f9dd6147dbb2a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "完数.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d5f5bd671e7d2b09": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "密码转换.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_daca4ba6f80bf06b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "密码转换2.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_169a20d5deb8f0a8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "对角元素的和.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f08865586fd17755": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "寻找矩阵最大数.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7cb878f245708bfa": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "小写转大写cpp.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_02cb358940ec2f9c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "小球回弹.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af5ad0d8987e5bf6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "平均排序未完成.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_976b6f49a6a85021": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "打印菱形.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eb612ed4573f85f6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "找元音函数.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_45135a501d820f11": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "找鞍点.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_57b5ae11c026954a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "指针函数计算器.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b6d637a3114f3cc4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "指针输出最大.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_52048d86576218dc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "推箱子.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e8d1e34260dc9be6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码/推箱子合集",
+   "name": "推箱子.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8019223776cab918": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码/推箱子合集",
+   "name": "推箱子V0.2.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6f9adf9856d5829a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码/推箱子合集",
+   "name": "推箱子刺激版.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e98149359dda3f28": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "插入排序.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ea29c63f9f513dda": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "数到三的退出.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_93e7d34a11624781": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "数字加空格.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_39dd8ccbad853c8f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "数字加空格2.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f68c73d4ff6daaa8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "数字雨.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fc0f1890031a8024": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "数组倒置指针.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_788d0d482408c72e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "数组存放最大公约数.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_96429356bbaf34bc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "数组数据移置.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29d4bd3d7b27c158": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "数组逆放.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2dd4487d0aae1ea3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "整理学生成绩第八章.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_450c808fe6116c5d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "斐波拉数列求和.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_714f744f4ae2adc9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "斐波那契数列5个一换行.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3b6d50e7a00167c7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "新文件2.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_02b44982fdbc9fe5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "最大值放矩阵中间.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e8e4ce6a81040251": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "最大公因数最小公倍数指针.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6627353f7d0f20bf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "最大公约数与最小公倍数.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_37a29d0331e8c02f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "本日是今年的第几天.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c872bcbf6fdd6b1f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "杨辉三角.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3c257bec1017357b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "检验身份证.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5d0d47d8b8fd1770": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "比大小.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b64d25e35d4bc679": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "水仙花数.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0a6cdd0bd7989a52": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "求一句话中最多字母（2）.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3bef125101eb235c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "求一句话最长单词.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bd51525b15e3e4bc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "游戏.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ca3041b1d9e88493": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "游戏V1.0.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_974caf1b1a372aaf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "游戏beat.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9de5ee9148ba5827": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "猴子吃peach问题.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5cb5919e6c1da642": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "百鸡问题.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e27bad01b561f5f6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "真选择法排序.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5769784a33715763": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "第m个后复制字符串.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7dc7ad923ae39e94": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "第五章习题七.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_80b2bda638b7e873": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "第五章习题五.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f014e073fb966a05": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "第八章第10题.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d0671e0a6f1c051d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "第八章第8体统计字母等.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af042d9f6e62eaa9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "第四章习题9.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_773d7cd9287ac137": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "简单排序法.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3c1350d5ab2e117a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "结构体平均数与最高成绩.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aefbaef635f1db7d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "结构体指针函数学生信息.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_865b20e543e691bb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "结构体数组平均数排名整体复制.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3ebf8f4e6367093e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "统计字母空格数字其他字符.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_40e79ce084a2af98": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "考试1.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf1d51859f1b4d1a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "考试2.1.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_68894ea273ca9217": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "考试2.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9683a88444d34b31": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "考试3.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a7c059454b1e0890": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "计算句子中单词数.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_55b65273c98e9364": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "计算小数几位（不算结尾0).cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_af7226fff1dd7317": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "评级switch.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e7d4bcc8eab734f4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "转置.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a967346173c247a3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "转置函数.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_497df26de073660f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "转置指针.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_adf7c37d277b8d27": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "输入字符倒着输出.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b497a7518630ca63": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "输入数字输出月份.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_82f2dc872400d987": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "进制转化器.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_704f70f7abac9705": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "递归求年龄.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7820a08739f8ede1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "递归汉罗塔.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e4937b2c1bd0315a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "递归阶乘.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6b1a5059ae421f8e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "金字塔形状斐波那契数列.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_187886f09e665f11": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "C代码",
+   "name": "链接字符串函数.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7527ce4b9611ea94": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e8f3514ad326af2f": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_高级语言程序设计_答案.docx",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_ee538717b6a78883": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_高级语言程序设计_试卷.docx",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_6c57d8e9b7d0a1dc": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高级语言程序设计_A卷_答案.docx",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3a2e4b80e4f07635": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高级语言程序设计_B卷_答案.docx",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_7413481d4d4f1b9a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高级语言程序设计_A卷_试卷.docx",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_61b9db136c9e3f09": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高级语言程序设计_B卷_试卷.docx",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_78836c56554dddfb": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_高级语言程序设计_周三下午_试卷及答案.docx",
+   "dedupe_key": "高级语言程序设计|2022-2023|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_a6a568a2a9cc4596": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_高级语言程序设计_周三下午_试卷.docx",
+   "dedupe_key": "高级语言程序设计|2022-2023|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_cd971ba27129f580": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_高级语言程序设计_周四上午_试卷.docx",
+   "dedupe_key": "高级语言程序设计|2022-2023|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_a2d9131b5845d056": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_高级语言程序设计_周四下午_试卷.docx",
+   "dedupe_key": "高级语言程序设计|2022-2023|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_43e99a268abba599": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_高级语言程序设计_答案.docx",
+   "dedupe_key": "高级语言程序设计|2023-2024|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_66f4f27aec50fdad": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期中_高级语言程序设计_试卷.docx",
+   "dedupe_key": "高级语言程序设计|2023-2024|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_9e0be555eec166bd": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_高级语言程序设计_答案.docx",
+   "dedupe_key": "高级语言程序设计|2024-2025|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_2a855e9031a185dd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期中_高级语言程序设计_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|2024-2025|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_184793282f04146e": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_高级语言程序设计_周四下午_答案.docx",
+   "dedupe_key": "高级语言程序设计|2022-2023|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_0ead9b01c22b6f68": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第一学期_期中_高级语言程序设计_答案.doc",
+   "dedupe_key": "高级语言程序设计|2014-2015|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_2eebae32519b85f3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2014-2015",
+   "subdir": "",
+   "name": "2014-2015学年_第一学期_期中_高级语言程序设计_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2014-2015|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_26059722d05a5125": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2016-2017",
+   "subdir": "",
+   "name": "2016-2017学年_第二学期_期中_高级语言程序设计_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|2016-2017|第二学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_1b04fddc77c8ca24": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高级语言程序设计_A卷_答案.pdf",
+   "dedupe_key": "高级语言程序设计|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_827850d3e2de8217": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高级语言程序设计_A卷_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7c978038db359145": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_绪论_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_777198a9e7ad65d7": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_基础语法篇_Python基础语法_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b31cc7a5a76c197f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_数据结构篇_Python数据结构_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7204bbb72376874f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_流程控制篇_Python流程控制_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f6926f5ab8629b12": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_函数模块篇_Python函数模块与包_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e3725d47264252fe": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_高级特性篇_Python高级特性_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_df145b4b8b236024": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_Numpy_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2d472f6d01e1be66": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_Pandas_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6bbd7e2955d4b53a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第09章_Matplotlib_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_36be5655c1fb696f": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0582b34329033007": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "作业题1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_501070f01e37b2cb": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Python编程大作业_说明.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6083d370fed02e6a": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验01_Python安装与开发环境搭建_实验指导.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_358d7eaf1871554b": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验10_文件操作_实验指导.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1a83af0ac4414a48": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验02_基本概念与数值类型_实验指导.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ce5478014f134951": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验03_Python基本用法_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_34d0531f70dbbc7a": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验03_Python基本用法_实验指导.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_007582cc79a25483": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验04_Python常用序列_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_952cea95f00dfad9": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验04_Python常用序列_实验指导.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_90e3eed068475967": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验05_选择与循环_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f1c0ed195064f93b": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验05_选择与循环_实验指导.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ced9fc2a6b2ad146": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验06_字符串_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_212c69931a4523a2": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验06_字符串_实验指导.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e01d5d28a2273010": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验07_函数设计与使用_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_61dab44777a59b1d": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验07_函数设计与使用_实验指导.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_94553c07f03fd920": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验08_函数与正则表达式_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7b82fd81abadad80": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验08_函数与正则表达式_实验指导.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4d299a24484e1df1": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验09_面向对象程序设计_实验指导.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_409a3ed93fe24cf5": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验10_文件操作_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3250352d545adb9a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_基础知识_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_43d70e1d21774dba": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_Python序列_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cc9220d5cc370e2e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_选择与循环_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1aa76c106eed9718": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_字符串与正则表达式_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1e824484d3897e2c": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_函数的设计和使用_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a03d94105ce76f6e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_面向对象程序设计_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e376826c422587e4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_文件操作_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d71a852928703861": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_异常处理结构与程序调试_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ea17656328de1d35": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "实验09_面向对象程序设计_实验报告.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_de1bb183ce143ce4": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit01_Practice_Problems.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9d916b1022c50b4a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit02_Practice_Problems_Answers.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ade1e6a7a81884f0": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit03_Practice_Problems_Answers.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b0fed5d0f57edab": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit04_Practice_Problems_Answers_v2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6e06931bd898aa5a": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit05_Practice_Problems_Answers_v2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_05ae801d3b067d8f": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit06_Practice_Problems_Answers_v1.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e3dbb7e9c2c5195e": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit07_Practice_Problems_Answers.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_31c5edbdcd5acf72": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit08_Practice_Problems_Answers.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1ddd98232c7bb693": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit09_Practice_Problems_Answers.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_928bd16d398dd998": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2025",
+   "subdir": "",
+   "name": "Quiz1_试卷及答案.pdf",
+   "dedupe_key": "信息技术基础|2025||其他|Quiz1",
+   "duplicate_of": ""
+  },
+  "m_b96f05ce94e65269": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2025",
+   "subdir": "",
+   "name": "Quiz2_试卷及答案.pdf",
+   "dedupe_key": "信息技术基础|2025||其他|Quiz2",
+   "duplicate_of": ""
+  },
+  "m_13fc31817ccaf898": {
+   "type": "试卷",
+   "volume": "",
+   "period": "其他",
+   "year": "2025",
+   "subdir": "",
+   "name": "Quiz3_试卷及答案.pdf",
+   "dedupe_key": "信息技术基础|2025||其他|Quiz3",
+   "duplicate_of": ""
+  },
+  "m_5510b3646583aaac": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4032ea249bb3edd4": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework01_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5d14a54c6157a344": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework01_习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_59eca793dd6cecbb": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework02_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2219542f88442071": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework02_习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3a7c59f9bb9c764c": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework03_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eec9a470a75e26d1": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework03_习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c283f042c32170f6": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework04_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_44dc976393642a81": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework04_习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3f2500aea13a3cb0": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework05_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b6220f3e52d33cbb": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework05_习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8a0c8eb5512162c2": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework06_答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf323e69a559b817": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework06_习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b12f69ac8118937b": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Homework07_习题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bb4fce63a4245000": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Unit1-4_复习总结.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_28443915ca34c352": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Unit3_复习总结.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a83caae61493d085": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Unit5-6_复习总结.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_08a9b92d3c04c6d4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit00_Course_Overview_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a336c98be69e6d54": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit01_Hardware_Basics_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_34f98e657b0a68a3": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit02_Data_Representation_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e9cba2fcf7dce7a4": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit02_IEEE754_Conversion_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d2dfa7f8e0559937": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit03_Basics_of_Computer_Architecture_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53db98eb4bc8fe14": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit04_Instruction_Set_Architecture_v2_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f9ef6fc0bf4c5048": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit04_Supplementary_Reading_Endianness_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f55fc260bd13f569": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit05_Memory_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_232fc261442602e7": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit05-06_Review_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_40847ffeb510234a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit06_Input-Output_Systems_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd42c1b128f5af62": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit07_System_Software_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ec8f43934f1a52c8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit08_Network_Organization_and_Architecture_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_54bd2ed08789c3a8": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit09_Performance_Measurement_and_Analysis_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_82c9aaa6d95b260d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit789_Final_Review_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d39a9cd7d6fa69ab": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Unit789_知识点整理.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5ebc66994d657d3a": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "ISE218_Syllabus_Spring2025.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6a170a3665113e1d": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "The_Essentials_of_Computer_Organization_and_Architecture_5th_Edition.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ab243533f2733af0": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac8b7b7baa7b8ef3": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_Pixels_and_Processing_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c968fc469390dc2d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_Simple_Programs_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_530d59104543a739": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_Variables_and_Expressions_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_88f2d18830aa1ee9": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_Fundamental_Concepts_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7929a4682d7ade1f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_Classes_and_Arrays_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e737221b51f94107": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_Advanced_Graphics_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6d8e89efbdf02af5": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_Text_Processing_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f4d25cc33b3ceb61": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_Introduction_to_Images_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_350370f14207479d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第09章_Sound_and_Video_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6dc4f25fea2d07bf": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_程序设计基础_A卷_试卷.pdf",
+   "dedupe_key": "程序设计基础|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2400cc1408f48c9b": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_程序设计基础_A卷_答案.pdf",
+   "dedupe_key": "程序设计基础|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_7f6bc200a16cbf3e": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_程序设计基础_B卷_试卷.pdf",
+   "dedupe_key": "程序设计基础|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_ea198a5d6db3d15a": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_程序设计基础_B卷_答案.pdf",
+   "dedupe_key": "程序设计基础|2022-2023|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_276ecc03fc935faa": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "LearningProcessing_2ed.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_753f0c30b8b89e68": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "LearningProcessing_2ed_代码示例.zip",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d37ac67fa985a2d4": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2026",
+   "subdir": "",
+   "name": "2026年_期中_面向对象程序设计_C++真题.md",
+   "dedupe_key": "面向对象程序设计|2026||期中|真题",
+   "duplicate_of": ""
+  },
+  "m_182545815e9cf3bc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "Array.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_447ed10054e62ed0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8d1f4865f8b6816b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "account.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c853341572c62a2e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "account.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8d03d81b36a0c7e5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "accumulator.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_32a140b70ed014aa": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "commands.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_83667cbdba885b8f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "date.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_23a45d9f86ee8f44": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "date.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e52e74990268039c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fee449049e578ddf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "matrix.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bff57e1b8fb3730b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "个人银行账户管理程序.sln",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_827130ec2f44360f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "个人银行账户管理程序.vcxproj",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0b4f067a1a9c7161": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "个人银行账户管理程序.vcxproj.filters",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c65b2b1a71dcd263": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "个人银行账户管理程序.vcxproj.user",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_20a3f0b39322d71b": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "个人银行账户管理程序_大作业报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5d8fb28e98ec085b": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "运行截图_第九章.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7fd7f1efae59d2ce": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/Personal-bank-account-management",
+   "name": "运行截图_第八章.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_530e40dca1fc116d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第一次实验",
+   "name": "1-1.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1b77ffc79f328457": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第一次实验",
+   "name": "1-2.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9465a0399fcd80a9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第一次实验",
+   "name": "1-3.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bc2330b1831b6762": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第一次实验",
+   "name": "第一次实验_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_31843c02c794091c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第三次实验",
+   "name": "3-1.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_39be72cf8f850149": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第三次实验",
+   "name": "main.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aa4fa2d7f796e944": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第三次实验",
+   "name": "xyz.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fb767fe44b93f8b1": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第三次实验",
+   "name": "第三次实验_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a16969abfc5973f7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第二次实验",
+   "name": "2-1.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_83ab4f3c4088a9bc": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第二次实验",
+   "name": "第二次实验_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5232ed1284782a04": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第五次实验",
+   "name": "5-1.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a6cd3fc974f01fb6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第五次实验",
+   "name": "5-2.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6fb235846490eabe": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第五次实验",
+   "name": "第五次实验_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5b12997240d1e36d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第六次实验",
+   "name": "6-1.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8241d65f52a56f0e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第六次实验",
+   "name": "6-2.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_383fd782bcd7ceb8": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第六次实验",
+   "name": "第六次实验_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cdc2e0fca2f01189": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第四次实验",
+   "name": "4-1.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f74a30762bb97ba0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第四次实验",
+   "name": "4-2.cpp",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1f66d2bb4dd0fee3": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验/面向对象程序设计实验课程作业/第四次实验",
+   "name": "第四次实验_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ffe5bbf565e3ecc6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "面向对象程序设计_试卷1_试卷及答案.doc",
+   "dedupe_key": "面向对象程序设计||||试卷1",
+   "duplicate_of": ""
+  },
+  "m_24caeab46314b780": {
+   "type": "试卷",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "面向对象程序设计_试卷2_试卷及答案.doc",
+   "dedupe_key": "面向对象程序设计||||试卷2",
+   "duplicate_of": ""
+  },
+  "m_e0b7c60317f88b8a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "面向对象程序设计_试卷3_试卷及答案.doc",
+   "dedupe_key": "面向对象程序设计||||试卷3",
+   "duplicate_of": ""
+  },
+  "m_fbc3eccf07c732cc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_程序设计概述_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ddacee3d35ecc29e": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章_数据及运算_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29279135a9e505ac": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_流程控制_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8f58e0c092f390e9": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_数组_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b9e4630d7749e03a": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_指针_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c03dfb0af9d37cb0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_函数_课件.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf34bc35dfb9ce29": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "README.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d7a3b126f02e2878": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第00章_数制与编码_位运算_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aa04639330de5f10": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第00章_数制与编码1_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_66749cbfb129b6ad": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第01章_C语言概述_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_68f639f5de08faf1": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章-1_基本数据类型_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bed902f36a76cfcc": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章-2_运算符_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29d66660c1471f03": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第02章-3_数据的输入输出_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4c1ec27746aaa417": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第03章_选择结构_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e2d7ffe9834c1743": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_循环结构-1_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4eab0db54b00fc4f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第04章_循环结构-2_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_933239a85e9f902b": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_数组-1_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_289cddd88cac8353": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第05章_数组-2_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f98bc9709fa4f159": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_函数-1_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad7840c8a96cc922": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_函数-2_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fca7798f40eec140": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_函数3_编译预处理_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0f9712bd30765732": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_指针-1_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b81eff0f10db54f0": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_指针-2_课件.pptx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3c3578620d953004": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "编程题练习_含参考答案.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_692c25b7c937a411": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_教学大纲.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_01a39deb0b353a5d": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第06章_数组_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f45dbbe79aff0afe": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_函数_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b4d8cf05a0aa9193": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第07章_预处理命令_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e7b5cf2bb1a6a17f": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第08章_指针_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6bacf2e8675ef749": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "第09章_结构体_课件.ppt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d5ea0711c96c9012": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业",
+   "name": "321.10.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8bbff66ead50dc50": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业",
+   "name": "321.8.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_45b36659f457a08a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业",
+   "name": "321.9.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_902fcf2a37520a93": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业",
+   "name": "327.3.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29592a1c9a3b9c5a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业",
+   "name": "327.4.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7ba7d5eb13e2ef72": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业",
+   "name": "327.5.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_96e5dd209399fc14": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "作业",
+   "name": "327.6.png",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b3104094d8a6420f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期中_高级语言程序设计_试卷_版本2.docx",
+   "dedupe_key": "高级语言程序设计|2020-2021||期中|期中卷",
+   "duplicate_of": "m_471c12c1848c00f6"
+  },
+  "m_badf1fb3e23c1fba": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_第一学期_期末_高级语言程序设计_A卷_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|2020-2021|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_2e558eca0738bc8f": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "第3章作业_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_32bbe3dc9f6d1f0a": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "第3章作业_第四大题_实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3365e1a9419e7549": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验七_实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b35d7a3641642322": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验三_实验报告_版本2.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ce9d8e11155373bb": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验九_实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e8dd8cd67ea4b205": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验二_实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2563c4c7bfbd5e39": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验五_实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b8bc57582c830d36": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验八_实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_099fb9abc5f6c86b": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验六_实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c20094d9a6e55286": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验四_实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_09f67b31e102a005": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验11_实验报告.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_07bed86d655a60c4": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验11_实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5be99c4dbcb69a2e": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验一_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7f6be21062382728": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验七_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eb39423df56ad174": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验三_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5403d397623ae2de": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验三_实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_637f1c87ed89e6b0": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验九_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_aeda2c5c8a0e6db3": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验五_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6fc0aca2cb3d6acb": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验八_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a3e9e8dbb1f20e21": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验六_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_53ac36b2d45df728": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验四_实验报告.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2b056ac68ec583e0": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验12_实验报告.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ee3e5edff251615c": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验12_实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9181577cad8c4c83": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验十_实验报告.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1e182aad760d2dba": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "实验十_实验报告.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_56d0719aecf68ddf": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "第6章习题_编程题.md",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7665ad84a9d90a83": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "第6章习题_编程题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6a5cf0073510d52a": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "实验报告",
+   "name": "第7章习题_编程题.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d6bc28293b3647f1": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2007-2008",
+   "subdir": "",
+   "name": "2007-2008学年_第一学期_期末_高级语言程序设计_A卷_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2007-2008|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_dbf35231daa2150b": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2007-2008",
+   "subdir": "",
+   "name": "2007-2008学年_第一学期_期末_高级语言程序设计_A卷_答案.doc",
+   "dedupe_key": "高级语言程序设计|2007-2008|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_6f3fb42fa3f26ba2": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_高级语言程序设计_B卷_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2009-2010|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_62fb5bc71b8abb5c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2009-2010",
+   "subdir": "",
+   "name": "2009-2010学年_第一学期_期末_高级语言程序设计_B卷_答案.doc",
+   "dedupe_key": "高级语言程序设计|2009-2010|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_ddc5fdeb923d2a77": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2010-2011",
+   "subdir": "",
+   "name": "2010-2011学年_第一学期_期末_高级语言程序设计_A卷_答案.doc",
+   "dedupe_key": "高级语言程序设计|2010-2011|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_82f77dc97078cc93": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_高级语言程序设计_A卷_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2011-2012|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c14f8045fbe4081c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2011-2012",
+   "subdir": "",
+   "name": "2011-2012学年_第一学期_期末_高级语言程序设计_B卷_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2011-2012|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_bf23d5ede626fa94": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第一学期_期末_高级语言程序设计_A卷_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2012-2013|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_c65024cb6dc573ff": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第一学期_期末_高级语言程序设计_A卷_答案.doc",
+   "dedupe_key": "高级语言程序设计|2012-2013|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a54c2063d476e233": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第一学期_期末_高级语言程序设计_B卷_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2012-2013|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_e0ac0a1a147cd6bf": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2012-2013",
+   "subdir": "",
+   "name": "2012-2013学年_第一学期_期末_高级语言程序设计_B卷_答案.doc",
+   "dedupe_key": "高级语言程序设计|2012-2013|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_47bd95b22f1e2641": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_高级语言程序设计_A卷_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_1d01355f11a4e8d0": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2013-2014",
+   "subdir": "",
+   "name": "2013-2014学年_第一学期_期末_高级语言程序设计_A卷_答案.doc",
+   "dedupe_key": "高级语言程序设计|2013-2014|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_f3ad2f0ff5cab009": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高级语言程序设计_A卷_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2017-2018|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3f2c1395836a0e96": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高级语言程序设计_A卷_答案.doc",
+   "dedupe_key": "高级语言程序设计|2017-2018|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9c05d37a0000828a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高级语言程序设计_B卷_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2017-2018|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_cd0cc1cac434a8fa": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高级语言程序设计_B卷_答案.doc",
+   "dedupe_key": "高级语言程序设计|2017-2018|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_9473a3f7962440b2": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高级语言程序设计_A卷_答案.docx",
+   "dedupe_key": "高级语言程序设计|2018-2019|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_36f82487a71f3a0c": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高级语言程序设计_B卷_答案.docx",
+   "dedupe_key": "高级语言程序设计|2018-2019|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f5fa5682c7845dd6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第一学期_期末_高级语言程序设计_B卷_试卷.docx",
+   "dedupe_key": "高级语言程序设计|2018-2019|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_d7f6d670ffbbf90b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_高级语言程序设计_A卷_试卷.docx",
+   "dedupe_key": "高级语言程序设计|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_9cca6ff772082793": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_高级语言程序设计_A卷_答案.docx",
+   "dedupe_key": "高级语言程序设计|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8bbae859e42e9eb7": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_高级语言程序设计_B卷_试卷.docx",
+   "dedupe_key": "高级语言程序设计|2019-2020|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_471c12c1848c00f6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期中_高级语言程序设计_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2020-2021||期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_8d9b084808ca219b": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2020-2021",
+   "subdir": "",
+   "name": "2020-2021学年_期中_高级语言程序设计_答案.doc",
+   "dedupe_key": "高级语言程序设计|2020-2021||期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_6d7030a5804397ec": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2020",
+   "subdir": "",
+   "name": "2020年_模拟_高级语言程序设计_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|||模拟|C语言模拟卷",
+   "duplicate_of": ""
+  },
+  "m_80b08c37c2e532c3": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "2020",
+   "subdir": "",
+   "name": "2020年_模拟_高级语言程序设计_答案.pdf",
+   "dedupe_key": "高级语言程序设计|||模拟|C语言模拟卷",
+   "duplicate_of": ""
+  },
+  "m_1d47e36160ac53a9": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_高级语言程序设计_答案.docx",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_e4626d4d5cb60347": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_高级语言程序设计_试卷.docx",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_d5113241ed9ca3c5": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高级语言程序设计_A卷_答案_版本2.pdf",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3e03289a9729eaa0": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高级语言程序设计_A卷_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_3f3754cfc5f5ce3d": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高级语言程序设计_A卷_答案.pdf",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_8de3d7d478baf765": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高级语言程序设计_B卷_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_09913cf34c48d86b": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高级语言程序设计_B卷_答案.pdf",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_5f7c1ab768d20bfa": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期末_高级语言程序设计_A卷_试卷_版本2.pdf",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_235b849f4d16ef2b": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_高级语言程序设计_A卷_答案.pdf",
+   "dedupe_key": "高级语言程序设计|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_792077a2ecd0db88": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期末_高级语言程序设计_A卷_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|2022-2023|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_562d014ed82d604a": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_高级语言程序设计_A卷_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|2023-2024|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_dfe368fb5c5f1c7b": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_第一学期_期末_高级语言程序设计_B卷_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|2023-2024|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_0a898eebc39c2293": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_高级语言程序设计_A卷_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|2024-2025|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0be61f0e7b018361": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2024-2025",
+   "subdir": "",
+   "name": "2024-2025学年_第一学期_期末_高级语言程序设计_B卷_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|2024-2025|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_9d163190c6e84518": {
+   "type": "试卷",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_模拟_高级语言程序设计_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|||模拟|C语言模拟卷",
+   "duplicate_of": ""
+  },
+  "m_7f3079626dc04cef": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "模拟",
+   "year": "2023-2024",
+   "subdir": "",
+   "name": "2023-2024学年_模拟_高级语言程序设计_答案.pdf",
+   "dedupe_key": "高级语言程序设计|||模拟|C语言模拟卷",
+   "duplicate_of": ""
+  },
+  "m_ef962622dd5fb080": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期中",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第二学期_期中_高级语言程序设计_答案.doc",
+   "dedupe_key": "高级语言程序设计|2015-2016|第二学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_42d46ac9ac3a959f": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2015-2016",
+   "subdir": "",
+   "name": "2015-2016学年_第二学期_期中_高级语言程序设计_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2015-2016|第二学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_ff41804a59784cea": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_C语言程序设计_B卷_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2017-2018|第一学期|期末|B卷",
+   "duplicate_of": "m_d90d6478a4ee16e3"
+  },
+  "m_541fc64c729f1c21": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高级语言程序设计_B卷_答案_版本2.doc",
+   "dedupe_key": "高级语言程序设计|2017-2018|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_3afe3fe091e947bd": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期中_高级语言程序设计_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2018-2019|第二学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_42bd03bbf01a0290": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2021-2022",
+   "subdir": "",
+   "name": "2021-2022学年_第一学期_期中_高级语言程序设计_试卷_版本2.docx",
+   "dedupe_key": "高级语言程序设计|2021-2022|第一学期|期中|期中卷",
+   "duplicate_of": "m_e4626d4d5cb60347"
+  },
+  "m_e090096d1832b06c": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2023",
+   "subdir": "",
+   "name": "2023年_期中_高级语言程序设计_参考题型.pdf",
+   "dedupe_key": "高级语言程序设计|2023||期中|参考题型",
+   "duplicate_of": ""
+  },
+  "m_b976d6fdc019e540": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高级语言程序设计_A卷_试卷_版本2.doc",
+   "dedupe_key": "高级语言程序设计|2017-2018|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_727a5937da359c53": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高级语言程序设计_A卷_答案_版本2.doc",
+   "dedupe_key": "高级语言程序设计|2017-2018|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_d90d6478a4ee16e3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2017-2018",
+   "subdir": "",
+   "name": "2017-2018学年_第一学期_期末_高级语言程序设计_B卷_试卷_版本2.doc",
+   "dedupe_key": "高级语言程序设计|2017-2018|第一学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_60c3c4c8859e8508": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_高级语言程序设计_A卷_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_a88d93cbd32e5788": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_高级语言程序设计_A卷_答案.doc",
+   "dedupe_key": "高级语言程序设计|2018-2019|第二学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_4a8d0ad9ef58a249": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_高级语言程序设计_B卷_试卷.doc",
+   "dedupe_key": "高级语言程序设计|2018-2019|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_dde39c70a3bc4d2e": {
+   "type": "答案与解析",
+   "volume": "",
+   "period": "期末",
+   "year": "2018-2019",
+   "subdir": "",
+   "name": "2018-2019学年_第二学期_期末_高级语言程序设计_B卷_答案.doc",
+   "dedupe_key": "高级语言程序设计|2018-2019|第二学期|期末|B卷",
+   "duplicate_of": ""
+  },
+  "m_f1fbf5dd70be9dbe": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "2019-2020",
+   "subdir": "",
+   "name": "2019-2020学年_第一学期_期末_高级语言程序设计_A卷_试卷及答案.pdf",
+   "dedupe_key": "高级语言程序设计|2019-2020|第一学期|期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_ade986db2978af67": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_某年期末_A卷_试卷及答案.pdf",
+   "dedupe_key": "高级语言程序设计|||期末|A卷",
+   "duplicate_of": ""
+  },
+  "m_0653ca6bc7d39578": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期中",
+   "year": "2022-2023",
+   "subdir": "",
+   "name": "2022-2023学年_第一学期_期中_高级语言程序设计_试卷.pdf",
+   "dedupe_key": "高级语言程序设计|2022-2023|第一学期|期中|期中卷",
+   "duplicate_of": ""
+  },
+  "m_73ea42ea126ef405": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C_Primer_Plus_参考书.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a6b2ac8f3b909d97": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Pointers_on_C_参考书.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5322dd8fceba7e72": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "深入理解C指针_参考书.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7e9ad7f67e7b4ef2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码",
+   "name": "第四版例题代码.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_00bd5a884a9f3c43": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg01",
+   "name": "EG0103.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0660f30b05c003e1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg01",
+   "name": "EG0104.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6aa53e3719dd55a3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg01",
+   "name": "EG0105.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d363e7f3d59237f6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg02",
+   "name": "eg0201.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dbda9d1c3c197eac": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg02",
+   "name": "eg0202.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1ab8eb1da04c1432": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg02",
+   "name": "eg0203.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ca5eec296ab1ce4a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg02",
+   "name": "eg0204.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1615d4bfaa3a5fd6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg02",
+   "name": "eg0205.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a25be3b72c92de20": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg02",
+   "name": "eg0206.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_12403d007bb0e01e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "EG0316.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6f5965b284cf5ee0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "EG0317.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a2033f3dd44ca669": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "EG0318.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4c4d8b889df661dd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "EG0319.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4a97e3629591659c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "EG0320.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c5d19284af7aae0b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "EG0321.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0ce3641f95d12505": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "EG0322.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1ddae630c7f6e835": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0301.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b3446c20c1708026": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0302.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e4640415c327f4d4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0303.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_799caa426738b9bd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0304.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_18cbfb37f2b3265f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0305.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0ea1449af164d790": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0306.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e213fbaf0fbc7644": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0307.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_551c57ccb5a7b677": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0308.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_73949b046440f541": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0309.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_770d00ed29a1906a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0310.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_59a9c77f11a24e71": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0311.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d10139ea9bbf871d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0312.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_faf0c9cc1699332a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0313.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b13578d21689622": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0314.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_07831b4e4015b223": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg03",
+   "name": "Eg0315.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_37ec7fc4593f8a88": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "EG04011new.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f2092cf07675b666": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "EG0403.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e76b1628aeb78cc9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "EG0408.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a4bca0e8614a2ca4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "EG0408b.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29463f9a97921e7b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "EG0408new.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_051e00ed1d1e5a06": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "EG0408newb.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1a97561748f1720f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "EG0409.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fce549ac243e03ef": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "EG0409new.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ca6dd6f73dcafd27": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "EG0410.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e51ff9d7562c6625": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "EG0410a.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0fe000de8facdabf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "EG0412a.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9e2816b4ab00b8ff": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0400.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9717e2cb4758178d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0401.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a75df517e0198990": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0402.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0d550802a506a9cc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0402a.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8e729b5956bf8e8f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0404.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1ad795fa3762ae1a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0405.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_830390244bf71342": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0406.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ce4fa143b81d7fc7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0407.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ae555625cc74a3d7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0411.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_eb14220bd5dbe6ca": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0412.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b1d6bed8a59ebaba": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0413.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d20c7a3ef5b2d49a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0413a.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fd9938e73941134a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0414.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_049ee8c3c361ebe2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg04140.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_482bc23226353021": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0415.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_840eb86f46d102d8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg04",
+   "name": "Eg0416.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_061be3d00c8782be": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0504.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_188e339d0a6a3d15": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0504a.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_036ff1b5b42f7bd3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0505.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0a781c7739443d09": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0506.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c7cedca56de862cc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0507.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cfe37034921aef10": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0508.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cb68bc569cbca96e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0509.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7e1fa73d7d1c56b3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0510.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8aadda192975ba1b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0511.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_97d3321c96c0733c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0512.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4beafc7c9ee2ed87": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0513.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9cae5dc2d2d19ac8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0514.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7e686390d50e9451": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0515.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_884a2f23de20e0cf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "EG0516.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_194fb12fb1054055": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "eg0501.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4c57b90702e86955": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "eg0502.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_318e0e1633b19093": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "eg0503.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_42262e3530f38199": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg05",
+   "name": "eg0503a.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ef21b8ea10688b7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "EG0601.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_667292bcdecb97d2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "EG0602test.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ff573e815d321c06": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "EG0606a.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_434c2568bb598f82": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "Eg0605.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a081611471bd12a7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "Eg0606.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0e1ae62d8837a55a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "Eg0607.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_38c6f8e7be90f1e6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "Eg0608.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_27dc4cdc0dfb7e0b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "Eg0609.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_526b25c6ed5ece98": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "Eg0610.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6c75485140a9439d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "combination.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3270de59b791f9ab": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0602.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b6d944d379915b1a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0603.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0133c900530b0d49": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0604.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_855648b01983284a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0611.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_915ec339a12e91b1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0612.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_25a87df56f7b598d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0613.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ad2a0388859ddac8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0614.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_830876f415c65fa3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0615.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8caab820fcdeb7da": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0616.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8eba4e581b5aff2c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0617.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3c1869d4c5538e94": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0618.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_306624ce8c977bed": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0619.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2312cdbc4eaf73d9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0620.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4ed48634212a43c6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0621.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_84bcd5fa3c021e4f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "eg0622.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_38251498c59c9de9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "factorial.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_02ca0a1f267b0628": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg06",
+   "name": "test.bat",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_96db119264fa604e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "CreateList.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3e81edee755a2e9a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "NodeDelete.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_31a40d75ca6d135e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "NodeInsert.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ec8ba152ad2819ce": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "VisitList.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4274e9a1352d8258": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "eg0701.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_48c1d7e35ae69f62": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "eg0702.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7a9b3d6f041776c3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "eg0703.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d74c3250cf590fa5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "eg0704.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_20cce2a260debc49": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "eg0705.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f52ec44434691742": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "eg0706.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_148f1a8f61618c55": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "eg0707.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_245325fb2de67a21": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "eg0708.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd3f3e0e5abb7d8e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "eg0709.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e5182479e7dab7c5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "eg0710.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_31d9ba959c62a392": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg07",
+   "name": "list.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ab712263b421053e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "eg0806.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8cc75e586c1f2fea": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "eg0807.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_24d28f9c2a87ace9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "eg0808.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_740bfa4118c7ae49": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "eg0809.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_13df8381ed197f92": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "eg0810.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f856d1bc55d3a6c9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "eg0811.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_67c29218c3b25af4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "eg0812.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5d79a66c33a7a67a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "eg0813.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7b242181ccd2e4f6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "eg0814.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_75662f411c867b14": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "eg0815.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd65eea0329dcb94": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "file3.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_34699aaf565e3738": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "file4.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a4cd745623670785": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "file5.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fb37134da75b1498": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "file6.dat",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f6a286870d58a646": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "file7.dat",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f3e4517307177d03": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "file8.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d499aab79d40fad": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "file9.dat",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_860462fab572525f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "test1.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fd31d7ad0694c9c0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg08",
+   "name": "test2.txt",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_42f93ef6ddb9788e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg09",
+   "name": "eg09.sdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e9aa6b9a4ef1be42": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg09",
+   "name": "eg09.sln",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dbe66154195a7c57": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg09",
+   "name": "eg09.suo",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bca2e733bf1bd41d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg09/eg09",
+   "name": "LXHAPI.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1c981ce18ad3b796": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg09/eg09",
+   "name": "LXHAPI.h",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cf1e711c64548f1a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg09/eg09",
+   "name": "eg09.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a7e56e35ade0819d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg09/eg09",
+   "name": "eg09.vcxproj",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_25d3389d5cdd7190": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg09/eg09",
+   "name": "eg09.vcxproj.filters",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fc8dff80dc2cbb5a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg09/eg09",
+   "name": "eg09.vcxproj.user",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8e5db1466919cadf": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg09/eg09",
+   "name": "music.mp3",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_40acddc1fc73ec1b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg09/eg09",
+   "name": "right.wav",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_37b5492048e6f55b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版例题代码/eg09/eg09",
+   "name": "wrong.wav",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4dabded1e8da92fb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码",
+   "name": "第四版部分习题代码.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3d235b667ef26541": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex01",
+   "name": "ex0102.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5e0976d7baf604b4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex01",
+   "name": "ex010301.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c9942b1d615db754": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex01",
+   "name": "ex010301e.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a04cbf46189cc8fb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex01",
+   "name": "ex010302.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fce693d0a14ddf6f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex01",
+   "name": "ex010302e.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a138f43764cff07c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex01",
+   "name": "ex010401.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_be942ca7c020e609": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex01",
+   "name": "ex010402.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0f58bc8dc1a1eec1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex02",
+   "name": "ex020203.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_84f37efefc125b41": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex02",
+   "name": "ex020205.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_841bbbce0c8565ec": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex02",
+   "name": "ex020210.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ec163959d6576994": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex02",
+   "name": "ex020215.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6312a433da3ab381": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex02",
+   "name": "ex020216.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a9b9b8dd818bc275": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex03",
+   "name": "ex030201.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_110b44484ef0c3bd": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex03",
+   "name": "ex030202.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6932014ebd28f572": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex03",
+   "name": "ex030203.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f1f2a421dea91e8d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex03",
+   "name": "ex030204.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2fd22d63f3d3f23c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex03",
+   "name": "ex030205.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0c6038a72f0e9bd0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex03",
+   "name": "ex030301.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6072b60c7058be57": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex03",
+   "name": "ex030302.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf87ec523d37804a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex03",
+   "name": "ex030303.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1e967ace749a5763": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex03",
+   "name": "ex030304.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a05e08d194dd80c0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex03",
+   "name": "ex030305.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d0d77035d2ad1391": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040201.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_348dc893715082fe": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040202.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_485080e1063d615a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040203.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b7f6c15634360f09": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040203xun.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d62036f8396079ea": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040204.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b25a126d9a7b5934": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040205.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_205f53459e62cd87": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040205new.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9cd42b27e756abc3": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040206.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b2a3831aa4d731af": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040207.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9e0005d8309153ec": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040208.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_872439cdaac3ffc9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040301.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3c48262781e0c62d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040302.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3fb936ac0d9f8d94": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040303.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a81db3a398e83093": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040304.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_139bf4d7e233f960": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040305.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7e1e295df2e34bc5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040401.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3638b32708f4287e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040401new.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2a66c9de6c74ad26": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040402.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ca7cd51127b9f1e0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040402new.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c7ebd185c395ea74": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040403.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0aa6f0b8ae9db93b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040403a.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_29c24404ea64cb76": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040404.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bea3481ae05434bc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040405.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f184136f617b17d4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040405old.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c3192330d7f5aa31": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040406.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7f5d2ac9225f6a8e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040407.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_57a195ee47f6624b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040408.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5036b8e0817a0865": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040408new.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f84d3b25b22744bb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040409.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b5720f3c935b9646": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040410.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc397755fefc1fa6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040411.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b1377fb0d0c01770": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040412.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b20fdf4fd310b109": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040412b.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_614ecdedfad14576": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040413.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e03b06b65d643b39": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040414a.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0a36cd7f56d4e797": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040414b.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8409015820723b7a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex040415.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c1e54bcba64f6628": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "ex04星号题答案.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_532cbc7ff4d865ef": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "midtest.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4b6e2c1fba45581f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex04",
+   "name": "输出频率最高的多个字符.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3bf9d0a3753cf3de": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050201.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_062455a565bbf69b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050202.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f6790b62c4b5e765": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050203.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ded306b02308e930": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050204.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4b95c181b9d3d2e8": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050205.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_60ff50727d9deb24": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050206.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_34a498505badfe7e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050207.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_41b87cad83b06914": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050208.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d0dfd1192e3fdd82": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050209.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_69b21fd09d6c5815": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050301.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2be46d295aabe2e6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050302.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a69f0b5c2b826fb7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050303.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c6fb932f760ea6b0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050304.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ac8e79c6fbdb6aeb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex05",
+   "name": "ex050305.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dc860855ad2113d7": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060201.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_10562d11bd8c2aa4": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060202.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6fd43b238854737f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060203.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9d8f097732e01678": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060204.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_b29e6207d965dfba": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060205.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3fa45fcc43715a4c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060206.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e16395394581914c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060207.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_79eadabf638ab59c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060208.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a0fecd7e0ad1eb18": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060209.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5453f9031f93b911": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060210.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_bf8f8ff2f25acc6e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060211.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_78c768a136598707": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060212.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_98119904cd053995": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060213.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_772bb7e66e2da85f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060215.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_efb5a19de656ef6e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060301.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_28aa67e5c17e2fa5": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060302.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_24780cfd768122d0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060303.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9d6eff092674e4a1": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060304.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_08352feaa2a70843": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060305.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_abd7ce0ba59fa375": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060306.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d1815552706f9702": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060307.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fadffcb6c2783c80": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060308.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3310aaf63dba9527": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060309.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1d221fe5567468e9": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060310.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_491a5918b9a62a5a": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060311.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_13f8d0d5959bf625": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060312.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_679abb8e52df3587": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex0604.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_33bf34dcd121b029": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060401.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1aeb4028fded76ec": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060402.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_562091e8caef333f": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060403.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ea11f19895d68809": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060404.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_77705cadabc3ec4d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060405.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_4b493e6494441e97": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex0605.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9b4a2155d4f97ede": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060501.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c8cfc48fffdd6c6c": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060502.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_f4a8a7bf03fdfa53": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060502aa.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_2dfd2383c8a61770": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060502b.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_d3c8c7e8c08dd37e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060503.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_fe1ce211d303bbeb": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060504.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_247b66db4046c58d": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060505.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_82914b0aa18dfa70": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060506.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5450195891cc203e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060507.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_3598686016e095e6": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060508.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1d131a41de74804e": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060509.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a52f95dbdc0de1df": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060510.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_33ba250ae60bc813": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060511.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_266eb1d8def201c0": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060512.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_0f3accd928943b6b": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060513.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_533016d70d45f826": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060514.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_23d45ea7469fcfcc": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "ex060515.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8b1ec20e8f4837e2": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "第四版部分习题代码/ex06",
+   "name": "fun.c",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_95aba2fdae18e72c": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言常见问题集.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_757bdf46caf17af0": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言复习题.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ec200cc08466ba7d": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言指针用法详解.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5a970f0dd113cba9": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言程序设计复习题库.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a41b80fa0a0d4460": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言设计时常见错误.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ce01405c5633e388": {
+   "type": "作业与实验",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "学生成绩管理系统_课程设计论文参考.docx",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_210db849314f4f18": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言重要知识点.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_06e66c3e9241fffa": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C陷阱与缺陷.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_dd6a72f28bd533b6": {
+   "type": "其他",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "Dev_C++使用教程.doc",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_6fbc26cf83d8f068": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言全部知识点复习资料.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_422a9acdd868846e": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言复习题库.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_a1a7eada6ac25b20": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言知识点总结.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_afbaf4fce9be5680": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言程序设计_谭浩强第四版_课后答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_28d5705e523500bf": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言程序设计_思维导图.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_feec49ccd8c190b6": {
+   "type": "试卷",
+   "volume": "",
+   "period": "期末",
+   "year": "",
+   "subdir": "",
+   "name": "C语言程序设计_期末考试_试卷及答案.pdf",
+   "dedupe_key": "高级语言程序设计|||期末|C语言程序设计期末考试试题",
+   "duplicate_of": ""
+  },
+  "m_0e4e00cff08c99b3": {
+   "type": "试卷",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言程序设计_试题.pdf",
+   "dedupe_key": "高级语言程序设计||||C语言程序设计试题",
+   "duplicate_of": ""
+  },
+  "m_55ef44169976b368": {
+   "type": "试卷",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言程序设计_试题及答案.pdf",
+   "dedupe_key": "高级语言程序设计||||C语言程序设计试题及答案",
+   "duplicate_of": ""
+  },
+  "m_b746089e45671f29": {
+   "type": "课件",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言程序设计_课件.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_192ae09dacb0b7f7": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言经典题目.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e164b8c52549d406": {
+   "type": "笔记与复习",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "C语言程序设计_知识点总结.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_681138bc92630840": {
+   "type": "习题与答案",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "大学C语言期末考试练习题_含详解答案.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9d3c75f094676ebe": {
+   "type": "代码与项目",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "datafile.rar",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_e933c536a8990adf": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第01章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_cd1cad45ab83aa68": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第02章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_1a5d9079f245dabf": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第03章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_8e21891917c4c0a3": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第04章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ec90e680e52ac6d5": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第05章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_9681b3d73dd6d6b6": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第06章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_7d0bf935a005fc46": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第07章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_ec029ef5d3ef28a0": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第08章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_959ad097ebf956a6": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第09章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_31e659f7ae1887db": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第10章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_c4e90f4ca4cb73eb": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第11章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_029c9f814bb7a30e": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第12章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  },
+  "m_5194531df81892b3": {
+   "type": "教材",
+   "volume": "",
+   "period": "",
+   "year": "",
+   "subdir": "",
+   "name": "高级语言程序设计_第14章.pdf",
+   "dedupe_key": "",
+   "duplicate_of": ""
+  }
+ }
+}
